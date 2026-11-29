@@ -12918,5 +12918,620 @@
   },
   "erstellt": "2026-11-28T13:29:57.937Z",
   "fertigAm": "2026-11-28"
+ },
+ {
+  "slug": "contatorichiari",
+  "brand": "ContatoriChiari",
+  "produktart": {
+   "de": "Zählerstand-Liste für Vermieter",
+   "it": "Registro letture contatori per affitti"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ContatoriChiari: Zähler einer Ferienwohnung mit Ablesungen und Verbrauch je Aufenthalt",
+   "it": "Anteprima di ContatoriChiari: contatori di una casa vacanze con letture e consumi per soggiorno"
+  },
+  "tagline": {
+   "de": "Zählerstände notieren, Verbrauch je Aufenthalt sehen.",
+   "it": "Annotare le letture, vedere i consumi per soggiorno."
+  },
+  "benefit": {
+   "de": "Sie tragen Strom-, Wasser- und Gaszähler mit Ihrem Preis je Einheit ein und notieren die Stände bei Anreise und Abreise; ContatoriChiari rechnet Verbrauch und Kosten je Aufenthalt und Zeitraum.",
+   "it": "Inserisci i contatori di luce, acqua e gas con il tuo prezzo per unità e annoti le letture all’arrivo e alla partenza; ContatoriChiari calcola consumi e costi per soggiorno e periodo."
+  },
+  "headline": {
+   "de": "Zählerstände Ihrer Wohnungen ordentlich festhalten – mit Verbrauch je Aufenthalt.",
+   "it": "Le letture dei contatori dei tuoi alloggi in ordine – con i consumi per soggiorno."
+  },
+  "intro": {
+   "de": "ContatoriChiari ist ein Programm für Ihren Computer. Je Zähler erfassen Sie Datum, Stand und Anlass (Anreise, Abreise, Monatsablesung) und erhalten Verbrauch zwischen zwei Ablesungen, je Aufenthalt und je Monat – zum Drucken oder als CSV.",
+   "it": "ContatoriChiari è un programma per il tuo computer. Per ogni contatore registri data, lettura e motivo (arrivo, partenza, lettura mensile) e ottieni i consumi tra due letture, per soggiorno e per mese – da stampare o in CSV."
+  },
+  "audience": {
+   "de": "Vermieter von Ferienwohnungen, B&B, Zimmervermietungen und Verwalter weniger Wohnungen.",
+   "it": "Proprietari di case vacanze, B&B, affittacamere e gestori di pochi appartamenti."
+  },
+  "job": {
+   "de": "Zählerstände lückenlos notieren und den Verbrauch je Aufenthalt nachvollziehbar zeigen.",
+   "it": "Annotare le letture senza lacune e mostrare in modo chiaro i consumi per soggiorno."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Die Preise je Einheit tragen Sie selbst aus Ihren Rechnungen ein; ContatoriChiari ist ein Ordnungswerkzeug und ersetzt keine Nebenkostenabrechnung durch Fachleute.",
+   "it": "Funziona senza internet e senza account. I prezzi per unità li inserisci tu dalle bollette; ContatoriChiari è uno strumento di ordine e non sostituisce un rendiconto spese fatto da professionisti."
+  },
+  "features": {
+   "de": [
+    "Zähler für Strom, Wasser, Gas, Heizung mit eigenem Preis je Einheit",
+    "Ablesungen mit Anlass (Anreise, Abreise, Ablesung, Zählerwechsel) und Buchungskürzel",
+    "Verbrauch und Kosten je Aufenthalt, Summe und Kosten je Nacht",
+    "Monatsübersicht je Zähler mit Anteil ohne Gast",
+    "Hinweise bei sinkendem Stand oder offenem Aufenthalt; Druck und CSV-Export"
+   ],
+   "it": [
+    "Contatori luce, acqua, gas, riscaldamento con prezzo per unità",
+    "Letture con motivo (arrivo, partenza, lettura, cambio contatore) e sigla prenotazione",
+    "Consumi e costi per soggiorno, totale e costo per notte",
+    "Riepilogo mensile per contatore con quota senza ospiti",
+    "Avvisi se la lettura diminuisce o il soggiorno è aperto; stampa ed esportazione CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ContatoriChiari?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Kann ich die Kosten an Gäste weiterberechnen?",
+     "a": "Ob und wie Sie Verbrauch weiterberechnen dürfen, hängt von Ihrem Vertrag und den Regeln vor Ort ab. ContatoriChiari zeigt nur die Zahlen aus Ihren Ablesungen und Preisen."
+    },
+    {
+     "q": "Brauche ich Internet?",
+     "a": "Nein. Das Programm läuft auf Ihrem Computer, die Daten bleiben dort."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ContatoriChiari?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Posso addebitare i costi agli ospiti?",
+     "a": "Se e come puoi addebitare i consumi dipende dal tuo contratto e dalle regole locali. ContatoriChiari mostra solo i numeri delle tue letture e dei tuoi prezzi."
+    },
+    {
+     "q": "Serve internet?",
+     "a": "No. Il programma funziona sul tuo computer e i dati restano lì."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Zähler und Preise anlegen",
+    "Stände notieren, Verbrauch drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci contatori e prezzi",
+    "Annoti le letture, stampi i consumi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ContatoriChiari · esempio",
+   "titel": {
+    "de": "Verbrauch – Casa Esempio, Wohnung 1",
+    "it": "Consumi – Casa Esempio, app. 1"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Aufenthalt R. Esempio",
+      "it": "Soggiorno R. Esempio"
+     },
+     "neben": {
+      "de": "4 Nächte · Strom 38 kWh",
+      "it": "4 notti · luce 38 kWh"
+     },
+     "chip": {
+      "de": "11,40 €",
+      "it": "11,40 €"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Aufenthalt M. Esempio",
+      "it": "Soggiorno M. Esempio"
+     },
+     "neben": {
+      "de": "7 Nächte · Wasser 4,2 m³",
+      "it": "7 notti · acqua 4,2 m³"
+     },
+     "chip": {
+      "de": "8,40 €",
+      "it": "8,40 €"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Gaszähler",
+      "it": "Contatore gas"
+     },
+     "neben": {
+      "de": "Stand kleiner als zuvor",
+      "it": "lettura inferiore alla precedente"
+     },
+     "chip": {
+      "de": "prüfen",
+      "it": "verificare"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Leerstand 12.–15.",
+      "it": "Vuoto 12–15"
+     },
+     "neben": {
+      "de": "Strom 3 kWh",
+      "it": "luce 3 kWh"
+     },
+     "chip": {
+      "de": "ohne Gast",
+      "it": "senza ospite"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Monat Mai",
+     "it": "Mese di maggio"
+    },
+    "punkte": [
+     {
+      "de": "Strom 142 kWh",
+      "it": "Luce 142 kWh"
+     },
+     {
+      "de": "Wasser 12,8 m³",
+      "it": "Acqua 12,8 m³"
+     }
+    ]
+   }
+  },
+  "number": 78,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF."
+  },
+  "erstellt": "2026-11-29T06:44:19.805Z",
+  "fertigAm": "2026-11-29"
+ },
+ {
+  "slug": "corsiteam",
+  "brand": "CorsiTeam",
+  "produktart": {
+   "de": "Schulungsnachweise fürs Team",
+   "it": "Registro formazione del personale"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 24,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CorsiTeam: Übersicht Mitarbeitende und Kurse mit gültigen, bald ablaufenden und fehlenden Nachweisen",
+   "it": "Anteprima di CorsiTeam: tabella persone e corsi con attestati validi, in scadenza e mancanti"
+  },
+  "tagline": {
+   "de": "Wer hat welchen Kurs – und was läuft bald ab?",
+   "it": "Chi ha fatto quale corso – e cosa sta per scadere?"
+  },
+  "benefit": {
+   "de": "Sie legen Ihre Kurse mit Gültigkeit und die Mitarbeitenden mit Rolle an und tragen die Nachweise ein; CorsiTeam zeigt je Person, was gültig ist, bald abläuft oder fehlt.",
+   "it": "Inserisci i corsi con la loro validità e le persone con il ruolo e registri gli attestati; CorsiTeam mostra per ogni persona cosa è valido, in scadenza o mancante."
+  },
+  "headline": {
+   "de": "Schulungen und Nachweise des Teams auf einen Blick.",
+   "it": "Corsi e attestati del personale a colpo d’occhio."
+  },
+  "intro": {
+   "de": "CorsiTeam ist ein Programm für Ihren Computer. Für Kurse wie Erste Hilfe, Brandschutz oder Hygiene legen Sie selbst Gültigkeit und betroffene Rollen fest; Sie erfassen Datum, Anbieter und Ablageort des Nachweises und erhalten Übersicht und Fälligkeitsliste.",
+   "it": "CorsiTeam è un programma per il tuo computer. Per corsi come primo soccorso, antincendio o igiene stabilisci tu validità e ruoli interessati; registri data, ente e luogo dell’attestato e ottieni tabella riassuntiva ed elenco delle scadenze."
+  },
+  "audience": {
+   "de": "Kleine Betriebe mit Team: Gastronomie, Handwerk, Handel, Praxen und Vereine.",
+   "it": "Piccole attività con personale: ristorazione, artigianato, negozi, studi e associazioni."
+  },
+  "job": {
+   "de": "Schulungsnachweise geordnet halten und Auffrischungen rechtzeitig planen.",
+   "it": "Tenere in ordine gli attestati e pianificare in tempo gli aggiornamenti."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Welche Kurse für wen vorgeschrieben sind und wie lange sie gelten, tragen Sie selbst ein; CorsiTeam ist ein Ordnungswerkzeug und ersetzt keine Beratung.",
+   "it": "Funziona senza internet e senza account. Quali corsi servono a chi e per quanto valgono lo inserisci tu; CorsiTeam è uno strumento di ordine e non sostituisce una consulenza."
+  },
+  "features": {
+   "de": [
+    "Kurse mit eigener Gültigkeit in Monaten oder unbefristet",
+    "Rollen je Kurs: für wen er gilt",
+    "Übersicht Person × Kurs: gültig, bald fällig, abgelaufen, fehlt",
+    "Fälligkeitsliste mit Stichtag und Vorwarnzeit",
+    "Blatt je Person drucken, Export CSV"
+   ],
+   "it": [
+    "Corsi con validità propria in mesi o senza scadenza",
+    "Ruoli per corso: a chi serve",
+    "Tabella persona × corso: valido, in scadenza, scaduto, manca",
+    "Elenco scadenze con data di riferimento e preavviso",
+    "Scheda per persona in stampa, esportazione CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CorsiTeam?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Weiß CorsiTeam, welche Kurse Pflicht sind?",
+     "a": "Nein. Pflichten und Gültigkeiten hängen von Branche, Land und Aufgabe ab. Sie tragen sie nach Auskunft Ihrer Fachleute ein; CorsiTeam rechnet nur damit."
+    },
+    {
+     "q": "Werden Daten der Mitarbeitenden ins Internet übertragen?",
+     "a": "Nein. Alles bleibt auf Ihrem Computer, ohne Konto und ohne Internet."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CorsiTeam?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "CorsiTeam sa quali corsi sono obbligatori?",
+     "a": "No. Obblighi e validità dipendono da settore, Paese e mansione. Li inserisci secondo i tuoi consulenti; CorsiTeam calcola solo con quelli."
+    },
+    {
+     "q": "I dati del personale vanno su internet?",
+     "a": "No. Tutto resta sul tuo computer, senza account e senza internet."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Kurse, Rollen und Team anlegen",
+    "Nachweise eintragen, Fälligkeiten planen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci corsi, ruoli e persone",
+    "Registri gli attestati, pianifichi le scadenze"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CorsiTeam · esempio",
+   "titel": {
+    "de": "Schulungen – Trattoria Esempio",
+    "it": "Formazione – Trattoria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Anna Esempio · Erste Hilfe",
+      "it": "Anna Esempio · Primo soccorso"
+     },
+     "neben": {
+      "de": "gültig bis 03/2029",
+      "it": "valido fino 03/2029"
+     },
+     "chip": {
+      "de": "gültig",
+      "it": "valido"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Luca Esempio · Brandschutz",
+      "it": "Luca Esempio · Antincendio"
+     },
+     "neben": {
+      "de": "läuft in 40 Tagen ab",
+      "it": "scade tra 40 giorni"
+     },
+     "chip": {
+      "de": "bald",
+      "it": "in scadenza"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Sara Esempio · Hygiene",
+      "it": "Sara Esempio · Igiene"
+     },
+     "neben": {
+      "de": "kein Nachweis",
+      "it": "nessun attestato"
+     },
+     "chip": {
+      "de": "fehlt",
+      "it": "manca"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Nächste Fälligkeiten",
+     "it": "Prossime scadenze"
+    },
+    "punkte": [
+     {
+      "de": "Brandschutz – Luca",
+      "it": "Antincendio – Luca"
+     },
+     {
+      "de": "Hygiene – Sara",
+      "it": "Igiene – Sara"
+     }
+    ]
+   }
+  },
+  "number": 79,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF."
+  },
+  "erstellt": "2026-11-29T06:44:19.805Z",
+  "fertigAm": "2026-11-29"
+ },
+ {
+  "slug": "visibilitabando",
+  "brand": "VisibilitaBando",
+  "produktart": {
+   "de": "Publizitäts-Nachweise für Förderprojekte",
+   "it": "Registro pubblicità progetti finanziati"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Projekt",
+     "it": "per progetto"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von VisibilitaBando: Publizitätspflichten eines Förderprojekts mit Fälligkeit und Nachweisen",
+   "it": "Anteprima di VisibilitaBando: obblighi di pubblicità di un progetto finanziato con scadenze e prove"
+  },
+  "tagline": {
+   "de": "Publizitätspflichten erledigen und belegen.",
+   "it": "Obblighi di pubblicità: farli e documentarli."
+  },
+  "benefit": {
+   "de": "Sie übertragen die Publizitätspflichten aus Ihrem Förderbescheid und tragen Fotos, Screenshots und Ablageorte als Nachweise ein; VisibilitaBando zeigt, was erledigt, offen oder überfällig ist.",
+   "it": "Riporti gli obblighi di pubblicità dal tuo decreto di concessione e registri foto, screenshot e posizione dei file come prove; VisibilitaBando mostra cosa è fatto, aperto o scaduto."
+  },
+  "headline": {
+   "de": "Plakat, Website-Hinweis, Logos: jede Pflicht mit Nachweis.",
+   "it": "Cartellone, avviso sul sito, loghi: ogni obbligo con la sua prova."
+  },
+  "intro": {
+   "de": "VisibilitaBando ist ein Programm für Ihren Computer. Je Pflicht notieren Sie Fundstelle im Bescheid und Frist, je Nachweis Datum, Art und Ablageort – und erhalten Statusübersicht und eine Nachweisliste für die Abrechnung.",
+   "it": "VisibilitaBando è un programma per il tuo computer. Per ogni obbligo annoti riferimento nel decreto e scadenza, per ogni prova data, tipo e posizione del file – e ottieni il quadro dello stato e un elenco delle prove per la rendicontazione."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Vereine und Gemeinden mit geförderten Projekten.",
+   "it": "Piccole imprese, associazioni e comuni con progetti finanziati."
+  },
+  "job": {
+   "de": "Publizitätspflichten eines Förderprojekts fristgerecht erledigen und lückenlos belegen.",
+   "it": "Rispettare in tempo gli obblighi di pubblicità di un progetto finanziato e documentarli senza lacune."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Welche Pflichten gelten, steht in Ihrem Bescheid – Sie tragen sie selbst ein. VisibilitaBando ist ein Ordnungswerkzeug und ersetzt keine Beratung durch Fachleute.",
+   "it": "Funziona senza internet e senza account. Gli obblighi validi sono nel tuo decreto – li inserisci tu. VisibilitaBando è uno strumento di ordine e non sostituisce la consulenza di professionisti."
+  },
+  "features": {
+   "de": [
+    "Pflichten mit Fundstelle, Frist und Häufigkeit",
+    "Nachweise mit Datum, Art und Ablageort (Fotos bleiben in Ihrer Ablage)",
+    "Status: erledigt, Ablage fehlt, offen, bald fällig, überfällig",
+    "Nachweisliste für die Abrechnung drucken",
+    "Hinweise auf Lücken, Export CSV"
+   ],
+   "it": [
+    "Obblighi con riferimento, scadenza e frequenza",
+    "Prove con data, tipo e posizione del file (le foto restano nel tuo archivio)",
+    "Stato: fatto, manca archivio, aperto, in scadenza, scaduto",
+    "Stampa dell’elenco prove per la rendicontazione",
+    "Avvisi sulle lacune, esportazione CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich VisibilitaBando?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Kennt VisibilitaBando die Regeln meines Förderprogramms?",
+     "a": "Nein. Die Pflichten stehen in Ihrem Bescheid und den Programmregeln. Sie übertragen sie; das Beispiel zeigt nur typische Einträge eines erfundenen Projekts."
+    },
+    {
+     "q": "Werden Fotos im Programm gespeichert?",
+     "a": "Nein. Sie notieren, wo die Datei liegt (z. B. Ordner und Dateiname). Die Fotos bleiben in Ihrer eigenen Ablage."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo VisibilitaBando?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "VisibilitaBando conosce le regole del mio bando?",
+     "a": "No. Gli obblighi sono nel decreto e nelle regole del programma. Li riporti tu; l’esempio mostra solo voci tipiche di un progetto inventato."
+    },
+    {
+     "q": "Le foto vengono salvate nel programma?",
+     "a": "No. Annoti dove si trova il file (es. cartella e nome). Le foto restano nel tuo archivio."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Pflichten aus dem Bescheid eintragen",
+    "Nachweise erfassen, Liste drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci gli obblighi dal decreto",
+    "Registri le prove, stampi l’elenco"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "VisibilitaBando · esempio",
+   "titel": {
+    "de": "Publizität – Projekt Esempio",
+    "it": "Pubblicità – Progetto Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Plakat am Standort",
+      "it": "Cartellone in sede"
+     },
+     "neben": {
+      "de": "Foto 12.03. · Ordner Pubblicità",
+      "it": "foto 12/03 · cartella Pubblicità"
+     },
+     "chip": {
+      "de": "erledigt",
+      "it": "fatto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Hinweis auf der Website",
+      "it": "Avviso sul sito web"
+     },
+     "neben": {
+      "de": "Frist 30.04.",
+      "it": "scadenza 30/04"
+     },
+     "chip": {
+      "de": "bald fällig",
+      "it": "in scadenza"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Logos auf Rechnungen",
+      "it": "Loghi sulle fatture"
+     },
+     "neben": {
+      "de": "kein Nachweis",
+      "it": "nessuna prova"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "scaduto"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Nachweisliste",
+     "it": "Elenco prove"
+    },
+    "punkte": [
+     {
+      "de": "3 Pflichten, 1 erledigt",
+      "it": "3 obblighi, 1 fatto"
+     },
+     {
+      "de": "4 Nachweise",
+      "it": "4 prove"
+     }
+    ]
+   }
+  },
+  "number": 80,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF."
+  },
+  "erstellt": "2026-11-29T06:44:19.805Z",
+  "fertigAm": "2026-11-29"
  }
 ]
