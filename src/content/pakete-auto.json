@@ -13533,5 +13533,662 @@
   },
   "erstellt": "2026-11-29T06:44:19.805Z",
   "fertigAm": "2026-11-29"
+ },
+ {
+  "slug": "linktraccia",
+  "brand": "LinkTraccia",
+  "produktart": {
+   "de": "Kampagnen-Links mit Herkunftskennung",
+   "it": "Link per campagne con provenienza"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "marketing",
+  "prices": [
+   {
+    "amount": 24,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von LinkTraccia: Links für Flyer, Instagram und Newsletter mit Kennung und QR-Code",
+   "it": "Anteprima di LinkTraccia: link per volantino, Instagram e newsletter con identificativo e QR"
+  },
+  "tagline": {
+   "de": "Jeder Werbeweg mit eigenem Link.",
+   "it": "Ogni canale con il suo link."
+  },
+  "benefit": {
+   "de": "Sie tragen Zielseite, Quelle und Kampagne ein; LinkTraccia baut daraus einheitliche Links mit utm-Kennung und QR-Code, damit Ihr Statistik-Werkzeug Flyer, Profil und Newsletter auseinanderhalten kann.",
+   "it": "Inserisci pagina, fonte e campagna; LinkTraccia crea link uniformi con parametri utm e codice QR, così il tuo strumento di statistica distingue volantino, profilo e newsletter."
+  },
+  "headline": {
+   "de": "Flyer, Profil, Newsletter: Links, die ihre Herkunft verraten.",
+   "it": "Volantino, profilo, newsletter: link che dicono da dove arrivano."
+  },
+  "intro": {
+   "de": "LinkTraccia ist ein Programm für Ihren Computer. Je Werbeweg eine Zeile – das Programm schreibt Namen einheitlich, hängt die Kennung korrekt an, erzeugt QR-Codes zum Ausdrucken und warnt bei doppelten Links oder uneinheitlichen Schreibweisen.",
+   "it": "LinkTraccia è un programma per il tuo computer. Una riga per canale – il programma uniforma i nomi, aggiunge correttamente l’identificativo, crea codici QR da stampare e avvisa in caso di link doppi o scritture diverse."
+  },
+  "audience": {
+   "de": "Kleine Betriebe mit eigener Website, die auf Flyern, in sozialen Profilen oder per Newsletter werben.",
+   "it": "Piccole attività con un proprio sito che fanno promozione con volantini, profili social o newsletter."
+  },
+  "job": {
+   "de": "Für jeden Werbeweg einen sauberen, einheitlich benannten Link samt QR-Code erstellen.",
+   "it": "Creare per ogni canale un link pulito e con nomi uniformi, con il suo codice QR."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, sendet und misst nichts. Ausgewertet wird in Ihrem eigenen Statistik-Werkzeug, sofern es utm-Parameter liest. Keine Personendaten in Links.",
+   "it": "Funziona senza internet e senza account, non invia e non misura nulla. L’analisi avviene nel tuo strumento di statistica, se legge i parametri utm. Nessun dato personale nei link."
+  },
+  "features": {
+   "de": [
+    "Links mit utm_source, utm_medium, utm_campaign und Variante, korrekt kodiert",
+    "Namen automatisch einheitlich (Kleinschreibung, Bindestriche, ohne Akzente)",
+    "QR-Code je Link, eigenes QR-Blatt zum Drucken",
+    "Hinweise: doppelte Links, ähnliche Schreibweisen, fremde Domain, fehlende Kampagne",
+    "Kopieren-Knopf je Link, Export CSV, Speichern als Datei"
+   ],
+   "it": [
+    "Link con utm_source, utm_medium, utm_campaign e variante, codificati correttamente",
+    "Nomi uniformati in automatico (minuscole, trattini, senza accenti)",
+    "Codice QR per ogni link, foglio QR da stampare",
+    "Avvisi: link doppi, scritture simili, dominio diverso, campagna mancante",
+    "Pulsante copia per ogni link, esportazione CSV, salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich LinkTraccia?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig. Die Setup-Datei ist nicht signiert; Windows fragt beim ersten Start ggf. nach („Weitere Informationen → Trotzdem ausführen“)."
+    },
+    {
+     "q": "Zeigt LinkTraccia, wie viele Besucher kommen?",
+     "a": "Nein. LinkTraccia erstellt nur die Links. Die Besuche sehen Sie in Ihrem eigenen Statistik-Werkzeug, sofern es utm-Parameter auswertet."
+    },
+    {
+     "q": "Funktionieren die QR-Codes auch gedruckt?",
+     "a": "Ja, sie werden direkt im Programm erzeugt und lassen sich als Blatt ausdrucken. Testen Sie jeden Code vor dem Druck mit Ihrem Telefon."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo LinkTraccia?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria. Il file non è firmato; al primo avvio Windows può chiedere conferma („Ulteriori informazioni → Esegui comunque“)."
+    },
+    {
+     "q": "LinkTraccia mostra quanti visitatori arrivano?",
+     "a": "No. LinkTraccia crea solo i link. Le visite le vedi nel tuo strumento di statistica, se legge i parametri utm."
+    },
+    {
+     "q": "I codici QR funzionano anche stampati?",
+     "a": "Sì, vengono creati nel programma e si stampano su un foglio. Prova ogni codice con il telefono prima della stampa."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Website und Werbewege eintragen",
+    "Links kopieren, QR-Codes drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci sito e canali",
+    "Copi i link, stampi i QR"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "LinkTraccia · esempio",
+   "titel": {
+    "de": "Kampagne sommer-2027 – Trattoria Esempio",
+    "it": "Campagna estate-2027 – Trattoria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Flyer Theke",
+      "it": "Volantino bancone"
+     },
+     "neben": {
+      "de": "/menu · print",
+      "it": "/menu · print"
+     },
+     "chip": {
+      "de": "QR bereit",
+      "it": "QR pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Link im Instagram-Profil",
+      "it": "Link nel profilo Instagram"
+     },
+     "neben": {
+      "de": "/prenota · social",
+      "it": "/prenota · social"
+     },
+     "chip": {
+      "de": "kopiert",
+      "it": "copiato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Story 12.06.",
+      "it": "Storia 12/06"
+     },
+     "neben": {
+      "de": "Quelle „insta“",
+      "it": "fonte „insta“"
+     },
+     "chip": {
+      "de": "Schreibweise prüfen",
+      "it": "verifica scrittura"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Newsletter Juni",
+      "it": "Newsletter giugno"
+     },
+     "neben": {
+      "de": "/eventi · email",
+      "it": "/eventi · email"
+     },
+     "chip": {
+      "de": "bereit",
+      "it": "pronto"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Was Sie bekommen",
+     "it": "Cosa ottieni"
+    },
+    "punkte": [
+     {
+      "de": "Einheitliche Links mit Kennung",
+      "it": "Link uniformi con identificativo"
+     },
+     {
+      "de": "QR-Blatt zum Ausdrucken",
+      "it": "Foglio QR da stampare"
+     },
+     {
+      "de": "Warnung bei Tippfehlern",
+      "it": "Avviso sugli errori di battitura"
+     }
+    ]
+   }
+  },
+  "number": 81,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Ohne Internet und ohne Konto.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Italiano e tedesco, con esempio inventato. Senza internet e senza account."
+  },
+  "erstellt": "2026-11-30T19:26:16.896Z",
+  "fertigAm": "2026-11-30"
+ },
+ {
+  "slug": "schedecoerenti",
+  "brand": "SchedeCoerenti",
+  "produktart": {
+   "de": "Abgleich der Einträge in Verzeichnissen",
+   "it": "Confronto schede nelle directory online"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SchedeCoerenti: Übersicht der Verzeichnis-Einträge mit stimmenden und abweichenden Angaben",
+   "it": "Anteprima di SchedeCoerenti: quadro delle schede con dati corretti e diversi"
+  },
+  "tagline": {
+   "de": "Überall dieselbe Adresse, dieselbe Nummer.",
+   "it": "Ovunque lo stesso indirizzo, lo stesso numero."
+  },
+  "benefit": {
+   "de": "Sie tragen Ihre richtigen Daten ein und übertragen, was in Kartendiensten, Branchenbüchern und Portalen steht; SchedeCoerenti zeigt Feld für Feld, wo etwas abweicht, und erstellt die Korrekturliste.",
+   "it": "Inserisci i tuoi dati corretti e riporti ciò che appare su mappe, elenchi e portali; SchedeCoerenti mostra campo per campo dove ci sono differenze e crea l’elenco delle correzioni."
+  },
+  "headline": {
+   "de": "Alte Telefonnummer im Branchenbuch? Hier sehen Sie es auf einen Blick.",
+   "it": "Numero vecchio sull’elenco? Qui lo vedi a colpo d’occhio."
+  },
+  "intro": {
+   "de": "SchedeCoerenti ist ein Programm für Ihren Computer. Es vergleicht Name, Adresse, Telefon, Website, E-Mail und Öffnungszeiten je Eintrag mit Ihren Soll-Daten – tolerant gegenüber Schreibweisen wie „V.“/„Via“ oder Telefonnummern mit und ohne Vorwahl – und erinnert an die nächste Prüfung.",
+   "it": "SchedeCoerenti è un programma per il tuo computer. Confronta nome, indirizzo, telefono, sito, e-mail e orari di ogni scheda con i tuoi dati corretti – tollerando scritture come „V.“/„Via“ o numeri con e senza prefisso – e ricorda il prossimo controllo."
+  },
+  "audience": {
+   "de": "Geschäfte, Handwerker, Gastronomie und Praxen, die in mehreren Online-Verzeichnissen stehen.",
+   "it": "Negozi, artigiani, ristorazione e studi presenti in più directory online."
+  },
+  "job": {
+   "de": "Firmendaten in allen Online-Verzeichnissen einheitlich halten und Abweichungen gezielt korrigieren.",
+   "it": "Mantenere uniformi i dati dell’attività in tutte le directory online e correggere le differenze in modo mirato."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Das Programm ruft keine Verzeichnisse ab und ändert nichts – Sie übertragen die Angaben selbst und korrigieren im jeweiligen Verzeichnis.",
+   "it": "Funziona senza internet e senza account. Il programma non consulta le directory e non modifica nulla – riporti tu i dati e correggi nella rispettiva directory."
+  },
+  "features": {
+   "de": [
+    "Soll-Daten: Name, Adresse, Telefon, Website, E-Mail, Öffnungszeiten",
+    "Abgleich je Feld, tolerant bei „V.“/„Via“, „Str.“/„Straße“, Vorwahl, https/www",
+    "Status: stimmt, weicht ab, nicht geprüft, Prüfung fällig (eigener Abstand)",
+    "Korrekturliste „steht dort → richtig wäre“ mit Zugang zum Eintrag",
+    "Druck als PDF, Export CSV, Speichern als Datei"
+   ],
+   "it": [
+    "Dati corretti: nome, indirizzo, telefono, sito, e-mail, orari",
+    "Confronto per campo, tollerante con „V.“/„Via“, prefisso, https/www",
+    "Stato: corretta, diversa, non controllata, da ricontrollare (intervallo a scelta)",
+    "Elenco correzioni „lì c’è → corretto“ con accesso alla scheda",
+    "Stampa in PDF, esportazione CSV, salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SchedeCoerenti?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig. Die Setup-Datei ist nicht signiert; Windows fragt beim ersten Start ggf. nach („Weitere Informationen → Trotzdem ausführen“)."
+    },
+    {
+     "q": "Prüft SchedeCoerenti die Verzeichnisse automatisch?",
+     "a": "Nein. Sie öffnen jeden Eintrag und übertragen die angezeigten Angaben. Das Programm vergleicht und zeigt, was zu korrigieren ist."
+    },
+    {
+     "q": "Welche Verzeichnisse kann ich eintragen?",
+     "a": "Beliebige: Kartendienste, Branchenbücher, Bewertungsportale, soziale Profile oder Stadtportale. Sie legen die Liste selbst an."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SchedeCoerenti?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria. Il file non è firmato; al primo avvio Windows può chiedere conferma („Ulteriori informazioni → Esegui comunque“)."
+    },
+    {
+     "q": "SchedeCoerenti controlla le directory in automatico?",
+     "a": "No. Apri ogni scheda e riporti i dati mostrati. Il programma confronta e indica cosa correggere."
+    },
+    {
+     "q": "Quali directory posso inserire?",
+     "a": "Qualsiasi: mappe, elenchi, portali di recensioni, profili social o portali cittadini. L’elenco lo crei tu."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Richtige Daten und Einträge erfassen",
+    "Abweichungen korrigieren, Liste drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci dati corretti e schede",
+    "Correggi le differenze, stampi l’elenco"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SchedeCoerenti · esempio",
+   "titel": {
+    "de": "Abgleich – Bottega Esempio",
+    "it": "Confronto – Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Kartendienst Esempio",
+      "it": "Mappe Esempio"
+     },
+     "neben": {
+      "de": "5 Felder stimmen",
+      "it": "5 campi corretti"
+     },
+     "chip": {
+      "de": "stimmt",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Bewertungsportal Esempio",
+      "it": "Portale recensioni Esempio"
+     },
+     "neben": {
+      "de": "Adresse, Telefon",
+      "it": "indirizzo, telefono"
+     },
+     "chip": {
+      "de": "weicht ab",
+      "it": "diverso"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Branchenbuch Esempio",
+      "it": "Elenco Esempio"
+     },
+     "neben": {
+      "de": "geprüft vor 9 Monaten",
+      "it": "controllata 9 mesi fa"
+     },
+     "chip": {
+      "de": "Prüfung fällig",
+      "it": "da ricontrollare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Stadtportal Esempio",
+      "it": "Portale città Esempio"
+     },
+     "neben": {
+      "de": "noch offen",
+      "it": "da fare"
+     },
+     "chip": {
+      "de": "nicht geprüft",
+      "it": "non controllata"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Was Sie bekommen",
+     "it": "Cosa ottieni"
+    },
+    "punkte": [
+     {
+      "de": "Übersicht ✓/✗ je Feld",
+      "it": "Quadro ✓/✗ per campo"
+     },
+     {
+      "de": "Korrekturliste zum Abarbeiten",
+      "it": "Elenco correzioni da seguire"
+     },
+     {
+      "de": "Erinnerung an die nächste Prüfung",
+      "it": "Promemoria per il prossimo controllo"
+     }
+    ]
+   }
+  },
+  "number": 82,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Ohne Internet und ohne Konto.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Italiano e tedesco, con esempio inventato. Senza internet e senza account."
+  },
+  "erstellt": "2026-11-30T19:26:16.906Z",
+  "fertigAm": "2026-11-30"
+ },
+ {
+  "slug": "visitechiare",
+  "brand": "VisiteChiare",
+  "produktart": {
+   "de": "Besichtigungs-Planer für Vermieter",
+   "it": "Agenda visite per affitti e vendite"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Büro",
+     "it": "per ufficio"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von VisiteChiare: Tagesplan mit Besichtigungen, Treffpunkten und Status",
+   "it": "Anteprima di VisiteChiare: programma del giorno con visite, punti d’incontro e stato"
+  },
+  "tagline": {
+   "de": "Besichtigungen planen, bestätigen, nachfassen.",
+   "it": "Visite: pianificare, confermare, richiamare."
+  },
+  "benefit": {
+   "de": "Sie tragen Objekte und Besichtigungen ein; VisiteChiare erstellt den Tagesplan, warnt bei Überschneidungen, liefert Bestätigungstexte zum Kopieren und zeigt, wem Sie noch antworten müssen.",
+   "it": "Inserisci immobili e visite; VisiteChiare crea il programma del giorno, avvisa delle sovrapposizioni, prepara testi di conferma da copiare e mostra chi devi ancora ricontattare."
+  },
+  "headline": {
+   "de": "Wer kommt wann zu welchem Objekt – und wer wartet auf Antwort?",
+   "it": "Chi viene, quando, in quale immobile – e chi aspetta una risposta?"
+  },
+  "intro": {
+   "de": "VisiteChiare ist ein Programm für Ihren Computer. Je Besichtigung Datum, Uhrzeit, Objekt, Interessent und Status; danach Interesse und nächster Schritt. Sie erhalten Tagesplan, Wiedervorlage, Übersicht je Objekt und einen Hinweis, wenn Daten älter als Ihre Löschfrist sind.",
+   "it": "VisiteChiare è un programma per il tuo computer. Per ogni visita data, ora, immobile, interessato e stato; poi interesse e prossimo passo. Ottieni programma del giorno, richiami, quadro per immobile e un avviso quando i dati superano il termine di cancellazione."
+  },
+  "audience": {
+   "de": "Private Vermieter, Hausverwaltungen und kleine Maklerbüros.",
+   "it": "Proprietari privati, amministratori di immobili e piccole agenzie."
+  },
+  "job": {
+   "de": "Besichtigungstermine ohne Überschneidungen planen und Interessenten zuverlässig nachfassen.",
+   "it": "Organizzare le visite senza sovrapposizioni e ricontattare gli interessati con regolarità."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, versendet nichts. Sie erfassen nur Name oder Kürzel und einen Kontaktweg; das Programm erinnert ans Löschen. Ersetzt keine Rechtsberatung.",
+   "it": "Funziona senza internet e senza account, non invia nulla. Registri solo nome o sigla e un recapito; il programma ricorda di cancellare. Non sostituisce una consulenza legale."
+  },
+  "features": {
+   "de": [
+    "Tagesplan mit Uhrzeit von–bis, Adresse und Treffpunkt",
+    "Warnung bei Überschneidungen und zu wenig Puffer beim Objektwechsel",
+    "Terminbestätigung aus eigener Vorlage, Kopieren-Knopf",
+    "Wiedervorlage mit „heute“ und „überfällig“, Übersicht je Objekt",
+    "Hinweis auf Termine älter als Ihre Löschfrist, Export CSV"
+   ],
+   "it": [
+    "Programma del giorno con orario, indirizzo e punto d’incontro",
+    "Avviso su sovrapposizioni e margine breve tra immobili",
+    "Conferma da modello proprio, pulsante copia",
+    "Richiami con „oggi“ e „scaduto“, quadro per immobile",
+    "Avviso sulle visite oltre il termine di cancellazione, esportazione CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich VisiteChiare?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig. Die Setup-Datei ist nicht signiert; Windows fragt beim ersten Start ggf. nach („Weitere Informationen → Trotzdem ausführen“)."
+    },
+    {
+     "q": "Verschickt VisiteChiare die Bestätigungen?",
+     "a": "Nein. Das Programm erstellt den Text aus Ihrer Vorlage; Sie kopieren ihn in Ihre E-Mail oder Ihren Messenger."
+    },
+    {
+     "q": "Wo liegen die Daten der Interessenten?",
+     "a": "Nur auf Ihrem Gerät. Erfassen Sie nur das Nötige und löschen Sie alte Termine – das Programm weist nach der eingestellten Frist darauf hin."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo VisiteChiare?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria. Il file non è firmato; al primo avvio Windows può chiedere conferma („Ulteriori informazioni → Esegui comunque“)."
+    },
+    {
+     "q": "VisiteChiare invia le conferme?",
+     "a": "No. Il programma crea il testo dal tuo modello; lo copi nella tua e-mail o nel tuo messenger."
+    },
+    {
+     "q": "Dove restano i dati degli interessati?",
+     "a": "Solo sul tuo dispositivo. Registra solo il necessario e cancella le visite vecchie – il programma lo segnala dopo il termine impostato."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Objekte und Termine eintragen",
+    "Tagesplan drucken, nachfassen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci immobili e visite",
+    "Stampi il programma, richiami"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "VisiteChiare · esempio",
+   "titel": {
+    "de": "Besichtigungen am 08.04. – Agenzia Esempio",
+    "it": "Visite dell’8/04 – Agenzia Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "09:30 Via Roma 3 · A. Esempio",
+      "it": "09:30 Via Roma 3 · A. Esempio"
+     },
+     "neben": {
+      "de": "Klingel „Esempio“",
+      "it": "citofono „Esempio“"
+     },
+     "chip": {
+      "de": "bestätigt",
+      "it": "confermata"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "10:00 Casa Mare · G. Esempio",
+      "it": "10:00 Casa Mare · G. Esempio"
+     },
+     "neben": {
+      "de": "Objektwechsel",
+      "it": "cambio immobile"
+     },
+     "chip": {
+      "de": "wenig Fahrzeit",
+      "it": "poco margine"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "11:15 Casa Mare · F. Esempio",
+      "it": "11:15 Casa Mare · F. Esempio"
+     },
+     "neben": {
+      "de": "Kontakt fehlt",
+      "it": "manca recapito"
+     },
+     "chip": {
+      "de": "geplant",
+      "it": "in programma"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "L. Esempio: Unterlagen schicken",
+      "it": "L. Esempio: inviare documenti"
+     },
+     "neben": {
+      "de": "bis 07.04.",
+      "it": "entro 7/04"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "scaduto"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Was Sie bekommen",
+     "it": "Cosa ottieni"
+    },
+    "punkte": [
+     {
+      "de": "Tagesplan zum Mitnehmen",
+      "it": "Programma del giorno da portare"
+     },
+     {
+      "de": "Bestätigungen zum Kopieren",
+      "it": "Conferme da copiare"
+     },
+     {
+      "de": "Wiedervorlage ohne Lücken",
+      "it": "Richiami senza dimenticanze"
+     }
+    ]
+   }
+  },
+  "number": 83,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Ohne Internet und ohne Konto.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Italiano e tedesco, con esempio inventato. Senza internet e senza account."
+  },
+  "erstellt": "2026-11-30T19:26:16.906Z",
+  "fertigAm": "2026-11-30"
  }
 ]
