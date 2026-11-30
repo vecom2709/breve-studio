@@ -14190,5 +14190,405 @@
   },
   "erstellt": "2026-11-30T19:26:16.906Z",
   "fertigAm": "2026-11-30"
+ },
+ {
+  "slug": "cartellicasa",
+  "brand": "CartelliCasa",
+  "produktart": {
+   "de": "Hinweisschilder für Ferienwohnungen",
+   "it": "Cartelli informativi per case vacanza"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CartelliCasa: Schilder für WLAN mit QR-Code, Mülltrennung und Check-out in drei Sprachen",
+   "it": "Anteprima di CartelliCasa: cartelli per Wi-Fi con QR code, raccolta differenziata e check-out in tre lingue"
+  },
+  "tagline": {
+   "de": "WLAN, Mülltrennung, Check-out – als Schild in drei Sprachen.",
+   "it": "Wi-Fi, differenziata, check-out – in cartelli in tre lingue."
+  },
+  "benefit": {
+   "de": "Sie wählen die Schilder, passen die Texte an und drucken sie in A4 oder A5; das WLAN-Schild hat einen QR-Code, mit dem Gäste sich ohne Abtippen verbinden.",
+   "it": "Scegli i cartelli, adatti i testi e li stampi in A4 o A5; il cartello Wi-Fi ha un QR code per collegarsi senza digitare la password."
+  },
+  "headline": {
+   "de": "Einheitliche Hinweisschilder für Ihre Unterkunft – selbst gedruckt.",
+   "it": "Cartelli uniformi per il tuo alloggio – stampati da te."
+  },
+  "intro": {
+   "de": "CartelliCasa ist ein Programm für Ihren Computer. Für WLAN, Check-out, Mülltrennung mit Abholtagen, Ruhezeiten, Rauchverbot, Energiesparen und Notfallnummern gibt es Textvorschläge auf Italienisch, Deutsch und Englisch, die Sie ändern oder durch eigene Schilder ergänzen.",
+   "it": "CartelliCasa è un programma per il tuo computer. Per Wi-Fi, check-out, raccolta differenziata con i giorni di ritiro, orari di silenzio, divieto di fumo, risparmio energetico e numeri di emergenza ci sono testi proposti in italiano, tedesco e inglese, da modificare o completare con cartelli tuoi."
+  },
+  "audience": {
+   "de": "Ferienwohnungen, B&B, Zimmervermietung und kleine Gästehäuser.",
+   "it": "Case vacanza, B&B, affittacamere e piccole strutture ricettive."
+  },
+  "job": {
+   "de": "Hausregeln und Hinweise für Gäste klar und einheitlich aushängen.",
+   "it": "Esporre regole e informazioni per gli ospiti in modo chiaro e uniforme."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, das WLAN-Passwort bleibt auf Ihrem Computer. Die Texte sind Vorschläge: Regeln und Abholtage Ihrer Gemeinde tragen Sie selbst ein.",
+   "it": "Funziona senza internet e senza account, la password Wi-Fi resta sul tuo computer. I testi sono proposte: regole e giorni di ritiro del tuo comune li inserisci tu."
+  },
+  "features": {
+   "de": [
+    "Acht Schildarten mit Textvorschlägen in IT, DE und EN, je Sprache änderbar",
+    "WLAN-Schild mit QR-Code zum Verbinden",
+    "Mülltrennung mit Abholtagen, Farbpunkt und Uhrzeit",
+    "Druck A4 oder zwei A5 je Blatt mit Schnittlinie",
+    "Warnung, wenn ein Text nicht auf das Schild passt"
+   ],
+   "it": [
+    "Otto tipi di cartello con testi proposti in IT, DE e EN, modificabili per lingua",
+    "Cartello Wi-Fi con QR code per collegarsi",
+    "Differenziata con giorni di ritiro, colore e orario",
+    "Stampa A4 o due A5 per foglio con linea di taglio",
+    "Avviso se un testo non entra nel cartello"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CartelliCasa?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Kennt CartelliCasa die Mülltrennung meiner Gemeinde?",
+     "a": "Nein. Sie tragen Fraktionen und Abholtage nach dem Kalender Ihrer Gemeinde ein; das Programm gestaltet daraus das Schild."
+    },
+    {
+     "q": "Brauchen Gäste eine App für den WLAN-QR-Code?",
+     "a": "Nein. Aktuelle Handys erkennen den Code mit der Kamera. Das Passwort steht zusätzlich lesbar auf dem Schild."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CartelliCasa?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "CartelliCasa conosce la differenziata del mio comune?",
+     "a": "No. Inserisci tu tipi di rifiuto e giorni di ritiro secondo il calendario del tuo comune; il programma crea il cartello."
+    },
+    {
+     "q": "Gli ospiti hanno bisogno di un’app per il QR del Wi-Fi?",
+     "a": "No. I telefoni recenti leggono il codice con la fotocamera. La password è anche scritta sul cartello."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Schilder wählen, Texte und Abholtage anpassen",
+    "Drucken und aushängen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Scegli i cartelli, adatti testi e giorni di ritiro",
+    "Stampi e appendi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CartelliCasa · esempio",
+   "titel": {
+    "de": "Schilder – Casa Esempio",
+    "it": "Cartelli – Casa Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "WLAN mit QR-Code",
+      "it": "Wi-Fi con QR code"
+     },
+     "neben": {
+      "de": "IT · DE · EN",
+      "it": "IT · DE · EN"
+     },
+     "chip": {
+      "de": "A5",
+      "it": "A5"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Mülltrennung",
+      "it": "Raccolta differenziata"
+     },
+     "neben": {
+      "de": "Mo Bio · Di Plastik · Do Papier",
+      "it": "lun organico · mar plastica · gio carta"
+     },
+     "chip": {
+      "de": "A4",
+      "it": "A4"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Check-out",
+      "it": "Check-out"
+     },
+     "neben": {
+      "de": "bis 10:00 Uhr",
+      "it": "entro le 10:00"
+     },
+     "chip": {
+      "de": "A5",
+      "it": "A5"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Druckbereit",
+     "it": "Pronti per la stampa"
+    },
+    "punkte": [
+     {
+      "de": "3 Schilder, 3 Sprachen",
+      "it": "3 cartelli, 3 lingue"
+     },
+     {
+      "de": "QR-Code für WLAN",
+      "it": "QR code per il Wi-Fi"
+     }
+    ]
+   }
+  },
+  "number": 84,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF."
+  },
+  "erstellt": "2026-11-30T19:30:33.088Z",
+  "fertigAm": "2026-11-30"
+ },
+ {
+  "slug": "firmachiara",
+  "brand": "FirmaChiara",
+  "produktart": {
+   "de": "E-Mail-Signaturen fürs Team",
+   "it": "Firme e-mail per il team"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 24,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von FirmaChiara: einheitliche E-Mail-Signaturen für drei Mitarbeitende mit Kopierknopf",
+   "it": "Anteprima di FirmaChiara: firme e-mail uniformi per tre persone con tasto copia"
+  },
+  "tagline": {
+   "de": "Alle im Team mit derselben, sauberen Signatur.",
+   "it": "Tutto il team con la stessa firma, ordinata."
+  },
+  "benefit": {
+   "de": "Sie tragen Firmendaten und Team einmal ein; FirmaChiara erstellt für jede Person eine einheitliche Signatur auf Deutsch, Italienisch oder zweisprachig, zum Kopieren in das E-Mail-Programm.",
+   "it": "Inserisci una volta i dati dell’attività e del team; FirmaChiara crea per ogni persona una firma uniforme in italiano, tedesco o bilingue, da copiare nel programma di posta."
+  },
+  "headline": {
+   "de": "Einheitliche E-Mail-Signaturen – ohne Bastelei.",
+   "it": "Firme e-mail uniformi – senza fatica."
+  },
+  "intro": {
+   "de": "FirmaChiara ist ein Programm für Ihren Computer. Sie wählen Vorlage und Farbe, tragen Firmendaten und Mitarbeitende mit Funktion und Durchwahl ein und kopieren je Person die formatierte Signatur oder speichern sie als Datei; eine Textfassung ohne Formatierung ist dabei.",
+   "it": "FirmaChiara è un programma per il tuo computer. Scegli modello e colore, inserisci i dati dell’attività e le persone con ruolo e numero diretto e per ognuna copi la firma formattata o la salvi come file; c’è anche la versione solo testo."
+  },
+  "audience": {
+   "de": "Kleine Betriebe und Büros mit mehreren E-Mail-Adressen, auch zweisprachig DE/IT.",
+   "it": "Piccole attività e uffici con più indirizzi e-mail, anche bilingui IT/DE."
+  },
+  "job": {
+   "de": "E-Mail-Signaturen im Team einheitlich und aktuell halten.",
+   "it": "Tenere uniformi e aggiornate le firme e-mail del team."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Die Signaturen bestehen aus Text und Farbe ohne nachgeladene Bilder oder Zählpixel. Welche Angaben Ihre Signatur enthalten muss, klären Sie bei Bedarf mit Fachleuten.",
+   "it": "Funziona senza internet e senza account. Le firme sono fatte di testo e colore, senza immagini caricate dall’esterno né pixel di tracciamento. Quali dati deve contenere la firma lo chiarisci, se serve, con un professionista."
+  },
+  "features": {
+   "de": [
+    "Drei Vorlagen (Klassisch, Kompakt, Farbbalken), Farbe frei wählbar",
+    "Je Person Deutsch, Italienisch oder zweisprachig",
+    "Formatiert kopieren, als Text kopieren oder als .htm speichern",
+    "Signaturen aus Text und Farbe, ohne Bilder und Zählpixel",
+    "Hinweise bei unvollständiger E-Mail-Adresse, Teamübersicht drucken"
+   ],
+   "it": [
+    "Tre modelli (Classico, Compatto, Barra colorata), colore a scelta",
+    "Per persona italiano, tedesco o bilingue",
+    "Copia formattata, copia come testo o salva come .htm",
+    "Firme di testo e colore, senza immagini né pixel di tracciamento",
+    "Avvisi per e-mail incomplete, stampa del riepilogo del team"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich FirmaChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Funktioniert das mit meinem E-Mail-Programm?",
+     "a": "Die formatierte Signatur wird kopiert und in den Signatur-Einstellungen eingefügt, das geht in den gängigen Programmen und Webmail-Diensten. Die Kurzanleitung beschreibt die Schritte allgemein."
+    },
+    {
+     "q": "Kann ich ein Logo einbauen?",
+     "a": "In dieser Fassung nicht: Die Signatur arbeitet mit Firmenname, Farbbalken und Text. So wird sie auch dort richtig angezeigt, wo Bilder blockiert werden."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo FirmaChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Funziona con il mio programma di posta?",
+     "a": "La firma formattata si copia e si incolla nelle impostazioni della firma, cosa possibile nei programmi e webmail più diffusi. La guida rapida descrive i passaggi in generale."
+    },
+    {
+     "q": "Posso inserire un logo?",
+     "a": "In questa versione no: la firma usa nome dell’attività, barra colorata e testo. Così si vede bene anche dove le immagini vengono bloccate."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Firmendaten, Vorlage und Team eintragen",
+    "Signaturen kopieren und einfügen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci dati, modello e team",
+    "Copi e incolli le firme"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "FirmaChiara · esempio",
+   "titel": {
+    "de": "Signaturen – Studio Esempio",
+    "it": "Firme – Studio Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Giulia Esempio · Inhaberin",
+      "it": "Giulia Esempio · Titolare"
+     },
+     "neben": {
+      "de": "zweisprachig",
+      "it": "bilingue"
+     },
+     "chip": {
+      "de": "kopieren",
+      "it": "copia"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Marco Esempio · Verwaltung",
+      "it": "Marco Esempio · Amministrazione"
+     },
+     "neben": {
+      "de": "Italienisch",
+      "it": "italiano"
+     },
+     "chip": {
+      "de": "kopieren",
+      "it": "copia"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Lena Esempio · Projekte",
+      "it": "Lena Esempio · Progetti"
+     },
+     "neben": {
+      "de": "E-Mail prüfen",
+      "it": "controlla e-mail"
+     },
+     "chip": {
+      "de": "Hinweis",
+      "it": "avviso"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Vorlage",
+     "it": "Modello"
+    },
+    "punkte": [
+     {
+      "de": "Klassisch, Farbe Petrol",
+      "it": "Classico, colore petrolio"
+     },
+     {
+      "de": "Textfassung inklusive",
+      "it": "Versione testo inclusa"
+     }
+    ]
+   }
+  },
+  "number": 85,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF."
+  },
+  "erstellt": "2026-11-30T19:30:33.088Z",
+  "fertigAm": "2026-11-30"
  }
 ]
