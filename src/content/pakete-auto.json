@@ -14590,5 +14590,626 @@
   },
   "erstellt": "2026-11-30T19:30:33.088Z",
   "fertigAm": "2026-11-30"
+ },
+ {
+  "slug": "chiusuracassa",
+  "brand": "ChiusuraCassa",
+  "produktart": {
+   "de": "Tagesabschluss mit Kassenzählung",
+   "it": "Chiusura cassa con conta contanti"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ChiusuraCassa: Kassenzählung mit Soll-Bestand, Differenz und Abschöpfung",
+   "it": "Anteprima di ChiusuraCassa: conta della cassa con contante atteso, differenza e importo da versare"
+  },
+  "tagline": {
+   "de": "Kasse zählen, Differenz sehen, Protokoll drucken.",
+   "it": "Conti la cassa, vedi la differenza, stampi il verbale."
+  },
+  "benefit": {
+   "de": "Sie tragen Stückzahlen je Schein und Münze sowie die Zahlen aus dem Kassenbericht ein; ChiusuraCassa rechnet Soll-Bestand, Differenz und den Betrag für Bank oder Tresor aus.",
+   "it": "Inserisci i pezzi per banconota e moneta e i dati del report di cassa; ChiusuraCassa calcola contante atteso, differenza e importo da versare in banca o in cassaforte."
+  },
+  "headline": {
+   "de": "Der Kassenabschluss am Abend – nachvollziehbar auf einem Blatt.",
+   "it": "La chiusura cassa della sera – chiara su un foglio."
+  },
+  "intro": {
+   "de": "ChiusuraCassa ist ein Programm für Ihren Computer. Sie zählen Scheine und Münzen, tragen Anfangsbestand, Barumsatz laut Kasse sowie Einlagen und Entnahmen ein und sehen sofort, ob die Kasse stimmt. Das Zählprotokoll drucken Sie mit Unterschriftsfeldern aus.",
+   "it": "ChiusuraCassa è un programma per il tuo computer. Conti banconote e monete, inserisci fondo iniziale, incasso contanti da registratore, versamenti e prelievi e vedi subito se la cassa quadra. Il verbale di conta si stampa con gli spazi per le firme."
+  },
+  "audience": {
+   "de": "Läden, Bars, Cafés, Bäckereien und alle Betriebe mit Bargeldkasse.",
+   "it": "Negozi, bar, caffetterie, panifici e tutte le attività con cassa contanti."
+  },
+  "job": {
+   "de": "Den Kassenbestand am Abend zählen und Differenzen festhalten.",
+   "it": "Contare la cassa a fine giornata e annotare le differenze."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, die Daten bleiben auf Ihrem Gerät. Es ist ein internes Zählprotokoll und ersetzt weder das Kassensystem noch vorgeschriebene Aufzeichnungen oder eine Steuerberatung.",
+   "it": "Funziona senza internet e senza account, i dati restano sul tuo dispositivo. È un verbale interno di conta e non sostituisce il registratore, le registrazioni obbligatorie né la consulenza fiscale."
+  },
+  "features": {
+   "de": [
+    "Zählung je Schein und Münze mit laufender Summe",
+    "Soll-Bestand aus Anfangsbestand, Barumsatz, Einlagen und Entnahmen",
+    "Differenz mit Ampel und frei wählbarer Toleranz",
+    "Abschöpfung für Bank oder Tresor und Kartendifferenz",
+    "Zählprotokoll mit Unterschriftsfeldern drucken"
+   ],
+   "it": [
+    "Conta per banconota e moneta con totale in tempo reale",
+    "Contante atteso da fondo, incasso, versamenti e prelievi",
+    "Differenza con semaforo e tolleranza a scelta",
+    "Importo da versare e differenza carte",
+    "Stampa del verbale con spazi per le firme"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ChiusuraCassa?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Ersetzt das mein Kassensystem?",
+     "a": "Nein. ChiusuraCassa ist ein internes Zählprotokoll neben Ihrem Kassensystem. Die Zahlen aus dem Tagesbericht der Kasse übertragen Sie von Hand."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ChiusuraCassa?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Sostituisce il mio registratore di cassa?",
+     "a": "No. ChiusuraCassa è un verbale interno di conta accanto al registratore. I dati del report giornaliero li riporti a mano."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Kasse zählen und Zahlen eintragen",
+    "Protokoll prüfen und drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Conti la cassa e inserisci i dati",
+    "Controlli e stampi il verbale"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ChiusuraCassa · esempio",
+   "titel": {
+    "de": "Tagesabschluss – Bar Esempio",
+    "it": "Chiusura cassa – Bar Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Gezählter Bestand",
+      "it": "Contante contato"
+     },
+     "neben": {
+      "de": "1.055,43 €",
+      "it": "1055,43 €"
+     },
+     "chip": {
+      "de": "gezählt",
+      "it": "contato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Soll-Bestand",
+      "it": "Contante atteso"
+     },
+     "neben": {
+      "de": "1.055,83 €",
+      "it": "1055,83 €"
+     },
+     "chip": {
+      "de": "laut Kasse",
+      "it": "da cassa"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Differenz",
+      "it": "Differenza"
+     },
+     "neben": {
+      "de": "−0,40 €",
+      "it": "−0,40 €"
+     },
+     "chip": {
+      "de": "in Toleranz",
+      "it": "in tolleranza"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Abschöpfung Bank",
+      "it": "Da versare in banca"
+     },
+     "neben": {
+      "de": "905,43 €",
+      "it": "905,43 €"
+     },
+     "chip": {
+      "de": "Tresor",
+      "it": "cassaforte"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Zählprotokoll",
+     "it": "Verbale di conta"
+    },
+    "punkte": [
+     {
+      "de": "Scheine und Münzen einzeln",
+      "it": "Banconote e monete una per una"
+     },
+     {
+      "de": "Unterschriftsfelder",
+      "it": "Spazi per le firme"
+     }
+    ]
+   }
+  },
+  "number": 86,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Internes Zählprotokoll – ersetzt kein Kassensystem und keine Steuerberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Verbale interno di conta – non sostituisce il registratore né la consulenza fiscale."
+  },
+  "erstellt": "2026-12-02T06:50:54.586Z",
+  "fertigAm": "2026-12-02"
+ },
+ {
+  "slug": "punteggiogara",
+  "brand": "PunteggioGara",
+  "produktart": {
+   "de": "Punkte-Simulator für Ausschreibungen",
+   "it": "Simulatore di punteggi per gare"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 49,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von PunteggioGara: Rangliste mit Technik-, Preis- und Gesamtpunkten",
+   "it": "Anteprima di PunteggioGara: graduatoria con punti tecnici, economici e totali"
+  },
+  "tagline": {
+   "de": "Vor der Abgabe durchrechnen, wo Ihr Angebot stehen könnte.",
+   "it": "Prima dell’invio, calcola dove può stare la tua offerta."
+  },
+  "benefit": {
+   "de": "Sie übernehmen Bewertungsregeln und Preisformel aus den Unterlagen und vergleichen Ihr Angebot mit angenommenen Mitbewerbern – inklusive des Abschlags, der rechnerisch für Platz 1 nötig wäre.",
+   "it": "Riporti regole di valutazione e formula del prezzo dal disciplinare e confronti la tua offerta con concorrenti ipotizzati – compreso il ribasso che servirebbe, secondo il calcolo, per il primo posto."
+  },
+  "headline": {
+   "de": "Technik und Preis gegeneinander abwägen – mit Zahlen statt Bauchgefühl.",
+   "it": "Tecnica e prezzo a confronto – con i numeri, non a sensazione."
+  },
+  "intro": {
+   "de": "PunteggioGara ist ein Programm für Ihren Computer. Sie tragen Basispreis, Höchstpunkte, Preisformel, Mindestpunkte und die technischen Kriterien mit Ihrer Schätzung ein und spielen verschiedene Preise und Mitbewerber-Annahmen durch.",
+   "it": "PunteggioGara è un programma per il tuo computer. Inserisci base di gara, punti massimi, formula del prezzo, soglia minima e i criteri tecnici con la tua stima e provi prezzi e ipotesi sui concorrenti."
+  },
+  "audience": {
+   "de": "Kleine Unternehmen, Genossenschaften und Büros, die an öffentlichen Ausschreibungen mit Punktebewertung teilnehmen.",
+   "it": "Piccole imprese, cooperative e studi che partecipano a gare pubbliche con offerta economicamente più vantaggiosa."
+  },
+  "job": {
+   "de": "Vor der Abgabe abschätzen, wie Technik- und Preispunkte zusammenwirken.",
+   "it": "Stimare prima dell’invio come si combinano punti tecnici ed economici."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Es ist ein Rechenmodell mit drei gängigen Preisformeln: Maßgeblich bleiben allein die Ausschreibungsunterlagen und die Kommission, Mitbewerberwerte sind Annahmen. Keine Rechtsberatung.",
+   "it": "Funziona senza internet e senza account. È un modello di calcolo con tre formule di prezzo diffuse: fanno fede solo i documenti di gara e la commissione, i valori dei concorrenti sono ipotesi. Non è consulenza legale."
+  },
+  "features": {
+   "de": [
+    "Drei Preisformeln: proportional zum Mindestpreis, linear zum höchsten Abschlag, Abschlag hoch Exponent",
+    "Mindestpunkte Technik und Umrechnung auf den Höchstwert",
+    "Rangliste mit Abschlag, Technik-, Preis- und Gesamtpunkten",
+    "Nötiger Abschlag für Platz 1 bei sonst gleichen Annahmen",
+    "Bericht drucken, Szenarien als Datei speichern"
+   ],
+   "it": [
+    "Tre formule: proporzionale al prezzo minimo, lineare al ribasso massimo, ribasso con esponente",
+    "Soglia minima tecnica e riparametrazione",
+    "Graduatoria con ribasso, punti tecnici, economici e totali",
+    "Ribasso necessario per il primo posto a parità di ipotesi",
+    "Stampa del report, scenari salvabili come file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich PunteggioGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Was, wenn meine Ausschreibung eine andere Formel verwendet?",
+     "a": "Enthalten sind drei verbreitete Preisformeln. Andere Formeln bildet diese Fassung nicht ab – maßgeblich sind immer die Unterlagen der Ausschreibung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo PunteggioGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "E se la mia gara usa un’altra formula?",
+     "a": "Sono incluse tre formule di prezzo diffuse. Altre formule non sono previste in questa versione – fanno sempre fede i documenti di gara."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Regeln, Kriterien und Angebote eintragen",
+    "Szenarien vergleichen und drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci regole, criteri e offerte",
+    "Confronti scenari e stampi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "PunteggioGara · esempio",
+   "titel": {
+    "de": "Grünpflege Los 2 – Beispiel",
+    "it": "Verde pubblico Lotto 2 – Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Mitbewerber A (Annahme)",
+      "it": "Concorrente A (ipotesi)"
+     },
+     "neben": {
+      "de": "97,33 Pkt.",
+      "it": "97,33 pt."
+     },
+     "chip": {
+      "de": "Platz 1",
+      "it": "1° posto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Mitbewerber B (Annahme)",
+      "it": "Concorrente B (ipotesi)"
+     },
+     "neben": {
+      "de": "85,19 Pkt.",
+      "it": "85,19 pt."
+     },
+     "chip": {
+      "de": "Platz 2",
+      "it": "2° posto"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Genossenschaft Esempio",
+      "it": "Cooperativa Esempio"
+     },
+     "neben": {
+      "de": "84,94 Pkt.",
+      "it": "84,94 pt."
+     },
+     "chip": {
+      "de": "eigenes",
+      "it": "propria"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Mitbewerber C (Annahme)",
+      "it": "Concorrente C (ipotesi)"
+     },
+     "neben": {
+      "de": "33 Pkt. Technik",
+      "it": "33 pt. tecnici"
+     },
+     "chip": {
+      "de": "unter Schwelle",
+      "it": "sotto soglia"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Für Platz 1",
+     "it": "Per il primo posto"
+    },
+    "punkte": [
+     {
+      "de": "Abschlag rechnerisch 34,4 %",
+      "it": "Ribasso calcolato 34,4 %"
+     },
+     {
+      "de": "Annahmen frei änderbar",
+      "it": "Ipotesi modificabili"
+     }
+    ]
+   }
+  },
+  "number": 87,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Rechenmodell – maßgeblich sind die Ausschreibungsunterlagen; keine Rechtsberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Modello di calcolo – fanno fede i documenti di gara; non è consulenza legale."
+  },
+  "erstellt": "2026-12-02T06:50:54.586Z",
+  "fertigAm": "2026-12-02"
+ },
+ {
+  "slug": "etichettachiara",
+  "brand": "EtichettaChiara",
+  "produktart": {
+   "de": "Preisschilder mit Grundpreis",
+   "it": "Cartellini prezzo con prezzo unitario"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 24,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von EtichettaChiara: Bogen mit Preisschildern, Grundpreis und Streichpreis",
+   "it": "Anteprima di EtichettaChiara: foglio di cartellini con prezzo unitario e prezzo barrato"
+  },
+  "tagline": {
+   "de": "Einheitliche Preisschilder, Grundpreis automatisch.",
+   "it": "Cartellini uniformi, prezzo unitario in automatico."
+  },
+  "benefit": {
+   "de": "Sie tragen Artikel mit Preis, Inhalt und Einheit ein; EtichettaChiara rechnet den Grundpreis je kg, Liter oder 100 g aus und druckt die Schilder auf A4 zum Ausschneiden.",
+   "it": "Inserisci gli articoli con prezzo, quantità e unità; EtichettaChiara calcola il prezzo al kg, al litro o per 100 g e stampa i cartellini su A4 da ritagliare."
+  },
+  "headline": {
+   "de": "Preisschilder für Regal und Theke – ordentlich und schnell gedruckt.",
+   "it": "Cartellini per scaffale e banco – ordinati e stampati in fretta."
+  },
+  "intro": {
+   "de": "EtichettaChiara ist ein Programm für Ihren Computer. Sie wählen Format (21, 8 oder 4 Schilder je A4) und Akzentfarbe, tragen Artikel mit Preis, Inhalt, Einheit und optional Streichpreis ein und drucken den Bogen mit Schnittlinien auf normalem Papier.",
+   "it": "EtichettaChiara è un programma per il tuo computer. Scegli il formato (21, 8 o 4 cartellini per A4) e il colore, inserisci gli articoli con prezzo, quantità, unità ed eventuale prezzo barrato e stampi il foglio con linee di taglio su carta normale."
+  },
+  "audience": {
+   "de": "Läden, Feinkost, Hofläden, Bäckereien und Marktstände.",
+   "it": "Negozi, gastronomie, botteghe, panifici e banchi al mercato."
+  },
+  "job": {
+   "de": "Preisschilder mit Grundpreis einheitlich erstellen und drucken.",
+   "it": "Creare e stampare cartellini uniformi con prezzo unitario."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Welche Angaben auf Ihren Preisschildern Pflicht sind, prüfen Sie selbst bzw. mit Fachleuten – das Programm rechnet und druckt, was Sie eintragen.",
+   "it": "Funziona senza internet e senza account. Quali indicazioni siano obbligatorie sui cartellini lo verifichi tu o un professionista – il programma calcola e stampa ciò che inserisci."
+  },
+  "features": {
+   "de": [
+    "Grundpreis automatisch je kg/l oder je 100 g/ml",
+    "Drei Formate: 21, 8 oder 4 Schilder je A4",
+    "Streichpreis für Angebote",
+    "Akzentfarbe, Betriebsname und Fußzeile wählbar",
+    "Hinweise bei fehlendem Preis oder Inhalt"
+   ],
+   "it": [
+    "Prezzo unitario automatico al kg/l o per 100 g/ml",
+    "Tre formati: 21, 8 o 4 cartellini per A4",
+    "Prezzo barrato per le offerte",
+    "Colore, nome dell’attività e riga in fondo a scelta",
+    "Avvisi se mancano prezzo o quantità"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich EtichettaChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Brauche ich spezielles Etikettenpapier?",
+     "a": "Nein. Gedruckt wird auf normalem A4-Papier mit Schnittlinien, im Druckdialog „Tatsächliche Größe / 100 %“ wählen."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo EtichettaChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Serve carta per etichette speciale?",
+     "a": "No. Si stampa su normale carta A4 con linee di taglio; nella finestra di stampa scegli „Dimensioni effettive / 100 %“."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Format wählen und Artikel eintragen",
+    "Bogen drucken und ausschneiden"
+   ],
+   "it": [
+    "Installi il programma",
+    "Scegli il formato e inserisci gli articoli",
+    "Stampi e ritagli il foglio"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "EtichettaChiara · esempio",
+   "titel": {
+    "de": "Preisschilder – Bottega Esempio",
+    "it": "Cartellini – Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Pistazien, geröstet · 250 g",
+      "it": "Pistacchi tostati · 250 g"
+     },
+     "neben": {
+      "de": "6,90 €",
+      "it": "6,90 €"
+     },
+     "chip": {
+      "de": "2,76 € / 100 g",
+      "it": "2,76 € / 100 g"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Olivenöl extra vergine · 750 ml",
+      "it": "Olio extravergine · 750 ml"
+     },
+     "neben": {
+      "de": "12,50 €",
+      "it": "12,50 €"
+     },
+     "chip": {
+      "de": "16,67 € / 1 l",
+      "it": "16,67 € / 1 l"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Getrocknete Tomaten · 180 g",
+      "it": "Pomodori secchi · 180 g"
+     },
+     "neben": {
+      "de": "3,80 €",
+      "it": "3,80 €"
+     },
+     "chip": {
+      "de": "2,11 € / 100 g",
+      "it": "2,11 € / 100 g"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Duftkerze · 1 Stück",
+      "it": "Candela profumata · 1 pz."
+     },
+     "neben": {
+      "de": "9,00 €",
+      "it": "9,00 €"
+     },
+     "chip": {
+      "de": "Stückpreis",
+      "it": "prezzo al pezzo"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Druckbogen A4",
+     "it": "Foglio A4"
+    },
+    "punkte": [
+     {
+      "de": "8 Schilder mit Schnittlinien",
+      "it": "8 cartellini con linee di taglio"
+     },
+     {
+      "de": "Streichpreis für Angebote",
+      "it": "Prezzo barrato per offerte"
+     }
+    ]
+   }
+  },
+  "number": 88,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Pflichtangaben auf Preisschildern prüfen Sie selbst; keine Rechtsberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Le indicazioni obbligatorie sui cartellini le verifichi tu; non è consulenza legale."
+  },
+  "erstellt": "2026-12-02T06:50:54.586Z",
+  "fertigAm": "2026-12-02"
  }
 ]
