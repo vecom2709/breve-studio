@@ -15211,5 +15211,620 @@
   },
   "erstellt": "2026-12-02T06:50:54.586Z",
   "fertigAm": "2026-12-02"
+ },
+ {
+  "slug": "fotoleggere",
+  "brand": "FotoLeggere",
+  "produktart": {
+   "de": "Bilder-Verkleinerer für die Website",
+   "it": "Riduttore di immagini per il sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von FotoLeggere: Bildliste mit Größe vorher und nachher",
+   "it": "Anteprima di FotoLeggere: elenco immagini con peso prima e dopo"
+  },
+  "tagline": {
+   "de": "Fotos webtauglich verkleinern – ohne Upload.",
+   "it": "Foto leggere per il web – senza caricarle online."
+  },
+  "benefit": {
+   "de": "Sie ziehen Ihre Fotos ins Programm; FotoLeggere speichert verkleinerte Kopien in der gewünschten Breite, ohne Kameradaten und Standort, mit sauberen Dateinamen.",
+   "it": "Trascini le foto nel programma; FotoLeggere salva copie ridotte alla larghezza scelta, senza dati della fotocamera e posizione, con nomi file ordinati."
+  },
+  "headline": {
+   "de": "Große Handyfotos in handliche Website-Bilder verwandeln.",
+   "it": "Trasforma le grandi foto del telefono in immagini pratiche per il sito."
+  },
+  "intro": {
+   "de": "FotoLeggere ist ein Programm für Ihren Computer. Sie wählen Zielbreite, Format (JPEG oder WebP) und Qualität, ziehen Fotos hinein und speichern die Kopien einzeln oder als ZIP. Die Bilder werden nur auf Ihrem Computer verarbeitet.",
+   "it": "FotoLeggere è un programma per il tuo computer. Scegli larghezza, formato (JPEG o WebP) e qualità, trascini le foto e salvi le copie una per una o in un file ZIP. Le immagini vengono elaborate solo sul tuo computer."
+  },
+  "audience": {
+   "de": "Betriebe, die ihre Website, ihren Shop oder Blog selbst mit Fotos pflegen.",
+   "it": "Attività che aggiornano da sole sito, negozio online o blog con le proprie foto."
+  },
+  "job": {
+   "de": "Fotos vor dem Hochladen auf die passende Größe bringen.",
+   "it": "Portare le foto alla misura giusta prima di caricarle."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto; die Originale bleiben unverändert. Für die Rechte an den Bildern sind Sie selbst verantwortlich.",
+   "it": "Funziona senza internet e senza account; gli originali restano invariati. I diritti sulle immagini restano una tua responsabilità."
+  },
+  "features": {
+   "de": [
+    "Zielbreite 400 bis 1600 px, nie vergrößert",
+    "JPEG oder WebP in drei Qualitätsstufen",
+    "Ohne Kameradaten und Standort (GPS)",
+    "Dateinamen aus einem Stichwort",
+    "Einzeln oder alle als ZIP speichern"
+   ],
+   "it": [
+    "Larghezza da 400 a 1600 px, mai ingrandite",
+    "JPEG o WebP in tre livelli di qualità",
+    "Senza dati della fotocamera e posizione (GPS)",
+    "Nomi file da una parola chiave",
+    "Salva una per una o tutte in ZIP"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich FotoLeggere?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Werden meine Fotos irgendwohin hochgeladen?",
+     "a": "Nein. FotoLeggere arbeitet ohne Internetverbindung; die Bilder werden nur auf Ihrem Computer verarbeitet."
+    },
+    {
+     "q": "Was passiert mit meinen Originalen?",
+     "a": "Nichts. Es werden neue Kopien gespeichert, die Originale bleiben unverändert."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo FotoLeggere?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Le mie foto vengono caricate da qualche parte?",
+     "a": "No. FotoLeggere funziona senza connessione internet; le immagini vengono elaborate solo sul tuo computer."
+    },
+    {
+     "q": "Cosa succede ai miei originali?",
+     "a": "Nulla. Vengono salvate nuove copie, gli originali restano invariati."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Breite und Format wählen, Fotos hineinziehen",
+    "Kopien speichern und hochladen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Scegli larghezza e formato, trascini le foto",
+    "Salvi le copie e le carichi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "FotoLeggere · esempio",
+   "titel": {
+    "de": "Bilder für die Website – Beispiel",
+    "it": "Immagini per il sito – esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "trattoria-esempio-01.jpg",
+      "it": "trattoria-esempio-01.jpg"
+     },
+     "neben": {
+      "de": "1200 × 800",
+      "it": "1200 × 800"
+     },
+     "chip": {
+      "de": "ohne GPS",
+      "it": "senza GPS"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "trattoria-esempio-02.jpg",
+      "it": "trattoria-esempio-02.jpg"
+     },
+     "neben": {
+      "de": "1200 × 800",
+      "it": "1200 × 800"
+     },
+     "chip": {
+      "de": "JPEG 75 %",
+      "it": "JPEG 75 %"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "trattoria-esempio-03.jpg",
+      "it": "trattoria-esempio-03.jpg"
+     },
+     "neben": {
+      "de": "1200 × 900",
+      "it": "1200 × 900"
+     },
+     "chip": {
+      "de": "aus PNG",
+      "it": "da PNG"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Speichern",
+     "it": "Salvataggio"
+    },
+    "punkte": [
+     {
+      "de": "Einzeln oder als ZIP",
+      "it": "Una per una o in ZIP"
+     },
+     {
+      "de": "Originale bleiben unverändert",
+      "it": "Gli originali restano invariati"
+     }
+    ]
+   }
+  },
+  "number": 89,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit Beispiel-Bildliste (erfunden) als PDF. Die Bilder werden nur auf Ihrem Computer verarbeitet; für die Bildrechte sind Sie selbst verantwortlich.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio di elenco immagini (inventato) in PDF. Le immagini vengono elaborate solo sul tuo computer; i diritti sulle immagini restano una tua responsabilità."
+  },
+  "erstellt": "2026-12-03T06:52:26.238Z",
+  "fertigAm": "2026-12-03"
+ },
+ {
+  "slug": "letturachiara",
+  "brand": "LetturaChiara",
+  "produktart": {
+   "de": "Lesbarkeits-Check für Website-Texte",
+   "it": "Controllo leggibilità dei testi web"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 34,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von LetturaChiara: Lesbarkeits-Bericht mit markierten langen Sätzen",
+   "it": "Anteprima di LetturaChiara: rapporto di leggibilità con frasi lunghe evidenziate"
+  },
+  "tagline": {
+   "de": "Lange Sätze und schwere Wörter in Website-Texten finden.",
+   "it": "Trova frasi lunghe e parole difficili nei testi del sito."
+  },
+  "benefit": {
+   "de": "Sie fügen Ihre Website-Texte abschnittsweise ein; LetturaChiara zeigt Satzlängen, einen Lesbarkeits-Richtwert und markiert lange Sätze, lange Wörter und Füllwörter.",
+   "it": "Incolli i testi del sito a sezioni; LetturaChiara mostra la lunghezza delle frasi, un indice di leggibilità ed evidenzia frasi lunghe, parole lunghe e riempitive."
+  },
+  "headline": {
+   "de": "Website-Texte prüfen – Abschnitt für Abschnitt, auf Deutsch und Italienisch.",
+   "it": "Controlla i testi del sito – sezione per sezione, in italiano e tedesco."
+  },
+  "intro": {
+   "de": "LetturaChiara ist ein Programm für Ihren Computer. Für deutsche Texte rechnet es den Flesch-Index nach Amstad, für italienische den Gulpease-Index, und druckt einen Bericht mit Hinweisen zum Überarbeiten.",
+   "it": "LetturaChiara è un programma per il tuo computer. Per i testi italiani calcola l’indice Gulpease, per quelli tedeschi l’indice di Flesch secondo Amstad, e stampa un rapporto con indicazioni per la revisione."
+  },
+  "audience": {
+   "de": "Betriebe und Vereine, die ihre Website-Texte selbst schreiben oder übersetzen lassen.",
+   "it": "Attività e associazioni che scrivono da sé i testi del sito o li fanno tradurre."
+  },
+  "job": {
+   "de": "Website-Texte vor der Veröffentlichung auf Verständlichkeit prüfen.",
+   "it": "Verificare la chiarezza dei testi del sito prima di pubblicarli."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto; Ihre Texte bleiben auf dem Gerät. Die Richtwerte sind Formeln und ersetzen kein Lektorat.",
+   "it": "Funziona senza internet e senza account; i testi restano sul dispositivo. Gli indici sono formule e non sostituiscono una revisione."
+  },
+  "features": {
+   "de": [
+    "Richtwert je Abschnitt und gesamt (Flesch-Amstad / Gulpease)",
+    "Lange Sätze im Text gelb markiert",
+    "Lange Wörter, Füllwörter und Wiederholungen",
+    "Grenze für lange Sätze wählbar (15/20/25 Wörter)",
+    "Bericht drucken oder als PDF speichern"
+   ],
+   "it": [
+    "Indice per sezione e totale (Gulpease / Flesch-Amstad)",
+    "Frasi lunghe evidenziate in giallo",
+    "Parole lunghe, riempitive e ripetizioni",
+    "Soglia per frasi lunghe a scelta (15/20/25 parole)",
+    "Stampa il rapporto o salvalo in PDF"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich LetturaChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Schreibt LetturaChiara meine Texte um?",
+     "a": "Nein. Das Programm zeigt, wo Sätze lang oder Wörter schwer sind; überarbeiten tun Sie selbst."
+    },
+    {
+     "q": "Kann ich deutsche und italienische Texte prüfen?",
+     "a": "Ja. Die Sprache der Texte wählen Sie unabhängig von der Programmsprache."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo LetturaChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "LetturaChiara riscrive i miei testi?",
+     "a": "No. Il programma mostra dove le frasi sono lunghe o le parole difficili; la revisione la fai tu."
+    },
+    {
+     "q": "Posso controllare testi italiani e tedeschi?",
+     "a": "Sì. La lingua dei testi si sceglie indipendentemente dalla lingua del programma."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Texte abschnittsweise einfügen",
+    "Bericht lesen und Texte überarbeiten"
+   ],
+   "it": [
+    "Installi il programma",
+    "Incolli i testi a sezioni",
+    "Leggi il rapporto e rivedi i testi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "LetturaChiara · esempio",
+   "titel": {
+    "de": "Lesbarkeits-Bericht – Beispiel",
+    "it": "Rapporto di leggibilità – esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Startseite – Einleitung",
+      "it": "Home – Introduzione"
+     },
+     "neben": {
+      "de": "7 Wörter/Satz",
+      "it": "6,8 parole/frase"
+     },
+     "chip": {
+      "de": "gut lesbar",
+      "it": "facile"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Startseite – Über uns",
+      "it": "Home – Chi siamo"
+     },
+     "neben": {
+      "de": "1 langer Satz",
+      "it": "1 frase lunga"
+     },
+     "chip": {
+      "de": "schwer lesbar",
+      "it": "difficile"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Reservierung – Hinweise",
+      "it": "Prenotazioni – Avvisi"
+     },
+     "neben": {
+      "de": "8 Wörter/Satz",
+      "it": "8 parole/frase"
+     },
+     "chip": {
+      "de": "Richtwert 50",
+      "it": "indice 79"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Im Bericht",
+     "it": "Nel rapporto"
+    },
+    "punkte": [
+     {
+      "de": "Lange Sätze markiert",
+      "it": "Frasi lunghe evidenziate"
+     },
+     {
+      "de": "Füllwörter und lange Wörter",
+      "it": "Parole riempitive e lunghe"
+     }
+    ]
+   }
+  },
+  "number": 90,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit Beispiel-Bericht (erfunden) als PDF. Die Richtwerte sind Formeln und ersetzen kein Lektorat.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con rapporto di esempio (inventato) in PDF. Gli indici sono formule e non sostituiscono una revisione."
+  },
+  "erstellt": "2026-12-03T06:52:26.238Z",
+  "fertigAm": "2026-12-03"
+ },
+ {
+  "slug": "mancechiare",
+  "brand": "ManceChiare",
+  "produktart": {
+   "de": "Trinkgeld-Verteiler fürs Team",
+   "it": "Ripartizione mance per il team"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 24,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ManceChiare: Trinkgeld-Verteilung nach Stunden mit Beträgen je Person",
+   "it": "Anteprima di ManceChiare: ripartizione mance per ore con importi per persona"
+  },
+  "tagline": {
+   "de": "Trinkgeld nachvollziehbar aufteilen – nach Ihrer Regel.",
+   "it": "Ripartisci le mance in modo chiaro, con la vostra regola."
+  },
+  "benefit": {
+   "de": "Sie tragen die Trinkgeld-Eingänge und die Stunden des Teams ein; ManceChiare rechnet die Anteile, rundet ab, zeigt den Rest und druckt eine Quittungsliste.",
+   "it": "Inserisci le mance incassate e le ore del team; ManceChiare calcola le quote, arrotonda per difetto, mostra il resto e stampa una lista ricevute."
+  },
+  "headline": {
+   "de": "Wer bekommt wie viel? Trinkgeld klar verteilt, Woche für Woche.",
+   "it": "Chi riceve quanto? Mance ripartite con chiarezza, settimana per settimana."
+  },
+  "intro": {
+   "de": "ManceChiare ist ein Programm für Ihren Computer. Sie wählen die Regel – nach Stunden, nach Stunden × Punkte oder zu gleichen Teilen – und die Rundung. Das Programm verteilt nie mehr, als eingenommen wurde.",
+   "it": "ManceChiare è un programma per il tuo computer. Scegli la regola – in base alle ore, ore × punti o in parti uguali – e l’arrotondamento. Il programma non ripartisce mai più di quanto incassato."
+  },
+  "audience": {
+   "de": "Restaurants, Bars, Cafés, Pizzerien und Hotels mit Team.",
+   "it": "Ristoranti, bar, caffè, pizzerie e hotel con personale."
+  },
+  "job": {
+   "de": "Gesammeltes Trinkgeld nach einer festen Regel aufs Team verteilen.",
+   "it": "Ripartire le mance raccolte tra il team con una regola fissa."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. ManceChiare rechnet nur die Aufteilung – wie Trinkgeld steuerlich und arbeitsrechtlich zu behandeln ist, klären Sie mit Ihrer Lohnbuchhaltung.",
+   "it": "Funziona senza internet e senza account. ManceChiare calcola solo la ripartizione – il trattamento fiscale e contrattuale delle mance va verificato con il consulente del lavoro."
+  },
+  "features": {
+   "de": [
+    "Eingänge je Tag, bar und Karte getrennt",
+    "Drei Regeln: Stunden, Stunden × Punkte, gleiche Teile",
+    "Abrunden auf 0,50 €, 1 € oder Cent – Rest wird angezeigt",
+    "Hinweise bei fehlenden Stunden oder Daten",
+    "Quittungsliste zum Unterschreiben"
+   ],
+   "it": [
+    "Incassi per giorno, contanti e carta separati",
+    "Tre regole: ore, ore × punti, parti uguali",
+    "Arrotondamento a 0,50 €, 1 € o centesimo – il resto è indicato",
+    "Avvisi se mancano ore o date",
+    "Lista ricevute da firmare"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ManceChiare?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Welche Regel ist die richtige?",
+     "a": "Das entscheiden Sie im Team. ManceChiare bietet drei gängige Regeln und rechnet sie nachvollziehbar aus."
+    },
+    {
+     "q": "Was passiert mit Rundungsresten?",
+     "a": "Beträge werden abgerundet; der Rest wird angezeigt und kann in den nächsten Zeitraum übernommen werden."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ManceChiare?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Qual è la regola giusta?",
+     "a": "Lo decidete in squadra. ManceChiare offre tre regole comuni e le calcola in modo trasparente."
+    },
+    {
+     "q": "Cosa succede ai resti dell’arrotondamento?",
+     "a": "Gli importi vengono arrotondati per difetto; il resto viene indicato e può passare al periodo successivo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Eingänge und Stunden eintragen",
+    "Verteilung und Quittungen drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci incassi e ore",
+    "Stampi ripartizione e ricevute"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ManceChiare · esempio",
+   "titel": {
+    "de": "Trinkgeld – Trattoria Esempio",
+    "it": "Mance – Trattoria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Giulia (Esempio) · 38 Std.",
+      "it": "Giulia (Esempio) · 38 ore"
+     },
+     "neben": {
+      "de": "152,50 €",
+      "it": "152,50 €"
+     },
+     "chip": {
+      "de": "27,1 %",
+      "it": "27,1 %"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Toni (Esempio) · 40 Std.",
+      "it": "Toni (Esempio) · 40 ore"
+     },
+     "neben": {
+      "de": "160,50 €",
+      "it": "160,50 €"
+     },
+     "chip": {
+      "de": "28,6 %",
+      "it": "28,6 %"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Luca (Esempio) · 12 Std. × 0,5",
+      "it": "Luca (Esempio) · 12 ore × 0,5"
+     },
+     "neben": {
+      "de": "24,00 €",
+      "it": "24,00 €"
+     },
+     "chip": {
+      "de": "4,3 %",
+      "it": "4,3 %"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Rundungsrest",
+      "it": "Resto arrotondamento"
+     },
+     "neben": {
+      "de": "0,70 €",
+      "it": "0,70 €"
+     },
+     "chip": {
+      "de": "bleibt in der Kasse",
+      "it": "resta in cassa"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Woche 23.–29.11.",
+     "it": "Settimana 23–29/11"
+    },
+    "punkte": [
+     {
+      "de": "562,20 € eingenommen",
+      "it": "562,20 € incassati"
+     },
+     {
+      "de": "Quittungsliste zum Unterschreiben",
+      "it": "Lista ricevute da firmare"
+     }
+    ]
+   }
+  },
+  "number": 91,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Rechnet nur die Aufteilung; keine Steuer- oder Lohnberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Calcola solo la ripartizione; non è consulenza fiscale o del lavoro."
+  },
+  "erstellt": "2026-12-03T06:52:26.238Z",
+  "fertigAm": "2026-12-03"
  }
 ]
