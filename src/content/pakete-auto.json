@@ -15826,5 +15826,634 @@
   },
   "erstellt": "2026-12-03T06:52:26.238Z",
   "fertigAm": "2026-12-03"
+ },
+ {
+  "slug": "variantebando",
+  "brand": "VarianteBando",
+  "produktart": {
+   "de": "Umschichtungs-Planer für Förderprojekte",
+   "it": "Pianificatore variazioni per progetti"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von VarianteBando: Kostenpositionen alt und neu mit Verschiebung in Prozent",
+   "it": "Anteprima di VarianteBando: voci di costo prima e dopo con variazione in percentuale"
+  },
+  "tagline": {
+   "de": "Budget umschichten – mit klarer Begründung je Position.",
+   "it": "Rimodula il budget, con una motivazione per ogni voce."
+  },
+  "benefit": {
+   "de": "Sie tragen bisherigen und neuen Kostenplan ein; VarianteBando zeigt die Verschiebung je Position, prüft Ihre Grenzen und druckt eine Übersicht mit Begründungen.",
+   "it": "Inserisci il piano dei costi attuale e quello nuovo; VarianteBando mostra lo spostamento per voce, controlla i tuoi limiti e stampa un prospetto con le motivazioni."
+  },
+  "headline": {
+   "de": "Wenn sich im Förderprojekt etwas ändert: Umschichtung sauber vorbereiten.",
+   "it": "Quando il progetto cambia: prepara la variazione di budget in modo ordinato."
+  },
+  "intro": {
+   "de": "VarianteBando ist ein Programm für Ihren Computer. Es stellt den bewilligten und den geplanten neuen Kostenplan gegenüber, rechnet Differenzen in Euro und Prozent und markiert Positionen über der Grenze, die Sie aus Ihren Förderregeln eintragen.",
+   "it": "VarianteBando è un programma per il tuo computer. Mette a confronto il piano dei costi approvato e quello nuovo, calcola le differenze in euro e in percentuale e segnala le voci oltre il limite che inserisci in base alle regole del tuo bando."
+  },
+  "audience": {
+   "de": "Betriebe, Vereine und Freiberufler mit laufendem Förderprojekt.",
+   "it": "Imprese, associazioni e professionisti con un progetto finanziato in corso."
+  },
+  "job": {
+   "de": "Eine Budget-Umschichtung übersichtlich vorbereiten und begründen.",
+   "it": "Preparare e motivare in modo chiaro una rimodulazione del budget."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. VarianteBando rechnet und gliedert nur – ob und wie eine Änderung zulässig ist, regeln Ihre Förderbedingungen und die Förderstelle.",
+   "it": "Funziona senza internet e senza account. VarianteBando calcola e organizza soltanto – se e come una variazione è ammessa lo stabiliscono il bando e l’ente finanziatore."
+  },
+  "features": {
+   "de": [
+    "Bewilligter und neuer Kostenplan nebeneinander",
+    "Differenz je Position in Euro und Prozent",
+    "Eigene Grenze in Prozent mit Status je Position",
+    "Umschichtungsvolumen und Hinweise bei fehlender Begründung",
+    "Übersicht mit Begründungen und Unterschriftsfeld als PDF"
+   ],
+   "it": [
+    "Piano approvato e nuovo piano affiancati",
+    "Differenza per voce in euro e percentuale",
+    "Limite percentuale personalizzato con stato per voce",
+    "Volume della variazione e avvisi se manca la motivazione",
+    "Prospetto con motivazioni e spazio firma in PDF"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich VarianteBando?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Kennt VarianteBando die Regeln meines Förderprogramms?",
+     "a": "Nein. Sie tragen die Grenze selbst ein, z. B. aus Ihrem Bewilligungsbescheid. Das Programm rechnet und markiert, entscheidet aber nichts."
+    },
+    {
+     "q": "Ersetzt die Übersicht den offiziellen Änderungsantrag?",
+     "a": "Nein. Sie ist eine Arbeitsgrundlage; den Antrag stellen Sie auf dem Weg, den Ihre Förderstelle vorsieht."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo VarianteBando?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "VarianteBando conosce le regole del mio bando?",
+     "a": "No. Il limite lo inserisci tu, ad esempio dal decreto di concessione. Il programma calcola e segnala, ma non decide nulla."
+    },
+    {
+     "q": "Il prospetto sostituisce la richiesta ufficiale di variazione?",
+     "a": "No. È una base di lavoro; la richiesta va presentata nel modo previsto dall’ente finanziatore."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Alten und neuen Kostenplan eintragen",
+    "Übersicht mit Begründungen drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci piano attuale e nuovo",
+    "Stampi il prospetto con motivazioni"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "VarianteBando · esempio",
+   "titel": {
+    "de": "Umschichtung – Progetto Esempio",
+    "it": "Variazione – Progetto Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Personal (Esempio)",
+      "it": "Personale (Esempio)"
+     },
+     "neben": {
+      "de": "−2.000 €",
+      "it": "−2.000 €"
+     },
+     "chip": {
+      "de": "−8,0 %",
+      "it": "−8,0 %"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Ausstattung (Esempio)",
+      "it": "Attrezzature (Esempio)"
+     },
+     "neben": {
+      "de": "+3.500 €",
+      "it": "+3.500 €"
+     },
+     "chip": {
+      "de": "+23,3 % über Grenze",
+      "it": "+23,3 % oltre limite"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Beratung (Esempio)",
+      "it": "Consulenze (Esempio)"
+     },
+     "neben": {
+      "de": "−1.500 €",
+      "it": "−1.500 €"
+     },
+     "chip": {
+      "de": "−15,0 %",
+      "it": "−15,0 %"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Gesamtbudget",
+      "it": "Budget totale"
+     },
+     "neben": {
+      "de": "±0 €",
+      "it": "±0 €"
+     },
+     "chip": {
+      "de": "unverändert",
+      "it": "invariato"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Grenze: 20 %",
+     "it": "Limite: 20 %"
+    },
+    "punkte": [
+     {
+      "de": "Begründung je Position",
+      "it": "Motivazione per voce"
+     },
+     {
+      "de": "Übersicht als PDF",
+      "it": "Prospetto in PDF"
+     }
+    ]
+   }
+  },
+  "number": 92,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Rechen- und Gliederungshilfe; ersetzt weder den offiziellen Änderungsantrag noch eine Beratung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Strumento di calcolo e organizzazione; non sostituisce la richiesta ufficiale di variazione né una consulenza."
+  },
+  "erstellt": "2026-12-04T17:28:34.311Z",
+  "fertigAm": "2026-12-04"
+ },
+ {
+  "slug": "sollecitochiaro",
+  "brand": "SollecitoChiaro",
+  "produktart": {
+   "de": "Zahlungserinnerungen für offene Posten",
+   "it": "Solleciti per fatture non pagate"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SollecitoChiaro: offene Rechnungen mit Tagen überfällig und Erinnerungsstufe",
+   "it": "Anteprima di SollecitoChiaro: fatture aperte con giorni di ritardo e livello di sollecito"
+  },
+  "tagline": {
+   "de": "Offene Rechnungen im Blick – höflich erinnern, DE oder IT.",
+   "it": "Fatture aperte in vista – sollecita con garbo, IT o DE."
+  },
+  "benefit": {
+   "de": "Sie tragen offene Rechnungen ein; SollecitoChiaro zeigt, was wie lange überfällig ist, und erstellt freundliche Erinnerungsbriefe in drei Stufen auf Deutsch oder Italienisch.",
+   "it": "Inserisci le fatture aperte; SollecitoChiaro mostra cosa è scaduto e da quanto, e prepara lettere di sollecito cortesi in tre livelli, in italiano o tedesco."
+  },
+  "headline": {
+   "de": "Wer schuldet noch was? Offene Posten ordnen und freundlich erinnern.",
+   "it": "Chi deve ancora pagare? Ordina le fatture aperte e sollecita con garbo."
+  },
+  "intro": {
+   "de": "SollecitoChiaro ist ein Programm für Ihren Computer. Es führt eine Liste offener Rechnungen mit Fälligkeit, Teilzahlungen und Erinnerungsstufe und schreibt je Rechnung einen Brief mit neuer Zahlungsfrist – zum Drucken oder als PDF.",
+   "it": "SollecitoChiaro è un programma per il tuo computer. Tiene un elenco delle fatture aperte con scadenza, acconti e livello di sollecito e prepara per ogni fattura una lettera con nuovo termine di pagamento – da stampare o salvare in PDF."
+  },
+  "audience": {
+   "de": "Handwerker, Dienstleister, Händler und Freiberufler.",
+   "it": "Artigiani, fornitori di servizi, negozi e professionisti."
+  },
+  "job": {
+   "de": "Offene Rechnungen überblicken und Zahlungserinnerungen schreiben.",
+   "it": "Tenere d’occhio le fatture aperte e scrivere i solleciti."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, Kundendaten bleiben auf Ihrem Gerät. Die Briefe sind höfliche Vorlagen ohne Zinsen oder Gebühren – keine Rechtsberatung.",
+   "it": "Funziona senza internet e senza account, i dati dei clienti restano sul tuo dispositivo. Le lettere sono modelli cortesi senza interessi o spese – non è consulenza legale."
+  },
+  "features": {
+   "de": [
+    "Liste offener Rechnungen mit Teilzahlungen",
+    "Tage überfällig mit Ampel, Summe offen und überfällig",
+    "Erinnerungsbriefe in drei Stufen mit neuer Frist",
+    "Briefsprache je Kunde: Deutsch oder Italienisch",
+    "Hinweise: überfällig ohne Erinnerung, nächste Stufe prüfen"
+   ],
+   "it": [
+    "Elenco fatture aperte con acconti",
+    "Giorni di ritardo con semaforo, totale aperto e scaduto",
+    "Lettere di sollecito in tre livelli con nuovo termine",
+    "Lingua della lettera per cliente: italiano o tedesco",
+    "Avvisi: scaduta senza sollecito, valutare il livello successivo"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SollecitoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Berechnet SollecitoChiaro Verzugszinsen oder Mahngebühren?",
+     "a": "Nein. Die Briefe sind freundliche Erinnerungen ohne Zinsen und Gebühren. Für rechtliche Schritte wenden Sie sich an Fachleute."
+    },
+    {
+     "q": "Kann ich die Brieftexte anpassen?",
+     "a": "Ja, für jede Stufe gibt es ein Feld für einen eigenen Zusatzsatz; Absender, Bankverbindung und Frist tragen Sie selbst ein."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SollecitoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "SollecitoChiaro calcola interessi di mora o spese?",
+     "a": "No. Le lettere sono promemoria cortesi senza interessi né spese. Per azioni legali rivolgiti a un professionista."
+    },
+    {
+     "q": "Posso adattare i testi delle lettere?",
+     "a": "Sì, per ogni livello c’è un campo per una frase aggiuntiva; mittente, coordinate bancarie e termine li inserisci tu."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Offene Rechnungen eintragen",
+    "Übersicht und Briefe drucken"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci le fatture aperte",
+    "Stampi prospetto e lettere"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SollecitoChiaro · esempio",
+   "titel": {
+    "de": "Offene Rechnungen – Ditta Esempio",
+    "it": "Fatture aperte – Ditta Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Rossi Esempio · Nr. 41",
+      "it": "Rossi Esempio · n. 41"
+     },
+     "neben": {
+      "de": "480,00 €",
+      "it": "480,00 €"
+     },
+     "chip": {
+      "de": "34 Tage · 2. Erinnerung",
+      "it": "34 giorni · 2° sollecito"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Bar Esempio · Nr. 47",
+      "it": "Bar Esempio · n. 47"
+     },
+     "neben": {
+      "de": "125,00 €",
+      "it": "125,00 €"
+     },
+     "chip": {
+      "de": "9 Tage · 1. Erinnerung",
+      "it": "9 giorni · 1° sollecito"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Huber Esempio · Nr. 52",
+      "it": "Huber Esempio · n. 52"
+     },
+     "neben": {
+      "de": "760,00 €",
+      "it": "760,00 €"
+     },
+     "chip": {
+      "de": "noch nicht fällig",
+      "it": "non ancora scaduta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Summe offen",
+      "it": "Totale aperto"
+     },
+     "neben": {
+      "de": "1.365,00 €",
+      "it": "1.365,00 €"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Briefe DE und IT",
+     "it": "Lettere IT e DE"
+    },
+    "punkte": [
+     {
+      "de": "Drei Stufen, höflich formuliert",
+      "it": "Tre livelli, toni cortesi"
+     },
+     {
+      "de": "Neue Frist automatisch",
+      "it": "Nuovo termine automatico"
+     }
+    ]
+   }
+  },
+  "number": 93,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Höfliche Briefvorlagen ohne Zinsen oder Gebühren; keine Rechtsberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Modelli di lettera cortesi senza interessi né spese; non è consulenza legale."
+  },
+  "erstellt": "2026-12-04T17:28:34.311Z",
+  "fertigAm": "2026-12-04"
+ },
+ {
+  "slug": "rapportinochiaro",
+  "brand": "RapportinoChiaro",
+  "produktart": {
+   "de": "Arbeitsbericht für Handwerker-Einsätze",
+   "it": "Rapportino di intervento per artigiani"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von RapportinoChiaro: Einsatzbericht mit Arbeitszeiten, Material und Unterschriftsfeld",
+   "it": "Anteprima di RapportinoChiaro: rapportino con ore di lavoro, materiali e spazio firma"
+  },
+  "tagline": {
+   "de": "Einsatz dokumentieren: Zeiten, Material, Unterschrift.",
+   "it": "Documenta l’intervento: ore, materiali, firma."
+  },
+  "benefit": {
+   "de": "Sie tragen Arbeitszeiten, Material und ausgeführte Arbeiten ein; RapportinoChiaro rechnet Stunden und Summen und druckt einen Bericht zum Unterschreiben für Kunde und Monteur.",
+   "it": "Inserisci ore, materiali e lavori svolti; RapportinoChiaro calcola ore e totali e stampa un rapportino da firmare per cliente e tecnico."
+  },
+  "headline": {
+   "de": "Nach dem Einsatz: ein sauberer Bericht statt Zettelwirtschaft.",
+   "it": "Dopo l’intervento: un rapportino ordinato invece di foglietti sparsi."
+  },
+  "intro": {
+   "de": "RapportinoChiaro ist ein Programm für Ihren Computer oder Ihr Tablet. Je Einsatz erfassen Sie Personen mit Von–Bis-Zeiten und Pausen, Material mit Menge und auf Wunsch Preis, Anfahrt und offene Punkte – und drucken den Bericht als PDF.",
+   "it": "RapportinoChiaro è un programma per il tuo computer o tablet. Per ogni intervento registri persone con orari e pause, materiali con quantità e, se vuoi, prezzo, trasferta e punti aperti – e stampi il rapportino in PDF."
+  },
+  "audience": {
+   "de": "Elektriker, Installateure, Maler, Gärtner, Techniker und Hausmeisterdienste.",
+   "it": "Elettricisti, idraulici, imbianchini, giardinieri, tecnici e servizi di manutenzione."
+  },
+  "job": {
+   "de": "Einen Einsatz nachvollziehbar dokumentieren und gegenzeichnen lassen.",
+   "it": "Documentare un intervento in modo chiaro e farlo controfirmare."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, auch unterwegs. Preise lassen sich auf dem Bericht ausblenden, wenn der Kunde nur Zeiten und Material sehen soll.",
+   "it": "Funziona senza internet e senza account, anche in giro. I prezzi si possono nascondere sul rapportino se il cliente deve vedere solo ore e materiali."
+  },
+  "features": {
+   "de": [
+    "Arbeitszeiten je Person mit Pausen, auch über Mitternacht",
+    "Materialliste mit Menge, Einheit und optionalem Preis",
+    "Preise ein- oder ausblendbar, Summen netto",
+    "Status: erledigt, Folgetermin nötig oder Material bestellt",
+    "Unterschriftsfelder für Kunde und Monteur"
+   ],
+   "it": [
+    "Ore per persona con pause, anche oltre la mezzanotte",
+    "Elenco materiali con quantità, unità e prezzo facoltativo",
+    "Prezzi visibili o nascosti, totali netti",
+    "Stato: completato, nuovo intervento o materiale da ordinare",
+    "Spazi firma per cliente e tecnico"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich RapportinoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – eine bebilderte Kurzanleitung liegt bei. Für Mac gibt es eine ZIP-Datei. Kein Konto, keine Internetverbindung nötig."
+    },
+    {
+     "q": "Ersetzt der Bericht eine Rechnung?",
+     "a": "Nein. Er dokumentiert den Einsatz; die Rechnung erstellen Sie wie gewohnt mit Ihrem Rechnungsprogramm."
+    },
+    {
+     "q": "Kann ich mehrere Einsätze speichern?",
+     "a": "Ja, jeden Bericht als eigene Datei. Das Programm merkt sich außerdem den letzten Stand auf dem Gerät."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo RapportinoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – con una guida illustrata. Per Mac c’è un file ZIP. Nessun account, nessuna connessione internet necessaria."
+    },
+    {
+     "q": "Il rapportino sostituisce la fattura?",
+     "a": "No. Documenta l’intervento; la fattura la emetti come sempre con il tuo programma di fatturazione."
+    },
+    {
+     "q": "Posso salvare più interventi?",
+     "a": "Sì, ogni rapportino come file separato. Il programma ricorda anche l’ultimo stato sul dispositivo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Zeiten und Material eintragen",
+    "Bericht drucken und unterschreiben"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci ore e materiali",
+    "Stampi e fai firmare il rapportino"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "RapportinoChiaro · esempio",
+   "titel": {
+    "de": "Einsatz – Condominio Esempio",
+    "it": "Intervento – Condominio Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Marco (Esempio) 08:00–12:30",
+      "it": "Marco (Esempio) 08:00–12:30"
+     },
+     "neben": {
+      "de": "4,5 Std.",
+      "it": "4,5 ore"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Ivan (Esempio) 08:00–12:00",
+      "it": "Ivan (Esempio) 08:00–12:00"
+     },
+     "neben": {
+      "de": "4,0 Std.",
+      "it": "4,0 ore"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Kabel 3×2,5 mm²",
+      "it": "Cavo 3×2,5 mm²"
+     },
+     "neben": {
+      "de": "25 m",
+      "it": "25 m"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Status",
+      "it": "Stato"
+     },
+     "neben": {
+      "de": "Folgetermin nötig",
+      "it": "Serve nuovo intervento"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "aperto"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Bericht 118 (Esempio)",
+     "it": "Rapportino 118 (Esempio)"
+    },
+    "punkte": [
+     {
+      "de": "8,5 Std. gesamt",
+      "it": "8,5 ore totali"
+     },
+     {
+      "de": "Unterschrift Kunde",
+      "it": "Firma cliente"
+     }
+    ]
+   }
+  },
+  "number": 94,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (erfunden) als PDF. Einsatzbericht; ersetzt keine Rechnung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (inventato) in PDF. Rapportino di intervento; non sostituisce la fattura."
+  },
+  "erstellt": "2026-12-04T17:28:34.311Z",
+  "fertigAm": "2026-12-04"
  }
 ]
