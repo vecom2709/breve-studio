@@ -16455,5 +16455,634 @@
   },
   "erstellt": "2026-12-04T17:28:34.311Z",
   "fertigAm": "2026-12-04"
+ },
+ {
+  "slug": "relazionegara",
+  "brand": "RelazioneGara",
+  "produktart": {
+   "de": "Gliederung fürs technische Angebot",
+   "it": "Schema per l’offerta tecnica"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 49,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von RelazioneGara: Kapitel nach Bewertungskriterien mit Seitenbudget und Ampel",
+   "it": "Anteprima di RelazioneGara: capitoli per criterio di valutazione con budget di pagine e semaforo"
+  },
+  "tagline": {
+   "de": "Seiten nach Punkten verteilen, Kapitel im Blick.",
+   "it": "Pagine divise per punteggio, capitoli sotto controllo."
+  },
+  "benefit": {
+   "de": "Sie tragen die Bewertungskriterien mit Punkten ein; RelazioneGara verteilt das Seitenlimit auf die Kapitel, zählt Ihre Zeichen und zeigt, wo der Text zu lang oder zu kurz ist.",
+   "it": "Inserisci i criteri di valutazione con i punti; RelazioneGara divide il limite di pagine tra i capitoli, conta i caratteri e mostra dove il testo è troppo lungo o troppo corto."
+  },
+  "headline": {
+   "de": "Das technische Angebot nach den Bewertungskriterien gliedern – mit Seitenbudget je Kapitel.",
+   "it": "La relazione tecnica strutturata sui criteri di valutazione – con budget di pagine per capitolo."
+  },
+  "intro": {
+   "de": "RelazioneGara ist ein Programm für Ihren Computer. Je Kriterium legen Sie ein Kapitel mit Punkten, Stichpunkten und Entwurfstext an. Das Programm rechnet aus Seitenlimit und Zeichen je Seite ein Budget je Kapitel, zeigt den Stand mit Ampel und druckt Gliederung und Entwurf.",
+   "it": "RelazioneGara è un programma per il tuo computer. Per ogni criterio crei un capitolo con punti, appunti e bozza di testo. Il programma calcola dal limite di pagine e dai caratteri per pagina un budget per capitolo, mostra lo stato con un semaforo e stampa schema e bozza."
+  },
+  "audience": {
+   "de": "Handwerks- und Baubetriebe, Dienstleister, Genossenschaften und kleine Planungsbüros, die an öffentlichen Ausschreibungen mit technischem Angebot teilnehmen.",
+   "it": "Imprese edili e artigiane, fornitori di servizi, cooperative e piccoli studi tecnici che partecipano a gare pubbliche con offerta tecnica."
+  },
+  "job": {
+   "de": "Das Seitenlimit sinnvoll nutzen und kein Bewertungskriterium vergessen.",
+   "it": "Usare bene il limite di pagine e non dimenticare nessun criterio di valutazione."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, Ihre Texte bleiben auf Ihrem Gerät. Die Seitenzahl wird aus den Zeichen geschätzt – maßgeblich bleiben die Formatvorgaben der Ausschreibung.",
+   "it": "Funziona senza internet e senza account, i tuoi testi restano sul tuo dispositivo. Le pagine sono stimate dai caratteri – valgono sempre le regole di formato del disciplinare."
+  },
+  "features": {
+   "de": [
+    "Ausschreibung mit CIG, Abgabefrist und Resttagen; Seitenlimit, Seiten für Deckblatt und Anhänge, Zeichen je Seite",
+    "Kapitel je Bewertungskriterium mit Punkten, Status, Stichpunkten und Entwurfstext",
+    "Seiten- und Zeichenbudget je Kapitel anteilig nach Punkten, Zeichenzählung und Ampel (leer, kurz, passt, zu lang)",
+    "Hinweise bei fehlenden Punkten, abweichender Punktesumme, zu langen Kapiteln und naher Frist",
+    "Gliederung und Entwurf drucken (A4/PDF), Speichern als Datei – ohne Internet und ohne Konto"
+   ],
+   "it": [
+    "Gara con CIG, scadenza e giorni rimanenti; limite di pagine, pagine per copertina e allegati, caratteri per pagina",
+    "Capitoli per criterio di valutazione con punti, stato, appunti e bozza di testo",
+    "Budget di pagine e caratteri per capitolo in base ai punti, conteggio caratteri e semaforo (vuoto, corto, ok, troppo lungo)",
+    "Avvisi per punti mancanti, somma dei punti diversa, capitoli troppo lunghi e scadenza vicina",
+    "Stampa di schema e bozza (A4/PDF), salvataggio su file – senza internet e senza account"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung. ",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida. "
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich RelazioneGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel einer erfundenen Ausschreibung liegt bei."
+    },
+    {
+     "q": "Schreibt RelazioneGara den Text für mich?",
+     "a": "Nein. Sie schreiben selbst; das Programm hilft beim Gliedern, Verteilen der Seiten und Prüfen der Länge."
+    },
+    {
+     "q": "Ist die Seitenzahl exakt?",
+     "a": "Sie wird aus den Zeichen geschätzt. Schrift, Ränder und Grafiken legen Sie im Textprogramm nach den Vorgaben der Ausschreibung fest."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo RelazioneGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida illustrata. Per Mac gli stessi file come ZIP. È incluso un esempio compilato di una gara inventata."
+    },
+    {
+     "q": "RelazioneGara scrive il testo per me?",
+     "a": "No. Scrivi tu; il programma ti aiuta a strutturare, dividere le pagine e controllare la lunghezza."
+    },
+    {
+     "q": "Il numero di pagine è esatto?",
+     "a": "È stimato dai caratteri. Carattere, margini e grafici li imposti nel tuo programma di testo secondo il disciplinare."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Kriterien und Seitenlimit eintragen",
+    "Kapitel schreiben und Länge prüfen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci criteri e limite di pagine",
+    "Scrivi i capitoli e controlli la lunghezza"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "RelazioneGara · esempio",
+   "titel": {
+    "de": "Technisches Angebot – Gara Esempio",
+    "it": "Offerta tecnica – Gara Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "A.1 Organisation der Arbeiten",
+      "it": "A.1 Organizzazione dei lavori"
+     },
+     "neben": {
+      "de": "25 Punkte · 4 S.",
+      "it": "25 punti · 4 pag."
+     },
+     "chip": {
+      "de": "passt",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "A.2 Qualität und Kontrollen",
+      "it": "A.2 Qualità e controlli"
+     },
+     "neben": {
+      "de": "20 Punkte · 3 S.",
+      "it": "20 punti · 3 pag."
+     },
+     "chip": {
+      "de": "zu lang",
+      "it": "troppo lungo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "A.3 Umwelt und Sicherheit",
+      "it": "A.3 Ambiente e sicurezza"
+     },
+     "neben": {
+      "de": "15 Punkte · 2,5 S.",
+      "it": "15 punti · 2,5 pag."
+     },
+     "chip": {
+      "de": "kurz",
+      "it": "corto"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Abgabefrist",
+      "it": "Scadenza"
+     },
+     "neben": {
+      "de": "noch 12 Tage",
+      "it": "mancano 12 giorni"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Seitenlimit 10 (Esempio)",
+     "it": "Limite 10 pagine (Esempio)"
+    },
+    "punkte": [
+     {
+      "de": "60 technische Punkte",
+      "it": "60 punti tecnici"
+     },
+     {
+      "de": "3 von 4 Kapiteln im Entwurf",
+      "it": "3 capitoli su 4 in bozza"
+     }
+    ]
+   }
+  },
+  "number": 95,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Mit ausgefülltem Beispiel (DE/IT). Seitenzahlen werden aus den Zeichen geschätzt; maßgeblich sind die Formatvorgaben der Ausschreibung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Con esempio compilato (IT/DE). Le pagine sono stimate dai caratteri; valgono le regole di formato del disciplinare."
+  },
+  "erstellt": "2026-12-05T06:44:11.715Z",
+  "fertigAm": "2026-12-05"
+ },
+ {
+  "slug": "cauzionechiara",
+  "brand": "CauzioneChiara",
+  "produktart": {
+   "de": "Kautionsabrechnung für Vermieter",
+   "it": "Rendiconto del deposito cauzionale"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Vermieter",
+     "it": "per proprietario"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CauzioneChiara: Kaution mit Abzügen, strittigem Betrag und Rückzahlung",
+   "it": "Anteprima di CauzioneChiara: deposito con trattenute, importo contestato e restituzione"
+  },
+  "tagline": {
+   "de": "Kaution abrechnen: Abzüge belegt, Rest klar.",
+   "it": "Deposito cauzionale: trattenute motivate, resto chiaro."
+  },
+  "benefit": {
+   "de": "Sie tragen Kaution, Abzüge mit Grund und Beleg und bereits gezahlte Beträge ein; CauzioneChiara rechnet den Rückzahlungsbetrag und druckt eine Abrechnung zum Unterschreiben.",
+   "it": "Inserisci deposito, trattenute con motivo e documento e importi già restituiti; CauzioneChiara calcola quanto restituire e stampa un rendiconto da firmare."
+  },
+  "headline": {
+   "de": "Bei Auszug oder Abreise: die Kaution nachvollziehbar abrechnen.",
+   "it": "Alla riconsegna: il deposito cauzionale rendicontato in modo chiaro."
+  },
+  "intro": {
+   "de": "CauzioneChiara ist ein Programm für Ihren Computer. Je Mietverhältnis oder Aufenthalt erfassen Sie die erhaltene Kaution, jeden Abzug mit Grund, Beleg und Status (vereinbart oder strittig) und Teilzahlungen. Das Programm zeigt, was sofort zurückgeht und was offen bleibt.",
+   "it": "CauzioneChiara è un programma per il tuo computer. Per ogni affitto o soggiorno registri il deposito ricevuto, ogni trattenuta con motivo, documento e stato (concordata o contestata) e le restituzioni parziali. Il programma mostra cosa restituire subito e cosa resta aperto."
+  },
+  "audience": {
+   "de": "Private Vermieter, Ferienwohnungs-Gastgeber und kleine Hausverwaltungen.",
+   "it": "Proprietari privati, host di case vacanza e piccoli amministratori di immobili."
+  },
+  "job": {
+   "de": "Eine Kaution fair und nachvollziehbar abrechnen und den Stand festhalten.",
+   "it": "Rendicontare un deposito in modo corretto e tracciabile e fissarne lo stato."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto, die Daten bleiben auf Ihrem Gerät. Welche Abzüge zulässig sind und welche Fristen gelten, prüfen Sie nach Vertrag und geltendem Recht – keine Rechtsberatung.",
+   "it": "Funziona senza internet e senza account, i dati restano sul tuo dispositivo. Quali trattenute sono ammesse e quali termini valgono lo verifichi secondo contratto e norme vigenti – non è consulenza legale."
+  },
+  "features": {
+   "de": [
+    "Mietverhältnis mit Objekt, Mieter oder Gast, Zeitraum, Kaution mit Eingang und Zahlungsart, Rückzahlungsfrist mit Resttagen",
+    "Abzüge mit Grund, Beleg-Hinweis (z. B. Dateiname), Betrag und Status vereinbart oder strittig; bereits erstattete Teilbeträge",
+    "Rückzahlung jetzt, bis zur Klärung einbehaltener strittiger Betrag und Restforderung getrennt ausgewiesen",
+    "Hinweise bei fehlenden Beträgen, Gründen oder Belegen und bei überschrittener Frist",
+    "Abrechnung mit Bestätigungssatz und Unterschriftsfeldern drucken (A4/PDF), Speichern als Datei"
+   ],
+   "it": [
+    "Affitto con immobile, inquilino o ospite, periodo, deposito con data e modalità, termine di restituzione con giorni rimanenti",
+    "Trattenute con motivo, riferimento al documento (es. nome file), importo e stato concordata o contestata; restituzioni parziali",
+    "Importo da restituire ora, importo contestato trattenuto fino al chiarimento e credito residuo indicati separatamente",
+    "Avvisi per importi, motivi o documenti mancanti e per termine superato",
+    "Stampa del rendiconto con frase di conferma e spazi firma (A4/PDF), salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung. ",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida. "
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CauzioneChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel mit erfundenen Daten liegt bei."
+    },
+    {
+     "q": "Sagt mir CauzioneChiara, was ich abziehen darf?",
+     "a": "Nein. Das Programm rechnet und dokumentiert; welche Abzüge zulässig sind, ergibt sich aus Vertrag und Recht – im Zweifel fragen Sie eine Fachperson."
+    },
+    {
+     "q": "Kann ich Fotos von Schäden ablegen?",
+     "a": "Sie vermerken je Abzug, wo Foto oder Rechnung liegt (z. B. Dateiname). Die Dateien selbst bleiben in Ihren eigenen Ordnern."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CauzioneChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida illustrata. Per Mac gli stessi file come ZIP. È incluso un esempio compilato con dati inventati."
+    },
+    {
+     "q": "CauzioneChiara mi dice cosa posso trattenere?",
+     "a": "No. Il programma calcola e documenta; quali trattenute sono ammesse dipende da contratto e norme – nel dubbio chiedi a un professionista."
+    },
+    {
+     "q": "Posso allegare le foto dei danni?",
+     "a": "Per ogni trattenuta annoti dove si trova foto o fattura (es. nome del file). I file restano nelle tue cartelle."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Kaution und Abzüge eintragen",
+    "Abrechnung drucken und unterschreiben"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci deposito e trattenute",
+    "Stampi e firmi il rendiconto"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CauzioneChiara · esempio",
+   "titel": {
+    "de": "Kaution – Casa Esempio",
+    "it": "Deposito – Casa Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Kaution erhalten",
+      "it": "Deposito ricevuto"
+     },
+     "neben": {
+      "de": "600,00 €",
+      "it": "600,00 €"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Endreinigung Backofen",
+      "it": "Pulizia forno"
+     },
+     "neben": {
+      "de": "− 45,00 €",
+      "it": "− 45,00 €"
+     },
+     "chip": {
+      "de": "vereinbart",
+      "it": "concordata"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Fleck Sofabezug",
+      "it": "Macchia divano"
+     },
+     "neben": {
+      "de": "− 80,00 €",
+      "it": "− 80,00 €"
+     },
+     "chip": {
+      "de": "strittig",
+      "it": "contestata"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Rückzahlung sofort",
+      "it": "Da restituire subito"
+     },
+     "neben": {
+      "de": "475,00 €",
+      "it": "475,00 €"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Abrechnung (Esempio)",
+     "it": "Rendiconto (Esempio)"
+    },
+    "punkte": [
+     {
+      "de": "Frist: noch 9 Tage",
+      "it": "Termine: mancano 9 giorni"
+     },
+     {
+      "de": "Unterschrift Mieter",
+      "it": "Firma inquilino"
+     }
+    ]
+   }
+  },
+  "number": 96,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Mit ausgefülltem Beispiel (DE/IT). Keine Rechtsberatung: Zulässige Abzüge und Fristen ergeben sich aus Vertrag und geltendem Recht.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Con esempio compilato (IT/DE). Non è consulenza legale: trattenute ammesse e termini dipendono da contratto e norme vigenti."
+  },
+  "erstellt": "2026-12-05T06:44:11.715Z",
+  "fertigAm": "2026-12-05"
+ },
+ {
+  "slug": "bachecateam",
+  "brand": "BachecaTeam",
+  "produktart": {
+   "de": "Aufgabentafel fürs Team",
+   "it": "Bacheca dei compiti per il team"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von BachecaTeam: Aufgaben in drei Spalten mit Person, Termin und Priorität",
+   "it": "Anteprima di BachecaTeam: compiti in tre colonne con persona, scadenza e priorità"
+  },
+  "tagline": {
+   "de": "Wer macht was bis wann – auf einer Tafel.",
+   "it": "Chi fa cosa entro quando – su una bacheca."
+  },
+  "benefit": {
+   "de": "Sie tragen Aufgaben mit Person, Termin und Priorität ein; BachecaTeam zeigt sie in den Spalten Zu tun, In Arbeit und Erledigt, markiert Überfälliges und druckt die Tafel oder eine Liste je Person.",
+   "it": "Inserisci i compiti con persona, scadenza e priorità; BachecaTeam li mostra nelle colonne Da fare, In corso e Fatto, segnala i ritardi e stampa la bacheca o una lista per persona."
+  },
+  "headline": {
+   "de": "Aufgaben im kleinen Team: eine Tafel statt Zettel am Kühlschrank.",
+   "it": "I compiti del piccolo team: una bacheca invece dei bigliettini sul frigo."
+  },
+  "intro": {
+   "de": "BachecaTeam ist ein Programm für Ihren Computer oder Ihr Tablet. Aufgaben erfassen Sie mit Person, Termin, Priorität und Notiz und schieben sie mit einem Klick in die nächste Spalte. Ein Filter zeigt nur die Aufgaben einer Person; zum Aushängen drucken Sie die Tafel im Querformat.",
+   "it": "BachecaTeam è un programma per il tuo computer o tablet. Registri i compiti con persona, scadenza, priorità e nota e li sposti con un clic nella colonna successiva. Un filtro mostra solo i compiti di una persona; per appenderla stampi la bacheca in orizzontale."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Büros, Werkstätten, Gastbetriebe und Vereine mit 2 bis 15 Personen.",
+   "it": "Piccole attività, uffici, laboratori, strutture ricettive e associazioni da 2 a 15 persone."
+  },
+  "job": {
+   "de": "Aufgaben verteilen und sehen, was offen, in Arbeit oder erledigt ist.",
+   "it": "Distribuire i compiti e vedere cosa è da fare, in corso o fatto."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo; die Daten bleiben auf Ihrem Gerät. Die Tafel lässt sich als Datei weitergeben oder ausgedruckt aufhängen.",
+   "it": "Funziona senza internet, senza account e senza abbonamento; i dati restano sul tuo dispositivo. La bacheca si può condividere come file o appendere stampata."
+  },
+  "features": {
+   "de": [
+    "Aufgaben mit Person, Termin, Priorität (normal, hoch, niedrig), Spalte und Notiz",
+    "Tafel mit den Spalten Zu tun, In Arbeit und Erledigt – Verschieben per Klick, sortiert nach Priorität und Termin",
+    "Überfällige und in zwei Tagen fällige Aufgaben markiert, Stichtag frei wählbar",
+    "Filter nach Person und Übersicht offener Aufgaben je Person",
+    "Drucken als Tafel (A4 quer) oder als Liste je Person, Speichern als Datei – ohne Internet und ohne Konto"
+   ],
+   "it": [
+    "Compiti con persona, scadenza, priorità (normale, alta, bassa), colonna e nota",
+    "Bacheca con le colonne Da fare, In corso e Fatto – spostamento con un clic, ordinata per priorità e scadenza",
+    "Compiti in ritardo e in scadenza entro due giorni evidenziati, data di riferimento a scelta",
+    "Filtro per persona e riepilogo dei compiti aperti per persona",
+    "Stampa come bacheca (A4 orizzontale) o lista per persona, salvataggio su file – senza internet e senza account"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung. ",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida. "
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich BachecaTeam?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Eine ausgefüllte Beispiel-Tafel liegt bei."
+    },
+    {
+     "q": "Können mehrere Personen gleichzeitig arbeiten?",
+     "a": "BachecaTeam läuft auf einem Gerät. Sie können die Tafel als Datei weitergeben oder ausdrucken; gleichzeitiges Bearbeiten im Netz ist nicht vorgesehen."
+    },
+    {
+     "q": "Brauche ich ein Konto?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo BachecaTeam?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida illustrata. Per Mac gli stessi file come ZIP. È inclusa una bacheca di esempio compilata."
+    },
+    {
+     "q": "Più persone possono lavorarci insieme?",
+     "a": "BachecaTeam funziona su un dispositivo. Puoi condividere la bacheca come file o stamparla; la modifica contemporanea in rete non è prevista."
+    },
+    {
+     "q": "Serve un account?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm installieren",
+    "Aufgaben und Personen eintragen",
+    "Tafel nutzen und aushängen"
+   ],
+   "it": [
+    "Installi il programma",
+    "Inserisci compiti e persone",
+    "Usi la bacheca e la appendi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "BachecaTeam · esempio",
+   "titel": {
+    "de": "Tafel – Bottega Esempio",
+    "it": "Bacheca – Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Schaufenster dekorieren",
+      "it": "Allestire la vetrina"
+     },
+     "neben": {
+      "de": "Anna (Esempio)",
+      "it": "Anna (Esempio)"
+     },
+     "chip": {
+      "de": "in Arbeit",
+      "it": "in corso"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Lieferung prüfen",
+      "it": "Controllare la consegna"
+     },
+     "neben": {
+      "de": "Luca (Esempio)",
+      "it": "Luca (Esempio)"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "in ritardo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Preisschilder drucken",
+      "it": "Stampare i cartellini"
+     },
+     "neben": {
+      "de": "Sara (Esempio)",
+      "it": "Sara (Esempio)"
+     },
+     "chip": {
+      "de": "erledigt",
+      "it": "fatto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Offen gesamt",
+      "it": "Aperti in totale"
+     },
+     "neben": {
+      "de": "6 Aufgaben",
+      "it": "6 compiti"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Woche 49 (Esempio)",
+     "it": "Settimana 49 (Esempio)"
+    },
+    "punkte": [
+     {
+      "de": "Zu tun · In Arbeit · Erledigt",
+      "it": "Da fare · In corso · Fatto"
+     },
+     {
+      "de": "Filter: Anna",
+      "it": "Filtro: Anna"
+     }
+    ]
+   }
+  },
+  "number": 97,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung; für Mac als ZIP. Mit ausgefülltem Beispiel (DE/IT).",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida illustrata; per Mac come ZIP. Con esempio compilato (IT/DE)."
+  },
+  "erstellt": "2026-12-05T06:44:11.715Z",
+  "fertigAm": "2026-12-05"
  }
 ]
