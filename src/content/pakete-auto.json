@@ -17084,5 +17084,638 @@
   },
   "erstellt": "2026-12-05T06:44:11.715Z",
   "fertigAm": "2026-12-05"
+ },
+ {
+  "slug": "stilechiaro",
+  "brand": "StileChiaro",
+  "produktart": {
+   "de": "Markenblatt mit Farben und Schriften",
+   "it": "Scheda del marchio: colori e caratteri"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von StileChiaro: Markenblatt mit Logo, Farbfeldern, Schriften und Regeln",
+   "it": "Anteprima di StileChiaro: scheda del marchio con logo, campioni di colore, caratteri e regole"
+  },
+  "tagline": {
+   "de": "Logo, Farben und Schriften auf einem Blatt.",
+   "it": "Logo, colori e caratteri su un solo foglio."
+  },
+  "benefit": {
+   "de": "Sie tragen Logo, Farben, Schriften und einfache Regeln ein; StileChiaro rechnet Farbwerte um, prüft Kontraste und druckt ein Markenblatt für Druckerei, Webdesign und Team.",
+   "it": "Inserisci logo, colori, caratteri e semplici regole; StileChiaro converte i valori dei colori, controlla i contrasti e stampa una scheda per tipografia, web designer e team."
+  },
+  "headline": {
+   "de": "Damit Flyer, Website und Schild gleich aussehen: Ihr Markenblatt in einer Datei.",
+   "it": "Perché volantino, sito e insegna abbiano lo stesso aspetto: la tua scheda del marchio in un file."
+  },
+  "intro": {
+   "de": "StileChiaro ist ein Programm für Ihren Computer. Sie fügen Ihr Logo ein, legen Haupt-, Akzent-, Text- und Hintergrundfarbe fest, notieren Schriften und Regeln wie „so ja / so nicht“. Das Programm zeigt RGB-Werte, prüft den Kontrast von Text auf Hintergrund und erstellt ein A4-Blatt sowie CSS-Farbvariablen für die Website.",
+   "it": "StileChiaro è un programma per il tuo computer. Inserisci il logo, scegli colore principale, d’accento, del testo e dello sfondo, annoti caratteri e regole come «così sì / così no». Il programma mostra i valori RGB, controlla il contrasto del testo sullo sfondo e crea una scheda A4 e le variabili CSS dei colori per il sito."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Läden, Gastbetriebe, Praxen und Vereine, die mit Druckerei, Webdesign oder Social Media arbeiten.",
+   "it": "Piccole attività, negozi, strutture ricettive, studi e associazioni che lavorano con tipografia, web designer o social media."
+  },
+  "job": {
+   "de": "Die eigenen Gestaltungsregeln festhalten und an andere weitergeben.",
+   "it": "Fissare le proprie regole grafiche e passarle ad altri."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo; Logo und Daten bleiben auf Ihrem Gerät. Das Markenblatt geben Sie als PDF oder Datei weiter.",
+   "it": "Funziona senza internet, senza account e senza abbonamento; logo e dati restano sul tuo dispositivo. La scheda la condividi come PDF o file."
+  },
+  "features": {
+   "de": [
+    "Logo einfügen (PNG, JPG, SVG, WebP) – wird in der Datei mitgespeichert",
+    "Farben mit Rolle, HEX- und RGB-Werten, Druckwert der Druckerei übernehmen",
+    "Kontrast-Prüfung: Text auf Hintergrund, Weiß auf Hauptfarbe, Akzentfarbe (nach WCAG-Kontrastwerten)",
+    "Schriften mit Schriftprobe und Regeln „So ja / So nicht“",
+    "A4-Markenblatt drucken oder als PDF; CSS-Farbvariablen als Datei für die Website"
+   ],
+   "it": [
+    "Inserire il logo (PNG, JPG, SVG, WebP) – viene salvato nel file",
+    "Colori con ruolo, valori HEX e RGB, valore di stampa della tipografia",
+    "Controllo contrasti: testo su sfondo, bianco su colore principale, accento (secondo i valori WCAG)",
+    "Caratteri con campione e regole «Così sì / Così no»",
+    "Stampa della scheda A4 o PDF; variabili CSS dei colori in un file per il sito"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich StileChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel-Markenblatt liegt bei."
+    },
+    {
+     "q": "Gestaltet StileChiaro mein Logo?",
+     "a": "Nein. StileChiaro hält Ihre vorhandene Gestaltung fest; ein neues Logo entwirft es nicht."
+    },
+    {
+     "q": "Brauche ich ein Konto?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo StileChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio di scheda compilata."
+    },
+    {
+     "q": "StileChiaro crea il mio logo?",
+     "a": "No. StileChiaro fissa la grafica che hai già; non disegna un nuovo logo."
+    },
+    {
+     "q": "Serve un account?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Logo einfügen und Farben eintragen",
+    "Schriften und Regeln ergänzen",
+    "Markenblatt drucken oder Datei weitergeben"
+   ],
+   "it": [
+    "Inserisci il logo e i colori",
+    "Aggiungi caratteri e regole",
+    "Stampa la scheda o condividi il file"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "StileChiaro · esempio",
+   "titel": {
+    "de": "Markenblatt – Pasticceria Esempio",
+    "it": "Scheda del marchio – Pasticceria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Hauptfarbe Bordeaux",
+      "it": "Colore principale bordeaux"
+     },
+     "neben": {
+      "de": "#7A1F3D",
+      "it": "#7A1F3D"
+     },
+     "chip": {
+      "de": "Haupt",
+      "it": "principale"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Text auf Hintergrund",
+      "it": "Testo su sfondo"
+     },
+     "neben": {
+      "de": "Kontrast 12,4 : 1",
+      "it": "Contrasto 12,4 : 1"
+     },
+     "chip": {
+      "de": "gut lesbar",
+      "it": "ben leggibile"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Akzent Gold auf Weiß",
+      "it": "Accento oro su bianco"
+     },
+     "neben": {
+      "de": "Kontrast 2,6 : 1",
+      "it": "Contrasto 2,6 : 1"
+     },
+     "chip": {
+      "de": "nur Deko",
+      "it": "solo decoro"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Überschriften",
+      "it": "Titoli"
+     },
+     "neben": {
+      "de": "Georgia",
+      "it": "Georgia"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Pasticceria Esempio",
+     "it": "Pasticceria Esempio"
+    },
+    "punkte": [
+     {
+      "de": "Logo · 4 Farben · 2 Schriften",
+      "it": "Logo · 4 colori · 2 caratteri"
+     },
+     {
+      "de": "CSS-Variablen exportiert",
+      "it": "Variabili CSS esportate"
+     }
+    ]
+   }
+  },
+  "number": 98,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel. Die Setup-Datei ist nicht signiert; Windows zeigt beim ersten Start ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato. Il file di installazione non è firmato; al primo avvio Windows può mostrare «Ulteriori informazioni → Esegui comunque»."
+  },
+  "erstellt": "2026-12-06T06:44:13.941Z",
+  "fertigAm": "2026-12-06"
+ },
+ {
+  "slug": "traslocosito",
+  "brand": "TraslocoSito",
+  "produktart": {
+   "de": "Weiterleitungs-Planer für Website-Umzug",
+   "it": "Piano reindirizzamenti per il nuovo sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Website",
+     "it": "per sito"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von TraslocoSito: Liste alter und neuer Adressen mit Prüfhinweisen und Weiterleitungsregeln",
+   "it": "Anteprima di TraslocoSito: elenco di indirizzi vecchi e nuovi con avvisi e regole di reindirizzamento"
+  },
+  "tagline": {
+   "de": "Alte Adressen sauber auf die neue Website lenken.",
+   "it": "Portare i vecchi indirizzi sul nuovo sito, in ordine."
+  },
+  "benefit": {
+   "de": "Sie listen alte und neue Adressen auf; TraslocoSito findet Doppelungen, Ketten und Schleifen und erzeugt Weiterleitungsregeln für Apache oder nginx sowie eine Prüfliste.",
+   "it": "Elenchi indirizzi vecchi e nuovi; TraslocoSito trova doppioni, catene e cicli e genera le regole di reindirizzamento per Apache o nginx e una lista di controllo."
+  },
+  "headline": {
+   "de": "Neue Website, alte Links: damit Besucher und Lesezeichen nicht auf einer Fehlerseite landen.",
+   "it": "Sito nuovo, vecchi link: perché visitatori e segnalibri non finiscano su una pagina di errore."
+  },
+  "intro": {
+   "de": "TraslocoSito ist ein Programm für Ihren Computer. Sie fügen die Liste der alten Adressen ein (auch aus einer Tabelle kopiert) und ordnen jeder die neue Adresse zu. Das Programm vereinheitlicht die Schreibweise, warnt bei doppelten Einträgen, Weiterleitungsketten und Schleifen und gibt fertige Zeilen für .htaccess, nginx oder als CSV aus.",
+   "it": "TraslocoSito è un programma per il tuo computer. Incolli l’elenco dei vecchi indirizzi (anche copiato da una tabella) e assegni a ognuno il nuovo indirizzo. Il programma uniforma la scrittura, avvisa di doppioni, catene e cicli di reindirizzamento e fornisce righe pronte per .htaccess, nginx o in CSV."
+  },
+  "audience": {
+   "de": "Betriebe, Vereine und Webdesigner, die eine Website neu aufsetzen, die Domain wechseln oder Seiten zusammenlegen.",
+   "it": "Attività, associazioni e web designer che rifanno un sito, cambiano dominio o accorpano pagine."
+  },
+  "job": {
+   "de": "Den Umzug einer Website planen, damit alte Adressen weiter funktionieren.",
+   "it": "Pianificare il trasloco di un sito perché i vecchi indirizzi continuino a funzionare."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto; Ihre Adresslisten bleiben auf Ihrem Gerät. Die Regeln kopieren Sie selbst oder geben sie Ihrem Hoster bzw. Webdesigner.",
+   "it": "Funziona senza internet e senza account; i tuoi elenchi restano sul tuo dispositivo. Le regole le copi tu o le passi al tuo hosting o web designer."
+  },
+  "features": {
+   "de": [
+    "Adresslisten einfügen – aus Tabelle kopiert, mit Semikolon, Komma oder Leerzeichen getrennt",
+    "Hinweise zu Doppelungen, Konflikten, Ketten, Schleifen und fehlenden Zielen; Ketten mit einem Klick auflösen",
+    "Regeln für Apache (.htaccess), nginx oder als CSV – mit exakter Adresse, auch für Adressen mit „?“",
+    "Art je Adresse: 301 dauerhaft, 302 vorübergehend, 410 entfällt",
+    "Prüfliste mit Status zum Abhaken nach dem Umzug drucken"
+   ],
+   "it": [
+    "Incollare elenchi di indirizzi – copiati da tabella, separati da punto e virgola, virgola o spazio",
+    "Avvisi per doppioni, conflitti, catene, cicli e destinazioni mancanti; catene risolte con un clic",
+    "Regole per Apache (.htaccess), nginx o in CSV – con indirizzo esatto, anche per indirizzi con «?»",
+    "Tipo per indirizzo: 301 permanente, 302 temporaneo, 410 rimosso",
+    "Stampa della lista di controllo con stato da spuntare dopo il trasloco"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich TraslocoSito?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Regeln tragen Sie, Ihr Hoster oder Ihr Webdesigner auf dem Server ein."
+    },
+    {
+     "q": "Richtet TraslocoSito die Weiterleitungen auf meinem Server ein?",
+     "a": "Nein. Es erzeugt die Regeln; eintragen müssen Sie, Ihr Hoster oder Ihr Webdesigner sie auf dem Server."
+    },
+    {
+     "q": "Prüft das Programm die Adressen im Internet?",
+     "a": "Nein, es arbeitet offline. Nach dem Umzug haken Sie die Adressen in der Prüfliste selbst ab."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo TraslocoSito?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. Le regole le inserisci tu, il tuo hosting o il tuo web designer sul server."
+    },
+    {
+     "q": "TraslocoSito configura i reindirizzamenti sul mio server?",
+     "a": "No. Genera le regole; a inserirle sul server sei tu, il tuo hosting o il tuo web designer."
+    },
+    {
+     "q": "Il programma controlla gli indirizzi su internet?",
+     "a": "No, lavora offline. Dopo il trasloco spunti tu gli indirizzi nella lista di controllo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Alte Adressen einfügen und neue zuordnen",
+    "Hinweise prüfen und Regeln exportieren",
+    "Nach dem Umzug die Prüfliste abhaken"
+   ],
+   "it": [
+    "Incolla i vecchi indirizzi e assegna i nuovi",
+    "Controlla gli avvisi ed esporta le regole",
+    "Dopo il trasloco spunta la lista"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "TraslocoSito · esempio",
+   "titel": {
+    "de": "Umzug – agriturismo-esempio.it",
+    "it": "Trasloco – agriturismo-esempio.it"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "/camere.html → /zimmer/",
+      "it": "/camere.html → /camere/"
+     },
+     "neben": {
+      "de": "301",
+      "it": "301"
+     },
+     "chip": {
+      "de": "geprüft",
+      "it": "verificato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "/offerte.php → /angebote/",
+      "it": "/offerte.php → /offerte/"
+     },
+     "neben": {
+      "de": "301",
+      "it": "301"
+     },
+     "chip": {
+      "de": "Kette",
+      "it": "catena"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "/vecchio-menu.pdf",
+      "it": "/vecchio-menu.pdf"
+     },
+     "neben": {
+      "de": "410 entfällt",
+      "it": "410 rimosso"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "da fare"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "/contatti doppelt eingetragen",
+      "it": "/contatti inserito due volte"
+     },
+     "chip": {
+      "de": "Konflikt",
+      "it": "conflitto"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Export .htaccess",
+     "it": "Esporta .htaccess"
+    },
+    "punkte": [
+     {
+      "de": "Redirect 301 /camere.html …",
+      "it": "Redirect 301 /camere.html …"
+     },
+     {
+      "de": "24 Adressen · 2 Hinweise",
+      "it": "24 indirizzi · 2 avvisi"
+     }
+    ]
+   }
+  },
+  "number": 99,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel. Die Setup-Datei ist nicht signiert; Windows zeigt beim ersten Start ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato. Il file di installazione non è firmato; al primo avvio Windows può mostrare «Ulteriori informazioni → Esegui comunque»."
+  },
+  "erstellt": "2026-12-06T06:44:13.941Z",
+  "fertigAm": "2026-12-06"
+ },
+ {
+  "slug": "cameregruppo",
+  "brand": "CamereGruppo",
+  "produktart": {
+   "de": "Zimmerverteilung für Gruppen",
+   "it": "Assegnazione camere per gruppi"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 25,
+    "interval": "once",
+    "unit": {
+     "de": "je Haus",
+     "it": "per struttura"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CamereGruppo: Zimmer mit belegten Betten, Gästeliste und Hinweisen",
+   "it": "Anteprima di CamereGruppo: camere con posti occupati, elenco ospiti e avvisi"
+  },
+  "tagline": {
+   "de": "Wer schläft wo – für Hochzeiten, Vereine und Gruppen.",
+   "it": "Chi dorme dove – per matrimoni, associazioni e gruppi."
+  },
+  "benefit": {
+   "de": "Sie tragen Zimmer und Gäste ein; CamereGruppo verteilt freie Betten auf Wunsch automatisch, hält Familien zusammen, warnt bei Überbelegung je Nacht und druckt Rooming-Liste und Türschilder.",
+   "it": "Inserisci camere e ospiti; CamereGruppo distribuisce i posti liberi anche in automatico, tiene unite le famiglie, avvisa dei sovraffollamenti per notte e stampa rooming list e cartellini."
+  },
+  "headline": {
+   "de": "Gruppenbuchung im kleinen Haus: Zimmerplan ohne Zettelwirtschaft.",
+   "it": "Gruppi nella piccola struttura: il piano camere senza foglietti."
+  },
+  "intro": {
+   "de": "CamereGruppo ist ein Programm für Ihren Computer oder Ihr Tablet. Sie erfassen Zimmer mit Bettenzahl und Gäste mit An- und Abreise und einer Kennung wie „Familie Rossi“. Das Programm zeigt je Zimmer die Belegung, findet Gäste ohne Zimmer und Überbelegungen je Nacht und verteilt auf Knopfdruck die noch freien Betten.",
+   "it": "CamereGruppo è un programma per il tuo computer o tablet. Registri le camere con i posti letto e gli ospiti con arrivo, partenza e un riferimento come «Famiglia Rossi». Il programma mostra l’occupazione di ogni camera, trova ospiti senza camera e sovraffollamenti per notte e con un clic distribuisce i posti ancora liberi."
+  },
+  "audience": {
+   "de": "B&B, Agriturismi, kleine Hotels, Ferienhäuser und Gruppenhäuser, die Hochzeiten, Vereine oder Reisegruppen aufnehmen.",
+   "it": "B&B, agriturismi, piccoli hotel, case vacanza e case per gruppi che ospitano matrimoni, associazioni o comitive."
+  },
+  "job": {
+   "de": "Gäste einer Gruppe auf die Zimmer verteilen und die Liste fürs Haus erstellen.",
+   "it": "Distribuire gli ospiti di un gruppo nelle camere e preparare la lista per la struttura."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo; die Gästedaten bleiben auf Ihrem Gerät. Die Liste geben Sie als Datei an den Organisator oder drucken sie aus.",
+   "it": "Funziona senza internet, senza account e senza abbonamento; i dati degli ospiti restano sul tuo dispositivo. La lista la passi come file all’organizzatore o la stampi."
+  },
+  "features": {
+   "de": [
+    "Zimmer mit Betten, Typ, Lage und Hinweis",
+    "Gäste mit Zimmer, Kennung (wer zusammen schläft), eigener An-/Abreise; Kleinkinder ohne eigenes Bett",
+    "Belegung je Zimmer und je Nacht, Warnung bei Überbelegung und Gästen ohne Zimmer",
+    "Freie Betten automatisch verteilen – Kennungen bleiben zusammen, nur freie Zimmer",
+    "Rooming-Liste oder Türschilder (4 je A4-Seite) drucken"
+   ],
+   "it": [
+    "Camere con posti letto, tipo, posizione e nota",
+    "Ospiti con camera, riferimento (chi dorme insieme), arrivo/partenza propri; bimbi piccoli senza letto proprio",
+    "Occupazione per camera e per notte, avviso di sovraffollamento e ospiti senza camera",
+    "Distribuzione automatica dei posti liberi – i riferimenti restano uniti, solo camere libere",
+    "Stampa di rooming list o cartellini porta (4 per foglio A4)"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CamereGruppo?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei. Buchungsprogramm und gesetzliche Gästemeldungen ersetzt es nicht."
+    },
+    {
+     "q": "Ersetzt CamereGruppo mein Buchungs- oder Meldesystem?",
+     "a": "Nein. Es plant nur die Zimmerverteilung einer Gruppe; Buchungen und Meldepflichten laufen weiter über Ihre bisherigen Wege."
+    },
+    {
+     "q": "Brauche ich ein Konto?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CamereGruppo?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato. Non sostituisce gestionale e comunicazioni obbligatorie degli ospiti."
+    },
+    {
+     "q": "CamereGruppo sostituisce il mio gestionale o le comunicazioni obbligatorie?",
+     "a": "No. Pianifica solo l’assegnazione delle camere di un gruppo; prenotazioni e obblighi di comunicazione restano sui tuoi canali abituali."
+    },
+    {
+     "q": "Serve un account?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Zimmer und Gästeliste eintragen",
+    "Betten automatisch oder von Hand verteilen",
+    "Rooming-Liste und Türschilder drucken"
+   ],
+   "it": [
+    "Inserisci camere ed elenco ospiti",
+    "Distribuisci i posti in automatico o a mano",
+    "Stampa rooming list e cartellini"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CamereGruppo · esempio",
+   "titel": {
+    "de": "Hochzeit Esempio – Agriturismo Esempio",
+    "it": "Matrimonio Esempio – Agriturismo Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Zimmer 1 · Doppel",
+      "it": "Camera 1 · matrimoniale"
+     },
+     "neben": {
+      "de": "2 / 2 Betten",
+      "it": "2 / 2 posti"
+     },
+     "chip": {
+      "de": "voll",
+      "it": "piena"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Zimmer 4 · Familie",
+      "it": "Camera 4 · familiare"
+     },
+     "neben": {
+      "de": "3 / 4 Betten",
+      "it": "3 / 4 posti"
+     },
+     "chip": {
+      "de": "1 frei",
+      "it": "1 libero"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Zimmer 2 · Nacht 13.06.",
+      "it": "Camera 2 · notte 13/06"
+     },
+     "neben": {
+      "de": "3 / 2 Betten",
+      "it": "3 / 2 posti"
+     },
+     "chip": {
+      "de": "überbelegt",
+      "it": "sovraffollata"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Ohne Zimmer",
+      "it": "Senza camera"
+     },
+     "neben": {
+      "de": "2 Gäste",
+      "it": "2 ospiti"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "12.–14. Juni (Esempio)",
+     "it": "12–14 giugno (Esempio)"
+    },
+    "punkte": [
+     {
+      "de": "18 Gäste · 8 Zimmer",
+      "it": "18 ospiti · 8 camere"
+     },
+     {
+      "de": "Familien zusammen",
+      "it": "Famiglie unite"
+     }
+    ]
+   }
+  },
+  "number": 100,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel. Die Setup-Datei ist nicht signiert; Windows zeigt beim ersten Start ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato. Il file di installazione non è firmato; al primo avvio Windows può mostrare «Ulteriori informazioni → Esegui comunque»."
+  },
+  "erstellt": "2026-12-06T06:44:13.941Z",
+  "fertigAm": "2026-12-06"
  }
 ]
