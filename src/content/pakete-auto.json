@@ -18061,7 +18061,10 @@
       "de": "Notruf",
       "it": "Emergenza"
      },
-     "neben": "112",
+     "neben": {
+      "de": "112",
+      "it": "112"
+     },
      "ton": "rot"
     },
     {
@@ -18095,7 +18098,10 @@
       "de": "Elektriker Esempio",
       "it": "Elettricista Esempio"
      },
-     "neben": "333 000 0000",
+     "neben": {
+      "de": "333 000 0000",
+      "it": "333 000 0000"
+     },
      "ton": "gruen"
     }
    ],
@@ -18258,7 +18264,10 @@
       "de": "Transfer Flughafen",
       "it": "Transfer aeroporto"
      },
-     "neben": "1 × 45,00 €",
+     "neben": {
+      "de": "1 × 45,00 €",
+      "it": "1 × 45,00 €"
+     },
      "ton": "grau"
     },
     {
@@ -18266,7 +18275,10 @@
       "de": "Frühstück je Person",
       "it": "Colazione a persona"
      },
-     "neben": "6 × 8,00 €",
+     "neben": {
+      "de": "6 × 8,00 €",
+      "it": "6 × 8,00 €"
+     },
      "ton": "grau"
     },
     {
@@ -18274,7 +18286,10 @@
       "de": "Fahrradverleih je Nacht",
       "it": "Noleggio bici a notte"
      },
-     "neben": "3 × 10,00 €",
+     "neben": {
+      "de": "3 × 10,00 €",
+      "it": "3 × 10,00 €"
+     },
      "ton": "grau"
     },
     {
@@ -18282,7 +18297,10 @@
       "de": "Offener Betrag",
       "it": "Saldo"
      },
-     "neben": "93,00 €",
+     "neben": {
+      "de": "93,00 €",
+      "it": "93,00 €"
+     },
      "chip": {
       "de": "offen",
       "it": "da saldare"
