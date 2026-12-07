@@ -17717,5 +17717,604 @@
   },
   "erstellt": "2026-12-06T06:44:13.941Z",
   "fertigAm": "2026-12-06"
+ },
+ {
+  "slug": "esitigara",
+  "brand": "EsitiGara",
+  "produktart": {
+   "de": "Ergebnis-Register für Ausschreibungen",
+   "it": "Registro esiti delle gare"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per impresa"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von EsitiGara: Liste der Ausschreibungen mit Ergebnis, Platz und Abstand zum Sieger",
+   "it": "Anteprima di EsitiGara: elenco delle gare con esito, posizione e distacco dal vincitore"
+  },
+  "tagline": {
+   "de": "Gewonnen, verloren, warum – alle Ausschreibungen im Blick.",
+   "it": "Vinte, perse, perché – tutte le gare sott’occhio."
+  },
+  "benefit": {
+   "de": "Sie tragen jede Teilnahme mit Angebot, Siegerangebot und Ergebnis ein; EsitiGara rechnet Abstand zum Sieger, Zuschlagsquote und Summen je Art und Auftraggeber aus.",
+   "it": "Registri ogni partecipazione con offerta, offerta vincente ed esito; EsitiGara calcola il distacco dal vincitore, la quota di aggiudicazioni e i totali per tipo e committente."
+  },
+  "headline": {
+   "de": "Aus jeder Ausschreibung lernen: Ergebnisse sammeln statt vergessen.",
+   "it": "Imparare da ogni gara: raccogliere gli esiti invece di dimenticarli."
+  },
+  "intro": {
+   "de": "EsitiGara ist ein Programm für Ihren Computer. Pro Ausschreibung erfassen Sie Auftraggeber, Gegenstand, Art, Kriterium, Ausschreibungswert, Ihr Angebot, das Siegerangebot, Ihren Platz und das Ergebnis mit einer kurzen Lehre. Das Programm zeigt den Abstand zum Sieger in Prozent, die Zuschlagsquote und eine Auswertung je Art und Auftraggeber.",
+   "it": "EsitiGara è un programma per il tuo computer. Per ogni gara registri committente, oggetto, tipo, criterio, importo a base di gara, la tua offerta, l’offerta vincente, la posizione e l’esito con una breve lezione appresa. Il programma mostra il distacco dal vincitore in percentuale, la quota di aggiudicazioni e un riepilogo per tipo e committente."
+  },
+  "audience": {
+   "de": "Handwerksbetriebe, Baufirmen, Dienstleister und Lieferanten, die regelmäßig an öffentlichen Ausschreibungen teilnehmen.",
+   "it": "Imprese artigiane, edili, di servizi e fornitori che partecipano regolarmente a gare pubbliche."
+  },
+  "job": {
+   "de": "Ergebnisse vergangener Ausschreibungen festhalten und auswerten, um bei der nächsten besser zu entscheiden.",
+   "it": "Registrare e analizzare gli esiti delle gare passate per decidere meglio alla prossima."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo. Die Auswertung ist eine Rechenhilfe – Entscheidungen über Teilnahme und Preis treffen Sie selbst.",
+   "it": "Funziona senza internet, senza account e senza abbonamento. Il riepilogo è un aiuto di calcolo – le decisioni su partecipazione e prezzo restano tue."
+  },
+  "features": {
+   "de": [
+    "Teilnahmen mit Auftraggeber, Gegenstand, CIG, Art und Kriterium",
+    "Angebot, Siegerangebot, Platz und Bieterzahl – Abstand zum Sieger in %",
+    "Ergebnis (offen, gewonnen, verloren, ausgeschlossen, zurückgezogen) mit Grund und Lehre",
+    "Zuschlagsquote, Summen und Auswertung je Art und je Auftraggeber",
+    "Register oder Auswertung drucken, Speichern als Datei"
+   ],
+   "it": [
+    "Partecipazioni con committente, oggetto, CIG, tipo e criterio",
+    "Offerta, offerta vincente, posizione e numero offerenti – distacco dal vincitore in %",
+    "Esito (in attesa, vinta, persa, esclusa, ritirata) con motivo e lezione appresa",
+    "Quota di aggiudicazioni, totali e riepilogo per tipo e per committente",
+    "Stampa del registro o del riepilogo, salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich EsitiGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Sagt mir EsitiGara, welchen Preis ich anbieten soll?",
+     "a": "Nein. Es sammelt und rechnet Ihre eigenen Ergebnisse aus. Preisentscheidungen und die Prüfung der Unterlagen bleiben bei Ihnen bzw. Ihren Fachleuten."
+    },
+    {
+     "q": "Brauche ich ein Konto oder Internet?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies; die Daten bleiben auf Ihrem Gerät."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo EsitiGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "EsitiGara mi dice quale prezzo offrire?",
+     "a": "No. Raccoglie e calcola i tuoi esiti. Le decisioni sul prezzo e la verifica dei documenti restano a te o ai tuoi consulenti."
+    },
+    {
+     "q": "Serve un account o internet?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie; i dati restano sul tuo dispositivo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Teilnahmen und Ergebnisse eintragen",
+    "Abstand zum Sieger und Gründe ansehen",
+    "Register oder Auswertung drucken"
+   ],
+   "it": [
+    "Inserisci partecipazioni ed esiti",
+    "Guarda distacco dal vincitore e motivi",
+    "Stampa registro o riepilogo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "EsitiGara · esempio",
+   "titel": {
+    "de": "Edilizia Esempio – Ausschreibungen 2026",
+    "it": "Edilizia Esempio – gare 2026"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Comune Esempio · Pflasterarbeiten",
+      "it": "Comune Esempio · pavimentazione"
+     },
+     "neben": {
+      "de": "Platz 1",
+      "it": "1° posto"
+     },
+     "chip": {
+      "de": "gewonnen",
+      "it": "vinta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "ASP Esempio · Malerarbeiten",
+      "it": "ASP Esempio · tinteggiatura"
+     },
+     "neben": {
+      "de": "+6,4 % zum Sieger",
+      "it": "+6,4% dal vincitore"
+     },
+     "chip": {
+      "de": "verloren",
+      "it": "persa"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Scuola Esempio · Dachsanierung",
+      "it": "Scuola Esempio · rifacimento tetto"
+     },
+     "neben": {
+      "de": "Angebot 189.000 €",
+      "it": "offerta 189.000 €"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "in attesa"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Zuschlagsquote",
+      "it": "Quota aggiudicazioni"
+     },
+     "neben": {
+      "de": "2 von 5 entschieden",
+      "it": "2 su 5 decise"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Auswertung",
+     "it": "Riepilogo"
+    },
+    "punkte": [
+     {
+      "de": "Je Art und Auftraggeber",
+      "it": "Per tipo e committente"
+     },
+     {
+      "de": "Gründe und Lehren",
+      "it": "Motivi e lezioni"
+     }
+    ]
+   }
+  },
+  "number": 101,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-07T09:11:44.068Z",
+  "fertigAm": "2026-12-07"
+ },
+ {
+  "slug": "emergenzapronta",
+  "brand": "EmergenzaPronta",
+  "produktart": {
+   "de": "Notfallblatt mit Aushang für Betriebe",
+   "it": "Scheda emergenze con cartello"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von EmergenzaPronta: Aushang mit Notrufnummer, Kontakten und Lage von Haupthähnen und Feuerlöscher",
+   "it": "Anteprima di EmergenzaPronta: cartello con numero di emergenza, contatti e posizione di rubinetti e estintore"
+  },
+  "tagline": {
+   "de": "Wer anrufen, wo abdrehen – auf einem Blatt.",
+   "it": "Chi chiamare, dove chiudere – su un foglio."
+  },
+  "benefit": {
+   "de": "Sie tragen Notrufnummern, Kontakte, die Lage von Haupthähnen und Feuerlöschern und Abläufe ein; EmergenzaPronta druckt einen Aushang und eine Notfallmappe und erinnert an Prüftermine.",
+   "it": "Inserisci numeri di emergenza, contatti, la posizione di rubinetti generali ed estintori e le procedure; EmergenzaPronta stampa un cartello e una cartella emergenze e ricorda le scadenze."
+  },
+  "headline": {
+   "de": "Wenn es darauf ankommt, muss niemand suchen.",
+   "it": "Quando serve, nessuno deve cercare."
+  },
+  "intro": {
+   "de": "EmergenzaPronta ist ein Programm für Ihren Computer oder Ihr Tablet. Sie erfassen Adresse für den Notruf, wichtige Telefonnummern, Ansprechpersonen, wo Strom-, Gas- und Wasserhaupthahn, Feuerlöscher und Erste-Hilfe-Kasten sind, kurze Abläufe für Stromausfall oder Wasserschaden und Prüftermine. Gedruckt wird ein Aushang für die Wand und eine vollständige Notfallmappe.",
+   "it": "EmergenzaPronta è un programma per il tuo computer o tablet. Inserisci l’indirizzo per i soccorsi, i numeri utili, i referenti, dove sono contatore, rubinetti generali di gas e acqua, estintori e cassetta di pronto soccorso, brevi procedure per blackout o perdite d’acqua e le scadenze di controllo. Stampi un cartello da appendere e una cartella emergenze completa."
+  },
+  "audience": {
+   "de": "Läden, Restaurants, Bars, Büros, Praxen, Werkstätten, B&B und Ferienwohnungen mit Mitarbeitenden oder Gästen.",
+   "it": "Negozi, ristoranti, bar, uffici, studi, laboratori, B&B e case vacanza con collaboratori od ospiti."
+  },
+  "job": {
+   "de": "Notfallinfos des Betriebs an einem Ort sammeln und gut sichtbar aushängen.",
+   "it": "Raccogliere in un unico posto le informazioni di emergenza e appenderle in vista."
+  },
+  "why": {
+   "de": "Organisationshilfe ohne Internet und ohne Konto. Ersetzt keine vorgeschriebenen Sicherheitsunterlagen, Unterweisungen oder Fachberatung.",
+   "it": "Aiuto organizzativo senza internet e senza account. Non sostituisce documenti di sicurezza obbligatori, formazione o consulenza tecnica."
+  },
+  "features": {
+   "de": [
+    "Adresse für den Notruf, Notrufnummern und Ansprechpersonen",
+    "Lage von Haupthähnen, Sicherungen, Feuerlöschern, Erste-Hilfe-Kasten und Sammelplatz",
+    "Kurze Abläufe je Situation in Ihren eigenen Worten",
+    "Prüftermine mit Warnung bei Überfälligkeit",
+    "Aushang (A4) oder vollständige Notfallmappe drucken"
+   ],
+   "it": [
+    "Indirizzo per i soccorsi, numeri di emergenza e referenti",
+    "Posizione di rubinetti generali, quadro elettrico, estintori, cassetta di pronto soccorso e punto di raccolta",
+    "Brevi procedure per situazione, con parole tue",
+    "Scadenze di controllo con avviso se scadute",
+    "Stampa del cartello (A4) o della cartella emergenze completa"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich EmergenzaPronta?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Ersetzt das Notfallblatt vorgeschriebene Sicherheitsunterlagen?",
+     "a": "Nein. Es ist eine Organisationshilfe für Ihre eigenen Angaben. Vorgeschriebene Dokumente, Unterweisungen und Prüfungen durch Fachleute bleiben nötig."
+    },
+    {
+     "q": "Brauche ich ein Konto oder Internet?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies; die Daten bleiben auf Ihrem Gerät."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo EmergenzaPronta?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "La scheda sostituisce i documenti di sicurezza obbligatori?",
+     "a": "No. È un aiuto organizzativo per i tuoi dati. Documenti obbligatori, formazione e verifiche dei tecnici restano necessari."
+    },
+    {
+     "q": "Serve un account o internet?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie; i dati restano sul tuo dispositivo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Nummern, Kontakte und Orte eintragen",
+    "Abläufe und Prüftermine ergänzen",
+    "Aushang und Mappe drucken"
+   ],
+   "it": [
+    "Inserisci numeri, contatti e posizioni",
+    "Aggiungi procedure e scadenze",
+    "Stampa cartello e cartella"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "EmergenzaPronta · esempio",
+   "titel": {
+    "de": "Bar Esempio – Notfallblatt",
+    "it": "Bar Esempio – scheda emergenze"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Notruf",
+      "it": "Emergenza"
+     },
+     "neben": "112",
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Wasser-Haupthahn",
+      "it": "Rubinetto acqua"
+     },
+     "neben": {
+      "de": "Lager, links unten",
+      "it": "magazzino, in basso a sx"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Feuerlöscher",
+      "it": "Estintore"
+     },
+     "neben": {
+      "de": "Prüfung fällig",
+      "it": "controllo scaduto"
+     },
+     "chip": {
+      "de": "fällig",
+      "it": "scaduto"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Elektriker Esempio",
+      "it": "Elettricista Esempio"
+     },
+     "neben": "333 000 0000",
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Aushang A4",
+     "it": "Cartello A4"
+    },
+    "punkte": [
+     {
+      "de": "Adresse für den Notruf",
+      "it": "Indirizzo per i soccorsi"
+     },
+     {
+      "de": "Wo was ist",
+      "it": "Dove si trova cosa"
+     }
+    ]
+   }
+  },
+  "number": 102,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-07T09:11:44.068Z",
+  "fertigAm": "2026-12-07"
+ },
+ {
+  "slug": "extrachiari",
+  "brand": "ExtraChiari",
+  "produktart": {
+   "de": "Zusatzleistungen-Liste für Gastgeber",
+   "it": "Conto extra per strutture ricettive"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 25,
+    "interval": "once",
+    "unit": {
+     "de": "je Haus",
+     "it": "per struttura"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ExtraChiari: Aufstellung der Zusatzleistungen eines Aufenthalts mit Summe und offenem Betrag",
+   "it": "Anteprima di ExtraChiari: elenco degli extra di un soggiorno con totale e importo da saldare"
+  },
+  "tagline": {
+   "de": "Transfer, Wäsche, Minibar – sauber aufgestellt.",
+   "it": "Transfer, lavanderia, minibar – tutto in ordine."
+  },
+  "benefit": {
+   "de": "Sie hinterlegen Ihre Preisliste und tragen Extras je Aufenthalt ein; ExtraChiari setzt Preise aus der Liste, rechnet Nächte und Personen mit und zeigt Summe, Anzahlung und offenen Betrag.",
+   "it": "Imposti il tuo listino e registri gli extra di ogni soggiorno; ExtraChiari riprende i prezzi dal listino, conteggia notti e persone e mostra totale, acconto e saldo."
+  },
+  "headline": {
+   "de": "Zusatzleistungen erfassen, ohne beim Abschied zu rechnen.",
+   "it": "Registrare gli extra senza fare conti al momento della partenza."
+  },
+  "intro": {
+   "de": "ExtraChiari ist ein Programm für Ihren Computer oder Ihr Tablet. Sie legen einmal Ihre Preisliste mit Einheit an (Stück, je Nacht, je Person, pauschal). Je Aufenthalt tragen Sie Datum, Leistung und Menge ein; Preise kommen aus der Liste, Mengen je Nacht oder Person werden aus dem Aufenthalt vorgeschlagen. Die Aufstellung zeigt Summe, bereits Bezahltes und den offenen Betrag.",
+   "it": "ExtraChiari è un programma per il tuo computer o tablet. Imposti una volta il listino con l’unità (pezzo, a notte, a persona, forfait). Per ogni soggiorno inserisci data, servizio e quantità; i prezzi arrivano dal listino, le quantità a notte o a persona vengono proposte dal soggiorno. Il conto mostra totale, quanto già pagato e il saldo."
+  },
+  "audience": {
+   "de": "B&B, Ferienwohnungen, Agriturismi und kleine Hotels mit Extras wie Transfer, Frühstück, Wäsche, Fahrrädern oder Ausflügen.",
+   "it": "B&B, case vacanza, agriturismi e piccoli hotel con extra come transfer, colazione, lavanderia, bici o escursioni."
+  },
+  "job": {
+   "de": "Zusatzleistungen eines Aufenthalts festhalten und dem Gast eine klare Aufstellung geben.",
+   "it": "Registrare gli extra di un soggiorno e dare all’ospite un conto chiaro."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo. Die Aufstellung ist keine Rechnung und kein Steuerbeleg; diese stellen Sie wie gewohnt aus.",
+   "it": "Funziona senza internet, senza account e senza abbonamento. Il conto non è una fattura né un documento fiscale; quelli li emetti come sempre."
+  },
+  "features": {
+   "de": [
+    "Eigene Preisliste mit Einheit: Stück, je Nacht, je Person, pauschal",
+    "Extras je Aufenthalt mit Datum, Menge und Hinweis – Preis aus der Liste oder von Hand",
+    "Mengen je Nacht und je Person werden aus dem Aufenthalt vorgeschlagen",
+    "Summe, Anzahlung, offener Betrag und Summen je Leistung",
+    "Aufstellung für den Gast drucken, Speichern je Aufenthalt als Datei"
+   ],
+   "it": [
+    "Listino personale con unità: pezzo, a notte, a persona, forfait",
+    "Extra per soggiorno con data, quantità e nota – prezzo dal listino o a mano",
+    "Quantità a notte e a persona proposte dal soggiorno",
+    "Totale, acconto, saldo e totali per servizio",
+    "Stampa del conto per l’ospite, salvataggio per soggiorno su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ExtraChiari?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Ist die Aufstellung eine Rechnung?",
+     "a": "Nein. Sie ist eine Übersicht für Sie und den Gast. Rechnung oder Steuerbeleg stellen Sie wie gewohnt aus; Steuersätze berechnet ExtraChiari nicht."
+    },
+    {
+     "q": "Brauche ich ein Konto oder Internet?",
+     "a": "Nein. Kein Konto, keine Internetverbindung, keine Cookies; die Daten bleiben auf Ihrem Gerät."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ExtraChiari?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "Il conto è una fattura?",
+     "a": "No. È un riepilogo per te e per l’ospite. Fattura o documento fiscale li emetti come sempre; ExtraChiari non calcola aliquote IVA."
+    },
+    {
+     "q": "Serve un account o internet?",
+     "a": "No. Nessun account, nessuna connessione internet, nessun cookie; i dati restano sul tuo dispositivo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Preisliste einmal anlegen",
+    "Extras je Aufenthalt eintragen",
+    "Aufstellung drucken oder als PDF geben"
+   ],
+   "it": [
+    "Imposta il listino una volta",
+    "Inserisci gli extra del soggiorno",
+    "Stampa il conto o consegnalo in PDF"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ExtraChiari · esempio",
+   "titel": {
+    "de": "B&B Esempio – Zimmer Limone",
+    "it": "B&B Esempio – camera Limone"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Transfer Flughafen",
+      "it": "Transfer aeroporto"
+     },
+     "neben": "1 × 45,00 €",
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Frühstück je Person",
+      "it": "Colazione a persona"
+     },
+     "neben": "6 × 8,00 €",
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Fahrradverleih je Nacht",
+      "it": "Noleggio bici a notte"
+     },
+     "neben": "3 × 10,00 €",
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Offener Betrag",
+      "it": "Saldo"
+     },
+     "neben": "93,00 €",
+     "chip": {
+      "de": "offen",
+      "it": "da saldare"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Aufstellung",
+     "it": "Conto extra"
+    },
+    "punkte": [
+     {
+      "de": "Summe und Anzahlung",
+      "it": "Totale e acconto"
+     },
+     {
+      "de": "Keine Rechnung",
+      "it": "Non è una fattura"
+     }
+    ]
+   }
+  },
+  "number": 103,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-07T09:11:44.068Z",
+  "fertigAm": "2026-12-07"
  }
 ]
