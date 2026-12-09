@@ -18458,8 +18458,8 @@
    "art": "fenster",
    "adresse": "GlossarioGara · esempio",
    "titel": {
-    "de": "Suche: „garanzia“",
-    "it": "Ricerca: «garanzia»"
+    "de": "Merkliste des Teams",
+    "it": "Preferiti del team"
    },
    "zeilen": [
     {
@@ -18731,7 +18731,10 @@
       "de": "Auslastung Mai",
       "it": "Occupazione maggio"
      },
-     "neben": "48 %",
+     "neben": {
+      "de": "48 %",
+      "it": "48 %"
+     },
      "ton": "grau"
     }
    ],
@@ -18943,7 +18946,10 @@
       "de": "Erledigt diese Woche",
       "it": "Evasi questa settimana"
      },
-     "neben": "6",
+     "neben": {
+      "de": "6",
+      "it": "6"
+     },
      "ton": "gruen"
     }
    ],
