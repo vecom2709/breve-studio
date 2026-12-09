@@ -18334,5 +18334,648 @@
   },
   "erstellt": "2026-12-07T09:11:44.068Z",
   "fertigAm": "2026-12-07"
+ },
+ {
+  "slug": "glossariogara",
+  "brand": "GlossarioGara",
+  "produktart": {
+   "de": "Fachbegriffe DE/IT für Ausschreibungen",
+   "it": "Glossario IT/DE per gare e bandi"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von GlossarioGara: durchsuchbare Liste italienischer Ausschreibungsbegriffe mit deutscher Erklärung",
+   "it": "Anteprima di GlossarioGara: elenco ricercabile di termini di gara italiani con equivalente tedesco"
+  },
+  "tagline": {
+   "de": "CIG, DURC, DGUE – auf Deutsch erklärt.",
+   "it": "CIG, DURC, DGUE – con il termine tedesco accanto."
+  },
+  "benefit": {
+   "de": "Sie schlagen italienische Begriffe aus Ausschreibungen und Förderaufrufen nach, sehen die deutsche Entsprechung und eine kurze Erklärung und ergänzen eigene Begriffe.",
+   "it": "Cerchi i termini di gare e bandi, vedi l’equivalente tedesco e una breve spiegazione e aggiungi i tuoi termini."
+  },
+  "headline": {
+   "de": "Die Sprache der Ausschreibungen, verständlich nachgeschlagen.",
+   "it": "Il linguaggio di gare e bandi, chiaro in due lingue."
+  },
+  "intro": {
+   "de": "GlossarioGara ist ein Nachschlagewerk für Ihren Computer oder Ihr Tablet. Es enthält gängige italienische Begriffe und Abkürzungen aus öffentlichen Ausschreibungen und Förderprogrammen mit deutscher Entsprechung und kurzer Erklärung. Sie suchen, filtern nach Bereich, markieren wichtige Begriffe und ergänzen eigene.",
+   "it": "GlossarioGara è un glossario per il tuo computer o tablet. Contiene termini e sigle comuni di appalti pubblici e bandi di finanziamento con equivalente tedesco e breve spiegazione. Cerchi, filtri per area, segni i termini importanti e aggiungi i tuoi."
+  },
+  "audience": {
+   "de": "Deutschsprachige Betriebe in Italien, Büros und Berater, die mit italienischen Ausschreibungen und Förderaufrufen arbeiten, sowie italienische Betriebe mit deutschsprachigen Partnern.",
+   "it": "Imprese di lingua tedesca in Italia, studi e consulenti che lavorano con gare e bandi italiani, e imprese italiane con partner di lingua tedesca."
+  },
+  "job": {
+   "de": "Begriffe aus Ausschreibungsunterlagen schnell verstehen und im Team einheitlich verwenden.",
+   "it": "Capire in fretta i termini dei documenti di gara e usarli in modo uniforme nel team."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Die Erklärungen sind allgemeine Orientierung; maßgeblich sind immer die Unterlagen der jeweiligen Ausschreibung – keine Rechtsberatung.",
+   "it": "Funziona senza internet e senza account. Le spiegazioni sono un orientamento generale; fanno sempre fede i documenti della singola gara – non è consulenza legale."
+  },
+  "features": {
+   "de": [
+    "62 mitgelieferte Begriffe und Abkürzungen aus Vergabe, Förderung, Nachweisen und Verwaltung",
+    "Deutsche Entsprechung und kurze Erklärung zu jedem Begriff",
+    "Suche in Begriff, Abkürzung, Übersetzung und Erklärung – Akzente egal",
+    "Filter nach Bereich, Merkliste per Stern, eigene Begriffe",
+    "Aktuelle Auswahl drucken oder als PDF speichern, Stand als Datei sichern"
+   ],
+   "it": [
+    "62 termini e sigle inclusi su gare, finanziamenti, documenti e amministrazione",
+    "Equivalente tedesco e breve spiegazione per ogni termine",
+    "Ricerca in termine, sigla, traduzione e spiegazione – accenti indifferenti",
+    "Filtro per area, preferiti con la stella, termini propri",
+    "Stampa o PDF della selezione, salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich GlossarioGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Ist das eine Rechtsberatung?",
+     "a": "Nein. GlossarioGara gibt allgemeine Orientierung zu Begriffen. Maßgeblich sind die Unterlagen der jeweiligen Ausschreibung und die geltenden Vorschriften."
+    },
+    {
+     "q": "Kann ich eigene Begriffe ergänzen?",
+     "a": "Ja. Eigene Begriffe stehen in der Liste neben den mitgelieferten und lassen sich als Datei sichern."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo GlossarioGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "È consulenza legale?",
+     "a": "No. GlossarioGara offre un orientamento generale sui termini. Fanno fede i documenti della singola gara e le norme vigenti."
+    },
+    {
+     "q": "Posso aggiungere termini miei?",
+     "a": "Sì. I tuoi termini compaiono nell’elenco accanto a quelli inclusi e si possono salvare su file."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Programm öffnen",
+    "Begriff suchen oder Bereich wählen",
+    "Merken, ergänzen, drucken"
+   ],
+   "it": [
+    "Apri il programma",
+    "Cerca un termine o scegli l’area",
+    "Segna, aggiungi, stampa"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "GlossarioGara · esempio",
+   "titel": {
+    "de": "Suche: „garanzia“",
+    "it": "Ricerca: «garanzia»"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Garanzia provvisoria",
+      "it": "Garanzia provvisoria"
+     },
+     "neben": {
+      "de": "Vorläufige Sicherheit",
+      "it": "Vorläufige Sicherheit"
+     },
+     "chip": {
+      "de": "Ausschreibung",
+      "it": "Gara"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Garanzia definitiva",
+      "it": "Garanzia definitiva"
+     },
+     "neben": {
+      "de": "Vertragserfüllungssicherheit",
+      "it": "Vertragserfüllungssicherheit"
+     },
+     "chip": {
+      "de": "Ausschreibung",
+      "it": "Gara"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "DURC",
+      "it": "DURC"
+     },
+     "neben": {
+      "de": "Nachweis der Beitragsordnung",
+      "it": "Nachweis der Beitragsordnung"
+     },
+     "chip": {
+      "de": "Unterlagen",
+      "it": "Documenti"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Esempio: eigener Begriff",
+      "it": "Esempio: termine proprio"
+     },
+     "neben": {
+      "de": "Notiz des Teams",
+      "it": "nota del team"
+     },
+     "chip": {
+      "de": "Eigener",
+      "it": "Proprio"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Begriffe nachschlagen",
+     "it": "Cercare i termini"
+    },
+    "punkte": [
+     {
+      "de": "Suche und Filter",
+      "it": "Ricerca e filtri"
+     },
+     {
+      "de": "Merkliste",
+      "it": "Preferiti"
+     },
+     {
+      "de": "Druck als PDF",
+      "it": "Stampa in PDF"
+     }
+    ]
+   }
+  },
+  "number": 104,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows-Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel. Allgemeine Orientierung, keine Rechtsberatung; Stand der Begriffsliste: Dezember 2026.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato. Orientamento generale, non consulenza legale; elenco aggiornato a dicembre 2026."
+  },
+  "erstellt": "2026-12-09T19:26:55.606Z",
+  "fertigAm": "2026-12-09"
+ },
+ {
+  "slug": "calendariocamere",
+  "brand": "CalendarioCamere",
+  "produktart": {
+   "de": "Belegungsplan für kleine Unterkünfte",
+   "it": "Planning camere per piccole strutture"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Haus",
+     "it": "per struttura"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CalendarioCamere: Monatsplan mit Zimmern als Zeilen und Buchungen als farbige Balken",
+   "it": "Anteprima di CalendarioCamere: planning mensile con camere in riga e prenotazioni come barre colorate"
+  },
+  "tagline": {
+   "de": "Wer schläft wann in welchem Zimmer – auf einen Blick.",
+   "it": "Chi dorme in quale camera e quando – a colpo d’occhio."
+  },
+  "benefit": {
+   "de": "Sie tragen Zimmer und Buchungen ein; CalendarioCamere zeigt den Monat als Plan, warnt bei Doppelbelegung und listet An- und Abreisen eines Tages.",
+   "it": "Inserisci camere e prenotazioni; CalendarioCamere mostra il mese come planning, avvisa delle sovrapposizioni ed elenca arrivi e partenze del giorno."
+  },
+  "headline": {
+   "de": "Belegung im Griff, ohne Zettel an der Rezeption.",
+   "it": "L’occupazione sotto controllo, senza foglietti alla reception."
+  },
+  "intro": {
+   "de": "CalendarioCamere ist ein Programm für Ihren Computer oder Ihr Tablet. Sie legen Zimmer mit Bettenzahl an und tragen Buchungen mit Anreise, Abreise, Personen und Herkunft ein. Der Monatsplan zeigt die Belegung je Zimmer, markiert Überschneidungen und zu viele Personen und berechnet die Auslastung.",
+   "it": "CalendarioCamere è un programma per il tuo computer o tablet. Imposti le camere con i posti letto e inserisci le prenotazioni con arrivo, partenza, persone e canale. Il planning mensile mostra l’occupazione per camera, segnala sovrapposizioni e persone in eccesso e calcola l’occupazione."
+  },
+  "audience": {
+   "de": "B&B, Zimmervermietungen, Ferienwohnungen und kleine Agriturismi mit wenigen Zimmern.",
+   "it": "B&B, affittacamere, case vacanza e piccoli agriturismi con poche camere."
+  },
+  "job": {
+   "de": "Belegung der Zimmer übersichtlich planen und Doppelbuchungen früh erkennen.",
+   "it": "Pianificare l’occupazione delle camere e accorgersi in tempo delle doppie prenotazioni."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo. Kein Abgleich mit Buchungsportalen – Sie tragen Buchungen selbst ein.",
+   "it": "Funziona senza internet, senza account e senza abbonamento. Nessuna sincronizzazione con i portali – le prenotazioni le inserisci tu."
+  },
+  "features": {
+   "de": [
+    "Zimmer mit Bettenzahl, Buchungen mit Anreise, Abreise, Personen, Herkunft und Status",
+    "Monatsplan: bestätigt, Option und Überschneidung farbig unterschieden",
+    "Hinweise bei Doppelbelegung, zu vielen Personen oder unbekanntem Zimmer",
+    "An- und Abreisen sowie Personen im Haus an einem Stichtag",
+    "Auslastung je Zimmer und gesamt, Druck im Querformat"
+   ],
+   "it": [
+    "Camere con posti letto, prenotazioni con arrivo, partenza, persone, canale e stato",
+    "Planning mensile: confermata, opzione e sovrapposizione a colori",
+    "Avvisi per doppia occupazione, troppe persone o camera sconosciuta",
+    "Arrivi, partenze e persone in struttura in un giorno",
+    "Occupazione per camera e totale, stampa orizzontale"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CalendarioCamere?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Gleicht das Programm Buchungsportale ab?",
+     "a": "Nein. CalendarioCamere ist ein eigener Plan ohne Internetverbindung; Buchungen tragen Sie selbst ein."
+    },
+    {
+     "q": "Wo liegen die Gästedaten?",
+     "a": "Nur auf Ihrem Gerät bzw. in den Dateien, die Sie speichern. Kein Konto, keine Cookies."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CalendarioCamere?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "Si sincronizza con i portali?",
+     "a": "No. CalendarioCamere è un planning proprio senza connessione; le prenotazioni le inserisci tu."
+    },
+    {
+     "q": "Dove restano i dati degli ospiti?",
+     "a": "Solo sul tuo dispositivo o nei file che salvi. Nessun account, nessun cookie."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Zimmer anlegen",
+    "Buchungen eintragen",
+    "Monatsplan ansehen und drucken"
+   ],
+   "it": [
+    "Imposta le camere",
+    "Inserisci le prenotazioni",
+    "Guarda e stampa il planning"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CalendarioCamere · esempio",
+   "titel": {
+    "de": "B&B Esempio – Mai 2027",
+    "it": "B&B Esempio – maggio 2027"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Zimmer Limone",
+      "it": "Camera Limone"
+     },
+     "neben": {
+      "de": "Esempio Rossi · 14.–17.05.",
+      "it": "Esempio Rossi · 14–17/05"
+     },
+     "chip": {
+      "de": "Direkt",
+      "it": "Diretto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Zimmer Mandorlo",
+      "it": "Camera Mandorlo"
+     },
+     "neben": {
+      "de": "Esempio Weber · 15.–19.05.",
+      "it": "Esempio Weber · 15–19/05"
+     },
+     "chip": {
+      "de": "Portal",
+      "it": "Portale"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Zimmer Ulivo",
+      "it": "Camera Ulivo"
+     },
+     "neben": {
+      "de": "Überschneidung am 20.05.",
+      "it": "Sovrapposizione il 20/05"
+     },
+     "chip": {
+      "de": "Prüfen",
+      "it": "Verifica"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Auslastung Mai",
+      "it": "Occupazione maggio"
+     },
+     "neben": "48 %",
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Belegung planen",
+     "it": "Pianificare le camere"
+    },
+    "punkte": [
+     {
+      "de": "Monatsplan",
+      "it": "Planning mensile"
+     },
+     {
+      "de": "An-/Abreisen",
+      "it": "Arrivi/partenze"
+     },
+     {
+      "de": "Auslastung",
+      "it": "Occupazione"
+     }
+    ]
+   }
+  },
+  "number": 105,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows-Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel. Kein Abgleich mit Buchungsportalen, keine Gästemeldung an Behörden.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato. Nessuna sincronizzazione con i portali, nessuna comunicazione degli ospiti alle autorità."
+  },
+  "erstellt": "2026-12-09T19:26:55.608Z",
+  "fertigAm": "2026-12-09"
+ },
+ {
+  "slug": "richiamochiaro",
+  "brand": "RichiamoChiaro",
+  "produktart": {
+   "de": "Telefonnotizen mit Rückrufliste",
+   "it": "Note telefoniche con lista richiami"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von RichiamoChiaro: Liste offener Rückrufe mit Fälligkeit und Zuständigkeit",
+   "it": "Anteprima di RichiamoChiaro: elenco dei richiami aperti con scadenza e incaricato"
+  },
+  "tagline": {
+   "de": "Kein Rückruf geht mehr verloren.",
+   "it": "Nessun richiamo va più perso."
+  },
+  "benefit": {
+   "de": "Sie notieren Anrufe mit Anliegen, Zuständigkeit und Rückruftermin; RichiamoChiaro zeigt offene Rückrufe nach Fälligkeit und je Person.",
+   "it": "Annoti le telefonate con richiesta, incaricato e data di richiamo; RichiamoChiaro mostra i richiami aperti per scadenza e per persona."
+  },
+  "headline": {
+   "de": "Telefonnotizen, die nicht unter dem Bildschirm verschwinden.",
+   "it": "Note telefoniche che non spariscono sotto il monitor."
+  },
+  "intro": {
+   "de": "RichiamoChiaro ist ein Programm für Ihren Computer oder Ihr Tablet. Wer ans Telefon geht, notiert Anrufer, Nummer, Anliegen, für wen der Anruf war und bis wann zurückgerufen werden soll. Die Übersicht zeigt offene Rückrufe nach Fälligkeit, markiert überfällige und dringende und gruppiert nach zuständiger Person.",
+   "it": "RichiamoChiaro è un programma per il tuo computer o tablet. Chi risponde annota chiamante, numero, richiesta, per chi era la chiamata ed entro quando richiamare. Il riepilogo mostra i richiami aperti per scadenza, segnala quelli scaduti e urgenti e raggruppa per incaricato."
+  },
+  "audience": {
+   "de": "Kleine Büros, Handwerksbetriebe, Praxen-Empfang, Agenturen und Läden, in denen mehrere Personen ans Telefon gehen.",
+   "it": "Piccoli uffici, artigiani, segreterie, agenzie e negozi dove più persone rispondono al telefono."
+  },
+  "job": {
+   "de": "Anrufe festhalten und sicherstellen, dass jeder Rückruf erledigt wird.",
+   "it": "Annotare le chiamate e assicurarsi che ogni richiamo venga fatto."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo. Erledigte Notizen lassen sich mit einem Klick entfernen – so bleiben nur nötige Daten gespeichert.",
+   "it": "Funziona senza internet, senza account e senza abbonamento. Le note evase si eliminano con un clic – così restano salvati solo i dati necessari."
+  },
+  "features": {
+   "de": [
+    "Telefonnotiz mit Eingang, Anrufer, Firma, Telefon, Anliegen und Zuständigkeit",
+    "Rückruf bis, Dringlichkeit und Status (offen, erneut versuchen, erledigt)",
+    "Offene Rückrufe nach Fälligkeit, überfällige und dringende hervorgehoben",
+    "Filter und Übersicht je zuständiger Person",
+    "Erledigte mit einem Klick entfernen, Liste drucken oder als PDF"
+   ],
+   "it": [
+    "Nota con ricezione, chiamante, azienda, telefono, richiesta e incaricato",
+    "Richiamare entro, urgenza e stato (aperto, riprovare, evaso)",
+    "Richiami aperti per scadenza, scaduti e urgenti in evidenza",
+    "Filtro e riepilogo per incaricato",
+    "Eliminazione degli evasi con un clic, stampa o PDF"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich RichiamoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Können mehrere Personen gleichzeitig damit arbeiten?",
+     "a": "Das Programm läuft auf einem Gerät. Für mehrere Arbeitsplätze speichern Sie den Stand als Datei und öffnen ihn am anderen Gerät; eine gleichzeitige Bearbeitung gibt es nicht."
+    },
+    {
+     "q": "Wie gehe ich mit den Telefonnummern datenschutzgerecht um?",
+     "a": "Die Daten bleiben auf Ihrem Gerät. Entfernen Sie erledigte Notizen regelmäßig; das Programm bietet dafür einen eigenen Knopf."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo RichiamoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "Possono usarlo più persone insieme?",
+     "a": "Il programma gira su un dispositivo. Per più postazioni salvi lo stato su file e lo apri sull’altro dispositivo; non c’è modifica simultanea."
+    },
+    {
+     "q": "Come gestisco i numeri nel rispetto della privacy?",
+     "a": "I dati restano sul tuo dispositivo. Elimina regolarmente le note evase; il programma ha un pulsante apposito."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Anruf notieren",
+    "Zuständigkeit und Rückruftermin setzen",
+    "Offene Rückrufe abarbeiten"
+   ],
+   "it": [
+    "Annota la chiamata",
+    "Imposta incaricato e data di richiamo",
+    "Evadi i richiami aperti"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "RichiamoChiaro · esempio",
+   "titel": {
+    "de": "Offene Rückrufe",
+    "it": "Richiami aperti"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Sig.ra Esempio – Angebot Küche",
+      "it": "Sig.ra Esempio – preventivo cucina"
+     },
+     "neben": {
+      "de": "für Marco",
+      "it": "per Marco"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "scaduto"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Hotel Esempio – Termin Wartung",
+      "it": "Hotel Esempio – data manutenzione"
+     },
+     "neben": {
+      "de": "für Anna",
+      "it": "per Anna"
+     },
+     "chip": {
+      "de": "heute",
+      "it": "oggi"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Esempio Srl – Rückfrage Rechnung",
+      "it": "Esempio Srl – domanda fattura"
+     },
+     "neben": {
+      "de": "für Anna",
+      "it": "per Anna"
+     },
+     "chip": {
+      "de": "morgen",
+      "it": "domani"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Erledigt diese Woche",
+      "it": "Evasi questa settimana"
+     },
+     "neben": "6",
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Rückrufe im Blick",
+     "it": "Richiami sotto controllo"
+    },
+    "punkte": [
+     {
+      "de": "Nach Fälligkeit",
+      "it": "Per scadenza"
+     },
+     {
+      "de": "Je Person",
+      "it": "Per incaricato"
+     },
+     {
+      "de": "Druck als Liste",
+      "it": "Stampa elenco"
+     }
+    ]
+   }
+  },
+  "number": 106,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows-Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac come ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-09T19:26:55.608Z",
+  "fertigAm": "2026-12-09"
  }
 ]
