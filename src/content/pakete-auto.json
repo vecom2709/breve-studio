@@ -18983,5 +18983,650 @@
   },
   "erstellt": "2026-12-09T19:26:55.608Z",
   "fertigAm": "2026-12-09"
+ },
+ {
+  "slug": "minimischiaro",
+  "brand": "MinimisChiaro",
+  "produktart": {
+   "de": "Übersicht der De-minimis-Beihilfen",
+   "it": "Riepilogo degli aiuti de minimis"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von MinimisChiaro: Summe der De-minimis-Beihilfen im Dreijahreszeitraum mit freiem Spielraum",
+   "it": "Anteprima di MinimisChiaro: totale degli aiuti de minimis nel triennio con margine disponibile"
+  },
+  "tagline": {
+   "de": "Ihr De-minimis-Spielraum auf einen Blick.",
+   "it": "Il tuo margine de minimis a colpo d’occhio."
+  },
+  "benefit": {
+   "de": "Sie tragen erhaltene De-minimis-Beihilfen ein; MinimisChiaro rechnet die Summe der letzten drei Jahre bis zu einem Stichtag und zeigt, wie viel rechnerisch noch frei ist.",
+   "it": "Inserisci gli aiuti de minimis ricevuti; MinimisChiaro calcola il totale degli ultimi tre anni fino a una data di riferimento e mostra quanto resta disponibile sulla carta."
+  },
+  "headline": {
+   "de": "Vor dem nächsten Antrag wissen, was noch geht.",
+   "it": "Prima della prossima domanda, sapere quanto spazio resta."
+  },
+  "intro": {
+   "de": "MinimisChiaro ist ein Programm für Ihren Computer. Sie erfassen jede De-minimis-Beihilfe mit Datum, Geber, Maßnahme und Betrag. Das Programm addiert alle Beträge im rollierenden Dreijahreszeitraum bis zum gewählten Stichtag, vergleicht mit der Obergrenze (voreingestellt 300.000 €, anpassbar) und prüft, ob eine geplante neue Beihilfe noch hineinpasst.",
+   "it": "MinimisChiaro è un programma per il tuo computer. Registri ogni aiuto de minimis con data, soggetto concedente, misura e importo. Il programma somma gli importi nel triennio mobile fino alla data scelta, li confronta con il massimale (preimpostato 300.000 €, modificabile) e verifica se un nuovo aiuto previsto ci sta ancora."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Vereine und Freiberufler, die mehrere Zuschüsse, Gutscheine oder Zinsvergünstigungen erhalten haben – und ihre Berater.",
+   "it": "Piccole imprese, associazioni e professionisti che hanno ricevuto più contributi, voucher o agevolazioni – e i loro consulenti."
+  },
+  "job": {
+   "de": "Erhaltene De-minimis-Beihilfen sammeln und den verbleibenden Spielraum vor einem neuen Antrag abschätzen.",
+   "it": "Raccogliere gli aiuti de minimis ricevuti e stimare il margine prima di una nuova domanda."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Konto. Die Liste „Wann wird Spielraum frei?“ zeigt, ab welchem Datum ältere Beihilfen aus dem Zeitraum fallen. Ersetzt keine Prüfung im offiziellen Register.",
+   "it": "Funziona senza internet e senza account. L’elenco „Quando si libera margine?“ mostra da quale data gli aiuti più vecchi escono dal periodo. Non sostituisce la verifica nel registro ufficiale."
+  },
+  "features": {
+   "de": [
+    "Beihilfen mit Datum, Geber, Maßnahme, Betrag und Register-Nr. erfassen",
+    "Summe im rollierenden Dreijahreszeitraum bis zum Stichtag",
+    "Obergrenze einstellbar, freier Spielraum und Prüfung einer geplanten Beihilfe",
+    "Liste, ab wann ältere Beihilfen Spielraum freigeben",
+    "Drucken als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Aiuti con data, concedente, misura, importo e codice registro",
+    "Totale nel triennio mobile fino alla data di riferimento",
+    "Massimale impostabile, margine disponibile e verifica di un nuovo aiuto",
+    "Elenco delle date in cui gli aiuti più vecchi liberano margine",
+    "Stampa in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich MinimisChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Ist das eine rechtliche Prüfung?",
+     "a": "Nein. MinimisChiaro rechnet mit Ihren Eingaben. Maßgeblich sind die geltende Verordnung, Ihre Bescheide und das offizielle Register; bei Unternehmensgruppen müssen verbundene Unternehmen zusammengerechnet werden."
+    },
+    {
+     "q": "Welche Obergrenze ist eingestellt?",
+     "a": "Voreingestellt sind 300.000 € in drei Jahren nach der allgemeinen De-minimis-Verordnung (EU) 2023/2831. Für andere Regelungen tragen Sie den dort geltenden Wert selbst ein."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo MinimisChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "È una verifica legale?",
+     "a": "No. MinimisChiaro calcola con i dati che inserisci. Fanno fede il regolamento in vigore, i provvedimenti e il registro ufficiale (RNA); per i gruppi vanno sommate le imprese collegate."
+    },
+    {
+     "q": "Quale massimale è impostato?",
+     "a": "Sono preimpostati 300.000 € in tre anni secondo il regolamento de minimis generale (UE) 2023/2831. Per altri regimi inserisci tu il valore previsto."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Erhaltene Beihilfen eintragen",
+    "Stichtag und geplante Beihilfe setzen",
+    "Spielraum ablesen und mit Register abgleichen"
+   ],
+   "it": [
+    "Inserisci gli aiuti ricevuti",
+    "Imposta data di riferimento e nuovo aiuto",
+    "Leggi il margine e confrontalo con il registro"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "MinimisChiaro · esempio",
+   "titel": {
+    "de": "De-minimis: letzte 3 Jahre",
+    "it": "De minimis: ultimi 3 anni"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Regione Esempio – Zinszuschuss",
+      "it": "Regione Esempio – contributo interessi"
+     },
+     "neben": {
+      "de": "12.750 €",
+      "it": "12.750 €"
+     },
+     "chip": {
+      "de": "im Zeitraum",
+      "it": "nel periodo"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Comune Esempio – Ladenmodernisierung",
+      "it": "Comune Esempio – rinnovo negozio"
+     },
+     "neben": {
+      "de": "18.500 €",
+      "it": "18.500 €"
+     },
+     "chip": {
+      "de": "im Zeitraum",
+      "it": "nel periodo"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Regione Esempio – Digitalisierung",
+      "it": "Regione Esempio – digitalizzazione"
+     },
+     "neben": {
+      "de": "25.000 €",
+      "it": "25.000 €"
+     },
+     "chip": {
+      "de": "älter als 3 Jahre",
+      "it": "oltre 3 anni"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Geplant: 40.000 €",
+      "it": "Previsto: 40.000 €"
+     },
+     "neben": {
+      "de": "noch frei 222.750 €",
+      "it": "disponibile 222.750 €"
+     },
+     "chip": {
+      "de": "passt",
+      "it": "rientra"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Beispiel: Panificio Esempio",
+     "it": "Esempio: Panificio Esempio"
+    },
+    "punkte": [
+     {
+      "de": "Erfundene Beispieldaten",
+      "it": "Dati di esempio inventati"
+     },
+     {
+      "de": "Obergrenze anpassbar",
+      "it": "Massimale modificabile"
+     }
+    ]
+   }
+  },
+  "number": 107,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (Datei und PDF). Hilfsmittel zur Übersicht, keine Rechts- oder Fördermittelberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (file e PDF). Strumento di riepilogo, non è consulenza legale né sui finanziamenti."
+  },
+  "erstellt": "2026-12-10T16:11:04.771Z",
+  "fertigAm": "2026-12-10"
+ },
+ {
+  "slug": "fornitorichiari",
+  "brand": "FornitoriChiari",
+  "produktart": {
+   "de": "Lieferantenkartei mit Bewertung",
+   "it": "Schedario fornitori con valutazioni"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von FornitoriChiari: Lieferantenliste mit Kategorie, Liefertagen und Sternebewertung",
+   "it": "Anteprima di FornitoriChiari: elenco fornitori con categoria, giorni di consegna e valutazione a stelle"
+  },
+  "tagline": {
+   "de": "Alle Lieferanten und Konditionen an einem Ort.",
+   "it": "Tutti i fornitori e le condizioni in un unico posto."
+  },
+  "benefit": {
+   "de": "Sie führen Ihre Lieferanten mit Kontakt, Zahlungsbedingungen, Liefertagen und Mindestbestellwert und bewerten Preis, Qualität und Pünktlichkeit.",
+   "it": "Gestisci i fornitori con contatti, condizioni di pagamento, giorni di consegna e ordine minimo, e valuti prezzo, qualità e puntualità."
+  },
+  "headline": {
+   "de": "Wer liefert was, wann und zu welchen Bedingungen?",
+   "it": "Chi consegna cosa, quando e a quali condizioni?"
+  },
+  "intro": {
+   "de": "FornitoriChiari ist ein Programm für Ihren Computer oder Ihr Tablet. Jeder Lieferant bekommt eine Karte mit Kategorie, Ansprechperson, Telefon, E-Mail, Zahlungsbedingungen, Liefertagen, Mindestbestellwert und Notizen. Mit 1–5 Sternen für Preis, Qualität und Pünktlichkeit entsteht ein Durchschnitt; nach einem einstellbaren Intervall erinnert das Programm an eine neue Bewertung.",
+   "it": "FornitoriChiari è un programma per il tuo computer o tablet. Ogni fornitore ha una scheda con categoria, referente, telefono, e-mail, condizioni di pagamento, giorni di consegna, ordine minimo e note. Con 1–5 stelle per prezzo, qualità e puntualità ottieni una media; dopo un intervallo a scelta il programma ricorda di rinnovare la valutazione."
+  },
+  "audience": {
+   "de": "Restaurants, Bars, Läden, Handwerksbetriebe und Unterkünfte mit mehreren regelmäßigen Lieferanten.",
+   "it": "Ristoranti, bar, negozi, artigiani e strutture ricettive con più fornitori abituali."
+  },
+  "job": {
+   "de": "Lieferantendaten griffbereit halten und Lieferanten regelmäßig vergleichen.",
+   "it": "Avere i dati dei fornitori a portata di mano e confrontarli con regolarità."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Filter nach Kategorie und „Liste als Text kopieren“ helfen bei Vertretung oder Urlaub.",
+   "it": "Funziona senza internet e senza abbonamento. Il filtro per categoria e „Copia elenco come testo“ aiutano in caso di sostituzioni o ferie."
+  },
+  "features": {
+   "de": [
+    "Lieferantenkarte mit Kategorie, Kontakt, Zahlungsbedingungen, Liefertagen und Mindestbestellwert",
+    "Bewertung von Preis, Qualität und Pünktlichkeit mit 1–5 Sternen",
+    "Übersicht mit Durchschnitt, Bestenliste und Anzahl je Kategorie",
+    "Erinnerung „Bewertung fällig“ nach einstellbarem Intervall",
+    "Suche, Filter, Drucken als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Scheda fornitore con categoria, contatti, condizioni di pagamento, consegne e ordine minimo",
+    "Valutazione di prezzo, qualità e puntualità da 1 a 5 stelle",
+    "Riepilogo con media, migliori valutati e numero per categoria",
+    "Promemoria „valutazione da rinnovare“ dopo un intervallo a scelta",
+    "Ricerca, filtro, stampa in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich FornitoriChiari?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Kann ich die Liste in Excel weiterverwenden?",
+     "a": "Ja, über „Tabelle (CSV)“ – die Datei öffnet sich in Excel, LibreOffice oder Numbers."
+    },
+    {
+     "q": "Wo werden die Daten gespeichert?",
+     "a": "Nur auf Ihrem Gerät. Für eine Sicherung oder ein zweites Gerät speichern Sie den Stand als Datei."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo FornitoriChiari?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "Posso riutilizzare l’elenco in Excel?",
+     "a": "Sì, con „Tabella (CSV)“ – il file si apre in Excel, LibreOffice o Numbers."
+    },
+    {
+     "q": "Dove vengono salvati i dati?",
+     "a": "Solo sul tuo dispositivo. Per un backup o un secondo dispositivo salvi lo stato su file."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Lieferanten anlegen",
+    "Konditionen und Bewertung eintragen",
+    "Vergleichen und regelmäßig neu bewerten"
+   ],
+   "it": [
+    "Inserisci i fornitori",
+    "Aggiungi condizioni e valutazioni",
+    "Confronta e rivaluta con regolarità"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "FornitoriChiari · esempio",
+   "titel": {
+    "de": "Lieferanten",
+    "it": "Fornitori"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Ortofrutta Esempio – Lebensmittel",
+      "it": "Ortofrutta Esempio – alimentari"
+     },
+     "neben": {
+      "de": "Mo, Mi, Fr",
+      "it": "lun, mer, ven"
+     },
+     "chip": {
+      "de": "★ 4,3",
+      "it": "★ 4,3"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Cantina Esempio – Getränke",
+      "it": "Cantina Esempio – bevande"
+     },
+     "neben": {
+      "de": "30 Tage",
+      "it": "30 gg"
+     },
+     "chip": {
+      "de": "★ 4,3",
+      "it": "★ 4,3"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Pulito Esempio – Reinigung",
+      "it": "Pulito Esempio – pulizia"
+     },
+     "neben": {
+      "de": "3–5 Werktage",
+      "it": "3–5 giorni"
+     },
+     "chip": {
+      "de": "Bewertung fällig",
+      "it": "da rivalutare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Imballi Esempio – Verpackung",
+      "it": "Imballi Esempio – imballaggi"
+     },
+     "neben": {
+      "de": "neu",
+      "it": "nuovo"
+     },
+     "chip": {
+      "de": "ohne Bewertung",
+      "it": "senza valutazione"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Beispiel: Trattoria Esempio",
+     "it": "Esempio: Trattoria Esempio"
+    },
+    "punkte": [
+     {
+      "de": "Erfundene Beispieldaten",
+      "it": "Dati di esempio inventati"
+     },
+     {
+      "de": "Filter nach Kategorie",
+      "it": "Filtro per categoria"
+     }
+    ]
+   }
+  },
+  "number": 108,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (Datei und PDF).",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (file e PDF)."
+  },
+  "erstellt": "2026-12-10T16:11:04.771Z",
+  "fertigAm": "2026-12-10"
+ },
+ {
+  "slug": "transferchiaro",
+  "brand": "TransferChiaro",
+  "produktart": {
+   "de": "Transfer-Planer für Gastgeber",
+   "it": "Agenda transfer per strutture ricettive"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von TransferChiaro: Liste der Abholungen und Rückfahrten mit Uhrzeit, Ort und Status",
+   "it": "Anteprima di TransferChiaro: elenco di arrivi e partenze con ora, luogo e stato"
+  },
+  "tagline": {
+   "de": "Abholungen und Rückfahrten Ihrer Gäste im Griff.",
+   "it": "Arrivi e partenze dei tuoi ospiti sotto controllo."
+  },
+  "benefit": {
+   "de": "Sie planen Transfers mit Uhrzeit, Ort, Flug- oder Zugnummer, Fahrer und Preis; TransferChiaro zeigt den heutigen Tag, offene Anfragen und noch offene Zahlungen.",
+   "it": "Pianifichi i transfer con ora, luogo, volo o treno, autista e prezzo; TransferChiaro mostra la giornata di oggi, le richieste aperte e i pagamenti da incassare."
+  },
+  "headline": {
+   "de": "Kein Gast wartet mehr vergeblich am Flughafen.",
+   "it": "Nessun ospite resta ad aspettare in aeroporto."
+  },
+  "intro": {
+   "de": "TransferChiaro ist ein Programm für Ihren Computer oder Ihr Tablet. Für jeden Transfer notieren Sie Datum, Uhrzeit, Art (Abholung, Rückfahrt, Ausflug), Gast, Personen, Ort, Verbindung, Gepäck, Fahrer, Preis, Zahlung und Status. Die Übersicht zeigt heute und demnächst, unbestätigte Anfragen und offene Beträge; vergangene, nicht erledigte Fahrten werden markiert. Die Tagesliste lässt sich für den Fahrer kopieren.",
+   "it": "TransferChiaro è un programma per il tuo computer o tablet. Per ogni transfer annoti data, ora, tipo (arrivo, partenza, escursione), ospite, persone, luogo, volo o treno, bagagli, autista, prezzo, pagamento e stato. Il riepilogo mostra oggi e i prossimi giorni, le richieste da confermare e gli importi da incassare; i transfer passati non conclusi vengono segnalati. La lista del giorno si copia per l’autista."
+  },
+  "audience": {
+   "de": "B&B, Ferienwohnungen, Agriturismi und kleine Hotels, die Transfers selbst fahren oder an Partner vermitteln.",
+   "it": "B&B, case vacanza, agriturismi e piccoli hotel che fanno transfer in proprio o tramite partner."
+  },
+  "job": {
+   "de": "Gästetransfers planen, an Fahrer weitergeben und abrechnen.",
+   "it": "Pianificare i transfer degli ospiti, passarli all’autista e tenerne il conto."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Konto und ohne Abo. Speichert nur, was für die Fahrt nötig ist; erledigte Einträge lassen sich einfach löschen.",
+   "it": "Funziona senza internet, senza account e senza abbonamento. Salva solo ciò che serve al transfer; le voci concluse si eliminano facilmente."
+  },
+  "features": {
+   "de": [
+    "Transfer mit Datum, Uhrzeit, Art, Gast, Personen, Ort, Verbindung, Gepäck und Fahrer",
+    "Preis, Zahlungsstand und Status (angefragt, bestätigt, erledigt, storniert)",
+    "Übersicht: heute, demnächst, unbestätigte Anfragen, offene Beträge",
+    "Warnung bei vergangenen, nicht erledigten Fahrten",
+    "Filter nach Tag und Status, Tagesliste als Text kopieren, Drucken als PDF, CSV"
+   ],
+   "it": [
+    "Transfer con data, ora, tipo, ospite, persone, luogo, volo/treno, bagagli e autista",
+    "Prezzo, pagamento e stato (richiesto, confermato, effettuato, annullato)",
+    "Riepilogo: oggi, prossimi giorni, richieste da confermare, importi da incassare",
+    "Avviso per transfer passati non conclusi",
+    "Filtro per giorno e stato, lista del giorno come testo, stampa in PDF, CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich TransferChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Ein ausgefülltes Beispiel liegt bei."
+    },
+    {
+     "q": "Darf ich damit Fahrten anbieten?",
+     "a": "TransferChiaro ist nur ein Planungswerkzeug. Die Beförderung selbst muss durch dafür zugelassene Fahrer oder Unternehmen erfolgen."
+    },
+    {
+     "q": "Wie bekommt der Fahrer seine Liste?",
+     "a": "Tag wählen, „Liste als Text kopieren“ und in die Nachricht Ihrer Wahl einfügen – oder die Liste ausdrucken."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo TransferChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. È incluso un esempio compilato."
+    },
+    {
+     "q": "Posso offrire transfer con questo programma?",
+     "a": "TransferChiaro è solo uno strumento di pianificazione. Il trasporto deve essere effettuato da autisti o imprese autorizzati (es. NCC)."
+    },
+    {
+     "q": "Come riceve l’autista la sua lista?",
+     "a": "Scegli il giorno, „Copia elenco come testo“ e incolla nel messaggio che preferisci – oppure stampa la lista."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Transferwunsch eintragen",
+    "Fahrer und Preis bestätigen",
+    "Tagesliste weitergeben und abrechnen"
+   ],
+   "it": [
+    "Inserisci la richiesta di transfer",
+    "Conferma autista e prezzo",
+    "Passa la lista del giorno e incassa"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "TransferChiaro · esempio",
+   "titel": {
+    "de": "Transfers",
+    "it": "Transfer"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "14:35 Abholung · Familie Esempio",
+      "it": "14:35 Arrivo · Famiglia Esempio"
+     },
+     "neben": {
+      "de": "Flughafen Palermo",
+      "it": "Aeroporto di Palermo"
+     },
+     "chip": {
+      "de": "bestätigt",
+      "it": "confermato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "18:10 Abholung · Herr Beispiel",
+      "it": "18:10 Arrivo · Sig. Esempio"
+     },
+     "neben": {
+      "de": "Bahnhof Agrigento",
+      "it": "Stazione di Agrigento"
+     },
+     "chip": {
+      "de": "bestätigt",
+      "it": "confermato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "09:00 Ausflug · Familie Esempio",
+      "it": "09:00 Escursione · Famiglia Esempio"
+     },
+     "neben": {
+      "de": "Valle dei Templi",
+      "it": "Valle dei Templi"
+     },
+     "chip": {
+      "de": "angefragt",
+      "it": "richiesto"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "06:30 Rückfahrt · Familie Esempio",
+      "it": "06:30 Partenza · Famiglia Esempio"
+     },
+     "neben": {
+      "de": "Flughafen Catania",
+      "it": "Aeroporto di Catania"
+     },
+     "chip": {
+      "de": "offen zu bezahlen",
+      "it": "da pagare"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Beispiel: B&B Esempio",
+     "it": "Esempio: B&B Esempio"
+    },
+    "punkte": [
+     {
+      "de": "Erfundene Beispieldaten",
+      "it": "Dati di esempio inventati"
+     },
+     {
+      "de": "Tagesliste für den Fahrer",
+      "it": "Lista del giorno per l’autista"
+     }
+    ]
+   }
+  },
+  "number": 109,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel (Datei und PDF). Planungshilfe; die Beförderung selbst nur durch zugelassene Fahrer bzw. Unternehmen.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, per Mac come ZIP. In italiano e tedesco, con esempio compilato (file e PDF). Strumento di pianificazione; il trasporto solo tramite autisti o imprese autorizzati."
+  },
+  "erstellt": "2026-12-10T16:11:04.771Z",
+  "fertigAm": "2026-12-10"
  }
 ]
