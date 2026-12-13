@@ -19628,5 +19628,631 @@
   },
   "erstellt": "2026-12-10T16:11:04.771Z",
   "fertigAm": "2026-12-10"
+ },
+ {
+  "slug": "matricegara",
+  "brand": "MatriceGara",
+  "produktart": {
+   "de": "Anforderungs-Matrix für Ausschreibungen",
+   "it": "Matrice dei requisiti per gare"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von MatriceGara: Anforderungen einer Ausschreibung mit Art, Zuständigkeit und Stand",
+   "it": "Anteprima di MatriceGara: requisiti di una gara con tipo, responsabile e stato"
+  },
+  "tagline": {
+   "de": "Jede Anforderung der Ausschreibung im Blick.",
+   "it": "Ogni requisito della gara sotto controllo."
+  },
+  "benefit": {
+   "de": "Sie zerlegen die Ausschreibungsunterlagen in einzelne Anforderungen und sehen auf einen Blick, was erledigt, offen oder überfällig ist.",
+   "it": "Scomponi i documenti di gara in singoli requisiti e vedi a colpo d’occhio cosa è fatto, aperto o in ritardo."
+  },
+  "headline": {
+   "de": "Haben wir wirklich an alles gedacht?",
+   "it": "Abbiamo davvero pensato a tutto?"
+  },
+  "intro": {
+   "de": "MatriceGara ist ein Programm für Ihren Computer. Jede Anforderung aus den Unterlagen wird eine Zeile: Fundstelle, Anforderung in eigenen Worten, Art (Muss-Anforderung, Bewertungskriterium, Unterlage, Formvorschrift), Nachweis, Zuständigkeit, interne Frist und Stand. Die Übersicht zeigt Fortschritt, offene Muss-Anforderungen, überfällige Punkte und die Tage bis zur Abgabefrist.",
+   "it": "MatriceGara è un programma per il tuo computer. Ogni requisito dei documenti diventa una riga: riferimento, requisito in parole tue, tipo (obbligatorio, criterio di valutazione, documento, requisito formale), prova, responsabile, scadenza interna e stato. Il riepilogo mostra avanzamento, requisiti obbligatori aperti, voci in ritardo e i giorni alla scadenza."
+  },
+  "audience": {
+   "de": "Kleine Unternehmen, Handwerksbetriebe, Genossenschaften und Freiberufler, die an öffentlichen Ausschreibungen teilnehmen.",
+   "it": "Piccole imprese, artigiani, cooperative e professionisti che partecipano a gare pubbliche."
+  },
+  "job": {
+   "de": "Alle Anforderungen einer Ausschreibung vollständig und fristgerecht abarbeiten.",
+   "it": "Gestire tutti i requisiti di una gara in modo completo e nei tempi."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Ein Warnhinweis erscheint, wenn eine Muss-Anforderung als nicht erfüllbar markiert ist.",
+   "it": "Funziona senza internet e senza abbonamento. Compare un avviso se un requisito obbligatorio è segnato come non soddisfacibile."
+  },
+  "features": {
+   "de": [
+    "Eine Zeile je Anforderung mit Fundstelle, Art, Nachweis, Zuständigkeit und interner Frist",
+    "Stand je Anforderung: offen, in Arbeit, erledigt, nicht erfüllbar, entfällt – überfällige Punkte rot markiert",
+    "Übersicht mit Fortschrittsbalken, offenen Muss-Anforderungen und Tagen bis zur Abgabefrist",
+    "Warnhinweis bei „nicht erfüllbaren“ Muss-Anforderungen und Summe der abgedeckten Höchstpunkte",
+    "Suche, Filter nach Stand, Drucken als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Una riga per requisito con riferimento, tipo, prova, responsabile e scadenza interna",
+    "Stato per requisito: da fare, in corso, fatto, non soddisfacibile, non pertinente – ritardi in rosso",
+    "Riepilogo con barra di avanzamento, requisiti obbligatori aperti e giorni alla scadenza",
+    "Avviso per requisiti obbligatori „non soddisfacibili“ e somma dei punti massimi coperti",
+    "Ricerca, filtro per stato, stampa in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Impresa Esempio) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Impresa Esempio inventata) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich MatriceGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Prüft das Programm, ob wir teilnehmen dürfen?",
+     "a": "Nein. Sie tragen die Anforderungen selbst ein; maßgeblich sind allein die Ausschreibungsunterlagen. Das Programm ersetzt keine rechtliche Prüfung."
+    },
+    {
+     "q": "Kann ich die Liste an Kollegen geben?",
+     "a": "Ja, als PDF, als Tabelle (CSV) oder als kopierter Text."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo MatriceGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma verifica se possiamo partecipare?",
+     "a": "No. Inserisci tu i requisiti; fanno fede solo i documenti di gara. Il programma non sostituisce una verifica legale."
+    },
+    {
+     "q": "Posso condividere l’elenco con i colleghi?",
+     "a": "Sì, come PDF, tabella (CSV) o testo copiato."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Anforderungen aus den Unterlagen eintragen",
+    "Nachweise und Zuständigkeiten zuordnen",
+    "Stand pflegen bis zur Abgabe"
+   ],
+   "it": [
+    "Inserisci i requisiti dai documenti",
+    "Assegna prove e responsabili",
+    "Aggiorna lo stato fino alla consegna"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "MatriceGara · esempio",
+   "titel": {
+    "de": "Reinigung Schulgebäude Esempio",
+    "it": "Pulizia edifici scolastici Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Art. 4.1 Handelsregister",
+      "it": "art. 4.1 Visura camerale"
+     },
+     "neben": {
+      "de": "Muss",
+      "it": "obbligatorio"
+     },
+     "chip": {
+      "de": "erledigt",
+      "it": "fatto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Art. 9 A Organisationskonzept",
+      "it": "art. 9 A Progetto organizzativo"
+     },
+     "neben": {
+      "de": "30 Punkte",
+      "it": "30 punti"
+     },
+     "chip": {
+      "de": "in Arbeit",
+      "it": "in corso"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Art. 11 Ortsbesichtigung",
+      "it": "art. 11 Sopralluogo"
+     },
+     "neben": {
+      "de": "Formvorschrift",
+      "it": "formale"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "in ritardo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Art. 12 Digitale Unterschrift",
+      "it": "art. 12 Firma digitale"
+     },
+     "neben": {
+      "de": "18.01.",
+      "it": "18/01"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "da fare"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Übersicht",
+     "it": "Riepilogo"
+    },
+    "punkte": [
+     {
+      "de": "Fortschritt 29 %",
+      "it": "Avanzamento 29 %"
+     },
+     {
+      "de": "38 Tage bis zur Abgabefrist",
+      "it": "38 giorni alla scadenza"
+     }
+    ]
+   }
+  },
+  "number": 110,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-13T09:20:14.245Z",
+  "fertigAm": "2026-12-13"
+ },
+ {
+  "slug": "alberosito",
+  "brand": "AlberoSito",
+  "produktart": {
+   "de": "Seitenbaum-Planer mit sitemap.xml",
+   "it": "Struttura del sito con sitemap.xml"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Website",
+     "it": "per sito"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von AlberoSito: Seitenbaum einer Website mit Pfaden und Stand",
+   "it": "Anteprima di AlberoSito: albero delle pagine di un sito con percorsi e stato"
+  },
+  "tagline": {
+   "de": "Website-Struktur planen, sitemap.xml inklusive.",
+   "it": "Struttura del sito pianificata, sitemap.xml inclusa."
+  },
+  "benefit": {
+   "de": "Sie planen alle Seiten Ihrer Website mit Pfad, Menüplatz und Stand, sehen den Seitenbaum und erstellen eine sitemap.xml für die fertigen Seiten.",
+   "it": "Pianifichi tutte le pagine del sito con percorso, posizione nel menu e stato, vedi l’albero e crei una sitemap.xml delle pagine pubblicate."
+  },
+  "headline": {
+   "de": "Welche Seiten braucht Ihre Website – und welche sind schon fertig?",
+   "it": "Quali pagine servono al tuo sito – e quali sono già pronte?"
+  },
+  "intro": {
+   "de": "AlberoSito ist ein Programm für Ihren Computer. Jede Seite bekommt Titel, Pfad, Platz im Menü, Stand, Zweck und Zuständigkeit. Daraus entsteht ein eingerückter Seitenbaum. Das Programm weist auf doppelte Pfade, fehlende übergeordnete Seiten und Sonderzeichen hin und erstellt per Knopfdruck eine sitemap.xml nach dem Standard sitemaps.org.",
+   "it": "AlberoSito è un programma per il tuo computer. Ogni pagina ha titolo, percorso, posizione nel menu, stato, scopo e responsabile. Ne nasce un albero delle pagine. Il programma segnala percorsi doppi, pagine superiori mancanti e caratteri speciali e crea con un clic una sitemap.xml secondo lo standard sitemaps.org."
+  },
+  "audience": {
+   "de": "Betriebe, die eine neue Website planen oder ihre bestehende neu ordnen, und Personen, die Websites für andere betreuen.",
+   "it": "Attività che pianificano un nuovo sito o riorganizzano quello esistente, e chi gestisce siti per altri."
+  },
+  "job": {
+   "de": "Die Seitenstruktur einer Website planen und den Arbeitsstand jeder Seite verfolgen.",
+   "it": "Pianificare la struttura di un sito e seguire lo stato di ogni pagina."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo, unabhängig davon, mit welchem System die Website gebaut wird.",
+   "it": "Funziona senza internet e senza abbonamento, indipendentemente dal sistema con cui è fatto il sito."
+  },
+  "features": {
+   "de": [
+    "Seitenliste mit Titel, Pfad, Menüplatz, Stand, Zweck, Zuständigkeit und Änderungsdatum",
+    "Eingerückter Seitenbaum nach Pfaden in der Übersicht",
+    "Hinweise auf fehlenden „/“, doppelte Pfade, fehlende übergeordnete Seiten, Leerzeichen und Sonderzeichen",
+    "Knopf „sitemap.xml erstellen“ für alle Seiten mit Stand „online“, mit Änderungsdatum (Standard sitemaps.org)",
+    "Suche, Filter nach Stand, Drucken als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Elenco pagine con titolo, percorso, menu, stato, scopo, responsabile e data di modifica",
+    "Albero delle pagine in base ai percorsi nel riepilogo",
+    "Avvisi su „/“ mancante, percorsi doppi, pagine superiori mancanti, spazi e caratteri speciali",
+    "Pulsante „Crea sitemap.xml“ per tutte le pagine „online“, con data di modifica (standard sitemaps.org)",
+    "Ricerca, filtro per stato, stampa in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Falegnameria Esempio) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Falegnameria Esempio inventata) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich AlberoSito?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Bringt eine sitemap.xml mehr Besucher?",
+     "a": "Das lässt sich nicht versprechen. Die Datei hilft Suchmaschinen, Ihre Seiten zu finden; ob und wie sie aufgenommen werden, entscheiden die Suchmaschinen."
+    },
+    {
+     "q": "Funktioniert das mit jedem Website-System?",
+     "a": "Ja, die Planung ist unabhängig vom System. Die sitemap.xml laden Sie selbst ins Hauptverzeichnis hoch."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo AlberoSito?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "La sitemap.xml porta più visitatori?",
+     "a": "Non si può promettere. Il file aiuta i motori di ricerca a trovare le pagine; se e come le indicizzano lo decidono loro."
+    },
+    {
+     "q": "Funziona con qualsiasi sistema per siti?",
+     "a": "Sì, la pianificazione non dipende dal sistema. La sitemap.xml la carichi tu nella cartella principale."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Seiten mit Pfad und Menüplatz eintragen",
+    "Stand pflegen und Hinweise beheben",
+    "sitemap.xml erstellen und hochladen"
+   ],
+   "it": [
+    "Inserisci le pagine con percorso e menu",
+    "Aggiorna lo stato e correggi gli avvisi",
+    "Crea e carica la sitemap.xml"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "AlberoSito · esempio",
+   "titel": {
+    "de": "Falegnameria Esempio – Seitenbaum",
+    "it": "Falegnameria Esempio – albero"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "⌂ Startseite",
+      "it": "⌂ Home"
+     },
+     "neben": {
+      "de": "/",
+      "it": "/"
+     },
+     "chip": {
+      "de": "online",
+      "it": "online"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "└ Leistungen",
+      "it": "└ Servizi"
+     },
+     "neben": {
+      "de": "/leistungen/",
+      "it": "/servizi/"
+     },
+     "chip": {
+      "de": "online",
+      "it": "online"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "  └ Küchen nach Maß",
+      "it": "  └ Cucine su misura"
+     },
+     "neben": {
+      "de": "/leistungen/kuechen/",
+      "it": "/servizi/cucine/"
+     },
+     "chip": {
+      "de": "Text in Arbeit",
+      "it": "testo in corso"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "└ Restaurierung",
+      "it": "└ Restauro"
+     },
+     "neben": {
+      "de": "Pfad prüfen",
+      "it": "percorso da correggere"
+     },
+     "chip": {
+      "de": "Hinweis",
+      "it": "avviso"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "sitemap.xml",
+     "it": "sitemap.xml"
+    },
+    "punkte": [
+     {
+      "de": "5 Seiten online",
+      "it": "5 pagine online"
+     },
+     {
+      "de": "mit Änderungsdatum",
+      "it": "con data di modifica"
+     }
+    ]
+   }
+  },
+  "number": 111,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-13T09:20:14.246Z",
+  "fertigAm": "2026-12-13"
+ },
+ {
+  "slug": "fedeltachiara",
+  "brand": "FedeltaChiara",
+  "produktart": {
+   "de": "Stempelkarten mit Kartenregister",
+   "it": "Tessere a timbri con registro"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "marketing",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von FedeltaChiara: Stempelkarten-Register mit Stempeln und fälligen Prämien",
+   "it": "Anteprima di FedeltaChiara: registro tessere con timbri e premi maturati"
+  },
+  "tagline": {
+   "de": "Eigene Stempelkarten drucken und den Überblick behalten.",
+   "it": "Stampa le tue tessere a timbri e tieni il conto."
+  },
+  "benefit": {
+   "de": "Sie gestalten nummerierte Stempelkarten mit Ihrer Prämie, drucken sie selbst und führen ein einfaches Register mit Stempeln und eingelösten Prämien.",
+   "it": "Crei tessere numerate con il tuo premio, le stampi da solo e tieni un semplice registro di timbri e premi riscattati."
+  },
+  "headline": {
+   "de": "Eine Stempelkarte wie beim Bäcker – mit Ihrem Namen darauf.",
+   "it": "Una tessera a timbri come dal fornaio – con il tuo nome sopra."
+  },
+  "intro": {
+   "de": "FedeltaChiara ist ein Programm für Ihren Computer. Sie legen Betrieb, Prämie, Anzahl der Stempel und Kleingedrucktes fest und drucken nummerierte Karten im Visitenkartenformat, acht je A4-Seite. Im Kartenregister zählen Sie per Kartennummer Stempel hoch, lösen Prämien ein und sehen, welche Karten voll sind oder ruhen.",
+   "it": "FedeltaChiara è un programma per il tuo computer. Imposti attività, premio, numero di timbri e note e stampi tessere numerate in formato biglietto da visita, otto per foglio A4. Nel registro aggiungi timbri con il numero di tessera, riscatti i premi e vedi quali tessere sono piene o inattive."
+  },
+  "audience": {
+   "de": "Bars, Cafés, Bäckereien, Friseure, Eisdielen und kleine Läden.",
+   "it": "Bar, caffetterie, panifici, parrucchieri, gelaterie e piccoli negozi."
+  },
+  "job": {
+   "de": "Eine einfache Stempelaktion ohne App und ohne Fremddienst durchführen.",
+   "it": "Gestire una semplice raccolta timbri senza app e senza servizi esterni."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Gespeichert wird nur das Nötigste: Kartennummer und auf Wunsch ein Vorname.",
+   "it": "Funziona senza internet e senza abbonamento. Si salva solo il necessario: numero di tessera ed eventualmente un nome."
+  },
+  "features": {
+   "de": [
+    "Nummerierte Stempelkarten im Visitenkartenformat (85 × 55 mm, 8 je A4-Seite, mit Schnittlinien) zum Selbstdrucken",
+    "Eigener Betriebsname, eigene Prämie, 3–20 Stempel und Kleingedrucktes auf der Karte",
+    "Kartenregister mit Stempeln, eingelösten Prämien und letztem Besuch",
+    "„Schnell stempeln“ per Kartennummer: +1 Stempel oder Prämie einlösen",
+    "Übersicht mit fälligen Prämien und ruhenden Karten; CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Tessere numerate in formato biglietto da visita (85 × 55 mm, 8 per foglio A4, con linee di taglio) da stampare",
+    "Nome dell’attività, premio, da 3 a 20 timbri e note a scelta sulla tessera",
+    "Registro tessere con timbri, premi riscattati e ultima visita",
+    "„Timbro veloce“ con il numero di tessera: +1 timbro o riscatto premio",
+    "Riepilogo con premi maturati e tessere inattive; esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Bar Esempio), einer Seite Musterkarten als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio (Bar Esempio inventato), un foglio di tessere di prova in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich FedeltaChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Brauche ich besonderes Papier?",
+     "a": "Nein. Normales oder etwas festeres A4-Papier genügt; Schnittlinien sind aufgedruckt."
+    },
+    {
+     "q": "Muss ich Kundendaten speichern?",
+     "a": "Nein. Die Kartennummer genügt; ein Vorname ist freiwillig. Ruhende Karten können Sie löschen."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo FedeltaChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Serve carta speciale?",
+     "a": "No. Basta carta A4 normale o un po’ più spessa; le linee di taglio sono stampate."
+    },
+    {
+     "q": "Devo salvare i dati dei clienti?",
+     "a": "No. Basta il numero di tessera; il nome è facoltativo. Le tessere inattive si possono eliminare."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Prämie und Stempelzahl festlegen",
+    "Karten drucken und ausgeben",
+    "Stempel und Prämien im Register führen"
+   ],
+   "it": [
+    "Scegli premio e numero di timbri",
+    "Stampa e consegna le tessere",
+    "Registra timbri e premi"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "FedeltaChiara · esempio",
+   "titel": {
+    "de": "Bar Esempio – Karten",
+    "it": "Bar Esempio – tessere"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Karte 001 · Anna E.",
+      "it": "Tessera 001 · Anna E."
+     },
+     "neben": {
+      "de": "10 / 10",
+      "it": "10 / 10"
+     },
+     "chip": {
+      "de": "Prämie fällig",
+      "it": "premio maturato"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Karte 002 · Marco E.",
+      "it": "Tessera 002 · Marco E."
+     },
+     "neben": {
+      "de": "8 / 10",
+      "it": "8 / 10"
+     },
+     "chip": {
+      "de": "fast voll",
+      "it": "quasi piena"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Karte 003",
+      "it": "Tessera 003"
+     },
+     "neben": {
+      "de": "3 / 10",
+      "it": "3 / 10"
+     },
+     "chip": {
+      "de": "aktiv",
+      "it": "attiva"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Prämie: 1 Cappuccino gratis",
+     "it": "Premio: 1 cappuccino omaggio"
+    },
+    "punkte": [
+     {
+      "de": "8 Karten je A4-Seite",
+      "it": "8 tessere per foglio A4"
+     }
+    ]
+   }
+  },
+  "number": 112,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-13T09:20:14.246Z",
+  "fertigAm": "2026-12-13"
  }
 ]
