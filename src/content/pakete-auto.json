@@ -20254,5 +20254,635 @@
   },
   "erstellt": "2026-12-13T09:20:14.246Z",
   "fertigAm": "2026-12-13"
+ },
+ {
+  "slug": "garanziegara",
+  "brand": "GaranzieGara",
+  "produktart": {
+   "de": "Garantien-Register für Ausschreibungen",
+   "it": "Registro delle garanzie per le gare"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von GaranzieGara: Liste von Bietungs- und Erfüllungsgarantien mit Betrag und Laufzeit",
+   "it": "Anteprima di GaranzieGara: elenco di garanzie provvisorie e definitive con importo e scadenza"
+  },
+  "tagline": {
+   "de": "Wissen, welche Garantie noch läuft – und wo.",
+   "it": "Sapere quali garanzie sono ancora aperte – e dove."
+  },
+  "benefit": {
+   "de": "Sie sehen alle Bietungs- und Erfüllungsgarantien mit Betrag, Aussteller und Laufzeit, behalten den freien Garantierahmen im Blick und bitten rechtzeitig um Freigabe.",
+   "it": "Vedi tutte le garanzie provvisorie e definitive con importo, emittente e scadenza, tieni d’occhio il plafond disponibile e chiedi per tempo lo svincolo."
+  },
+  "headline": {
+   "de": "Wie viel Geld steckt gerade in Garantien für Ausschreibungen?",
+   "it": "Quanto è impegnato in questo momento nelle garanzie di gara?"
+  },
+  "intro": {
+   "de": "GaranzieGara ist ein Programm für Ihren Computer. Sie tragen je Ausschreibung Art, Betrag, Bank oder Versicherung, Kosten und Laufzeit ein. Den Betrag berechnet das Programm auf Wunsch aus Grundlage, Prozentsatz und Ermäßigung aus Ihren Unterlagen. Die Übersicht zeigt gebundene Summen, bald ablaufende Garantien und den freien Rahmen.",
+   "it": "GaranzieGara è un programma per il tuo computer. Per ogni gara inserisci tipo, importo, banca o assicurazione, costi e scadenza. Se vuoi, l’importo viene calcolato da base, percentuale e riduzione indicate nei tuoi documenti. Il riepilogo mostra le somme impegnate, le garanzie in scadenza e il plafond disponibile."
+  },
+  "audience": {
+   "de": "Handwerks-, Bau- und Dienstleistungsbetriebe, die regelmäßig an öffentlichen Ausschreibungen teilnehmen.",
+   "it": "Imprese artigiane, edili e di servizi che partecipano regolarmente a gare pubbliche."
+  },
+  "job": {
+   "de": "Laufende Garantien überblicken, Ablauftermine rechtzeitig sehen und die Freigabe nicht vergessen.",
+   "it": "Avere il quadro delle garanzie in corso, vedere in tempo le scadenze e non dimenticare lo svincolo."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Das Freigabe-Schreiben gibt es auf Italienisch und Deutsch, auch für zweisprachige Auftraggeber.",
+   "it": "Funziona senza internet e senza abbonamento. La lettera di svincolo è disponibile in italiano e tedesco, anche per enti bilingui."
+  },
+  "features": {
+   "de": [
+    "Register für Bietungs-, Erfüllungs-, Vorauszahlungs- und Schlussraten-Garantien mit Aussteller, Nummer, Kosten und Laufzeit",
+    "Betrag direkt eintragen oder aus Grundlage, Prozentsatz und Ermäßigung berechnen lassen",
+    "Übersicht: gebundene Summe, freier Garantierahmen, bald ablaufende Garantien, Summen je Bank oder Versicherung",
+    "Schreiben „Freigabe der Garantie“ auf Italienisch oder Deutsch zum Kopieren oder Drucken",
+    "Ablauftermine als Kalenderdatei (.ics) mit Erinnerung; Suche, Filter, PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Registro di garanzie provvisorie, definitive, per anticipazione e rata di saldo con emittente, numero, costi e scadenza",
+    "Importo inserito a mano o calcolato da base, percentuale e riduzione",
+    "Riepilogo: somma impegnata, plafond disponibile, garanzie in scadenza, totali per banca o assicurazione",
+    "Lettera „Svincolo della garanzia“ in italiano o tedesco da copiare o stampare",
+    "Scadenze come file calendario (.ics) con promemoria; ricerca, filtro, PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Edil Esempio S.r.l., 6 Garantien) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Edil Esempio S.r.l. inventata, 6 garanzie) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich GaranzieGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Sagt mir das Programm, wie hoch die Garantie sein muss?",
+     "a": "Nein. Prozentsatz und Ermäßigungen entnehmen Sie den Ausschreibungsunterlagen; das Programm rechnet damit. Es ersetzt keine Rechts- oder Versicherungsberatung."
+    },
+    {
+     "q": "Werden Schreiben automatisch verschickt?",
+     "a": "Nein. Sie kopieren oder drucken den Text, prüfen ihn und senden ihn selbst, zum Beispiel per PEC."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo GaranzieGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma mi dice quanto deve essere la garanzia?",
+     "a": "No. Percentuale e riduzioni le prendi dai documenti di gara; il programma fa il calcolo. Non sostituisce una consulenza legale o assicurativa."
+    },
+    {
+     "q": "Le lettere vengono inviate in automatico?",
+     "a": "No. Copi o stampi il testo, lo controlli e lo invii tu, per esempio via PEC."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Garantien mit Betrag und Laufzeit eintragen",
+    "Übersicht und Ablauftermine prüfen",
+    "Freigabe-Schreiben erstellen und Stand pflegen"
+   ],
+   "it": [
+    "Inserisci le garanzie con importo e scadenza",
+    "Controlla riepilogo e scadenze",
+    "Crea la lettera di svincolo e aggiorna lo stato"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "GaranzieGara · esempio",
+   "titel": {
+    "de": "Edil Esempio S.r.l. – Garantien",
+    "it": "Edil Esempio S.r.l. – garanzie"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Sanierung Schule Esempio",
+      "it": "Ristrutturazione scuola Esempio"
+     },
+     "neben": {
+      "de": "19.200 €",
+      "it": "19.200 €"
+     },
+     "chip": {
+      "de": "noch 46 Tage",
+      "it": "ancora 46 giorni"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Umbau Bibliothek",
+      "it": "Ristrutturazione biblioteca"
+     },
+     "neben": {
+      "de": "1.200 €",
+      "it": "1.200 €"
+     },
+     "chip": {
+      "de": "abgelaufen – klären",
+      "it": "scaduta – da verificare"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Dachsanierung Sporthalle",
+      "it": "Rifacimento tetto palestra"
+     },
+     "neben": {
+      "de": "18.000 €",
+      "it": "18.000 €"
+     },
+     "chip": {
+      "de": "aktiv",
+      "it": "attiva"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Gehwege Via Modello",
+      "it": "Marciapiedi Via Modello"
+     },
+     "neben": {
+      "de": "6.000 €",
+      "it": "6.000 €"
+     },
+     "chip": {
+      "de": "freigegeben",
+      "it": "svincolata"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Gebunden: 51.500 €",
+     "it": "Impegnato: 51.500 €"
+    },
+    "punkte": [
+     {
+      "de": "8.500 € im Rahmen frei",
+      "it": "8.500 € ancora disponibili"
+     },
+     {
+      "de": "Schreiben DE / IT",
+      "it": "Lettera IT / DE"
+     }
+    ]
+   }
+  },
+  "number": 113,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-16T11:34:16.342Z",
+  "fertigAm": "2026-12-16"
+ },
+ {
+  "slug": "cantinachiara",
+  "brand": "CantinaChiara",
+  "produktart": {
+   "de": "Weinkarte mit Kalkulation und Bestand",
+   "it": "Carta dei vini con prezzi e scorte"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CantinaChiara: Weine mit Preisen für Glas und Flasche und Bestand",
+   "it": "Anteprima di CantinaChiara: vini con prezzi al calice e a bottiglia e scorte"
+  },
+  "tagline": {
+   "de": "Eine Weinkarte, die zum Keller passt.",
+   "it": "Una carta dei vini che rispecchia la cantina."
+  },
+  "benefit": {
+   "de": "Sie pflegen Ihre Weine einmal, bekommen Preisvorschläge für Glas und Flasche und drucken eine aktuelle Weinkarte auf Italienisch, Deutsch oder in beiden Sprachen.",
+   "it": "Gestisci i vini in un solo posto, ricevi prezzi suggeriti per calice e bottiglia e stampi una carta aggiornata in italiano, tedesco o in entrambe le lingue."
+  },
+  "headline": {
+   "de": "Steht auf Ihrer Weinkarte noch ein Wein, der längst aus ist?",
+   "it": "Nella tua carta c’è ancora un vino finito da tempo?"
+  },
+  "intro": {
+   "de": "CantinaChiara ist ein Programm für Ihren Computer. Sie erfassen Weingut, Jahrgang, Rebsorte, Einkauf und Bestand. Aus Ihrem Faktor und Steuersatz entstehen Preisvorschläge, die Sie jederzeit überschreiben können. Die Weinkarte wird gruppiert gedruckt; Weine mit Bestand null fehlen automatisch.",
+   "it": "CantinaChiara è un programma per il tuo computer. Registri cantina, annata, vitigno, prezzo d’acquisto e scorta. Dal tuo moltiplicatore e dall’aliquota nascono prezzi suggeriti, che puoi sempre modificare. La carta viene stampata per tipologia; i vini con scorta zero non compaiono."
+  },
+  "audience": {
+   "de": "Restaurants, Trattorien, Weinbars, Agriturismi und Hotels mit kleiner bis mittlerer Weinauswahl.",
+   "it": "Ristoranti, trattorie, enoteche, agriturismi e hotel con una selezione di vini piccola o media."
+  },
+  "job": {
+   "de": "Weinpreise nachvollziehbar kalkulieren, Bestand im Blick behalten und die Karte aktuell drucken.",
+   "it": "Calcolare i prezzi dei vini in modo chiaro, controllare le scorte e stampare una carta aggiornata."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Eine Pflege für Keller, Kalkulation und zweisprachige Karte.",
+   "it": "Funziona senza internet e senza abbonamento. Un unico elenco per cantina, calcolo prezzi e carta bilingue."
+  },
+  "features": {
+   "de": [
+    "Weine mit Weingut, Art, Jahrgang, Herkunft, Rebsorte und Kurzbeschreibung auf Deutsch und Italienisch",
+    "Preisvorschlag für Flasche und Glas aus Faktor, Steuersatz und Rundung – jeder Preis überschreibbar",
+    "Weinkarte drucken: Italienisch, Deutsch oder zweisprachig, nach Weinart gruppiert, ohne ausverkaufte Weine",
+    "Bestand mit −1, +1 und +6 ändern, Nachbestell-Liste je Lieferant kopieren",
+    "Wareneinsatz je Wein und Weinart, Bestandswert; Suche, Filter, PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Vini con cantina, tipo, annata, zona, vitigno e breve descrizione in italiano e tedesco",
+    "Prezzo suggerito per bottiglia e calice da moltiplicatore, aliquota e arrotondamento – ogni prezzo è modificabile",
+    "Stampa della carta: italiano, tedesco o bilingue, per tipologia, senza i vini esauriti",
+    "Scorte con −1, +1 e +6, elenco da riordinare per fornitore da copiare",
+    "Incidenza del costo per vino e tipologia, valore delle scorte; ricerca, filtro, PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Trattoria Esempio, 8 erfundene Weine), gedruckter Muster-Weinkarte als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Trattoria Esempio inventata, 8 vini inventati), carta dei vini di prova in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CantinaChiara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Muss ich den Preisvorschlag übernehmen?",
+     "a": "Nein. Der Vorschlag ist Einkauf × Ihr Faktor plus Ihr Steuersatz, aufgerundet. Tragen Sie einen eigenen Preis ein, gilt dieser."
+    },
+    {
+     "q": "Übersetzt das Programm meine Beschreibungen?",
+     "a": "Nein. Sie tragen die Texte je Sprache selbst ein. Überschriften wie „Vini rossi / Rotweine“ sind bereits zweisprachig."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CantinaChiara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Devo usare il prezzo suggerito?",
+     "a": "No. È il prezzo d’acquisto × il tuo moltiplicatore più la tua aliquota, arrotondato. Se inserisci un prezzo tuo, vale quello."
+    },
+    {
+     "q": "Il programma traduce le descrizioni?",
+     "a": "No. I testi li inserisci tu in ogni lingua. I titoli come „Vini rossi / Rotweine“ sono già bilingui."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Weine mit Einkauf und Bestand eintragen",
+    "Preise prüfen oder anpassen",
+    "Weinkarte drucken und Bestand pflegen"
+   ],
+   "it": [
+    "Inserisci i vini con acquisto e scorta",
+    "Controlla o modifica i prezzi",
+    "Stampa la carta e aggiorna le scorte"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CantinaChiara · esempio",
+   "titel": {
+    "de": "Trattoria Esempio – Weinkarte",
+    "it": "Trattoria Esempio – carta dei vini"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Brezza Bianca 2025",
+      "it": "Brezza Bianca 2025"
+     },
+     "neben": {
+      "de": "3,00 € · 17,50 €",
+      "it": "3,00 € · 17,50 €"
+     },
+     "chip": {
+      "de": "auf der Karte",
+      "it": "in carta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Pietra Chiara 2024",
+      "it": "Pietra Chiara 2024"
+     },
+     "neben": {
+      "de": "22,50 €",
+      "it": "22,50 €"
+     },
+     "chip": {
+      "de": "nachbestellen",
+      "it": "da riordinare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Riserva Modello 2020",
+      "it": "Riserva Modello 2020"
+     },
+     "neben": {
+      "de": "46,00 €",
+      "it": "46,00 €"
+     },
+     "chip": {
+      "de": "auf der Karte",
+      "it": "in carta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Vecchia Etichetta 2018",
+      "it": "Vecchia Etichetta 2018"
+     },
+     "neben": {
+      "de": "Bestand 0",
+      "it": "scorta 0"
+     },
+     "chip": {
+      "de": "ausverkauft",
+      "it": "esaurito"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Weinkarte drucken",
+     "it": "Stampa la carta"
+    },
+    "punkte": [
+     {
+      "de": "Italienisch + Deutsch",
+      "it": "Italiano + tedesco"
+     },
+     {
+      "de": "Glas und Flasche",
+      "it": "Calice e bottiglia"
+     }
+    ]
+   }
+  },
+  "number": 114,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-16T11:34:16.345Z",
+  "fertigAm": "2026-12-16"
+ },
+ {
+  "slug": "bigliettochiaro",
+  "brand": "BigliettoChiaro",
+  "produktart": {
+   "de": "Visitenkarten mit QR-Kontakt fürs Team",
+   "it": "Biglietti da visita con QR per il team"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von BigliettoChiaro: Visitenkarten für ein Team mit Druckstatus",
+   "it": "Anteprima di BigliettoChiaro: biglietti da visita per un team con stato di stampa"
+  },
+  "tagline": {
+   "de": "Visitenkarten fürs ganze Team – selbst gedruckt.",
+   "it": "Biglietti da visita per tutto il team – stampati da te."
+  },
+  "benefit": {
+   "de": "Sie legen Logo, Farbe und Gestaltung einmal fest, tragen die Personen ein und drucken einheitliche Visitenkarten mit QR-Code, der die Kontaktdaten direkt ins Handy bringt.",
+   "it": "Imposti una volta logo, colore e stile, inserisci le persone e stampi biglietti uniformi con un codice QR che porta i contatti direttamente nel telefono."
+  },
+  "headline": {
+   "de": "Neue Nummer, neue Kollegin – und die Visitenkarten passen sofort wieder.",
+   "it": "Nuovo numero, nuova collega – e i biglietti sono di nuovo a posto."
+  },
+  "intro": {
+   "de": "BigliettoChiaro ist ein Programm für Ihren Computer. Aus Betrieb, Adresse, Logo und Hausfarbe entstehen Karten im Format 85 × 55 mm in drei Gestaltungen. Je Person drucken Sie einen A4-Bogen mit zehn Karten und Schneidemarken, wahlweise mit Rückseite. Der QR-Code enthält die Kontaktdaten selbst und braucht keine Internetseite.",
+   "it": "BigliettoChiaro è un programma per il tuo computer. Da attività, indirizzo, logo e colore nascono biglietti da 85 × 55 mm in tre stili. Per ogni persona stampi un foglio A4 con dieci biglietti e crocini di taglio, anche con il retro. Il codice QR contiene direttamente i contatti e non richiede un sito."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Gastgeber, Handwerker, Vereine und Freiberufler, die kleine Mengen Visitenkarten brauchen.",
+   "it": "Piccole attività, strutture ricettive, artigiani, associazioni e professionisti che hanno bisogno di pochi biglietti alla volta."
+  },
+  "job": {
+   "de": "Einheitliche Visitenkarten in kleiner Stückzahl erstellen und bei Änderungen schnell nachdrucken.",
+   "it": "Creare biglietti uniformi in piccole quantità e ristamparli rapidamente quando cambia qualcosa."
+  },
+  "why": {
+   "de": "Läuft ohne Internet, ohne Abo und ohne Kurzlink-Dienst. Logo und Kontaktdaten bleiben auf Ihrem Gerät.",
+   "it": "Funziona senza internet, senza abbonamento e senza servizi di link brevi. Logo e contatti restano sul tuo dispositivo."
+  },
+  "features": {
+   "de": [
+    "Drei Gestaltungen mit eigenem Logo und eigener Hausfarbe; die Schriftfarbe passt sich für gute Lesbarkeit an",
+    "Personenliste mit Funktion (auch zweisprachig), Mobil, Festnetz und E-Mail, Vorschau im Format 85 × 55 mm",
+    "A4-Bogen mit 10 Karten und Schneidemarken, für eine Person oder das ganze Team, wahlweise mit Rückseite",
+    "QR-Code mit Kontaktdaten (vCard) auf jeder Karte und Kontaktdatei (.vcf) zum Verschicken",
+    "Hinweise bei fehlender Ländervorwahl, fehlerhafter E-Mail oder sehr langen Angaben; CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Tre stili con il tuo logo e il tuo colore; il colore del testo si adatta per restare leggibile",
+    "Elenco persone con ruolo (anche bilingue), cellulare, fisso ed e-mail, anteprima nel formato 85 × 55 mm",
+    "Foglio A4 con 10 biglietti e crocini di taglio, per una persona o per tutto il team, anche con il retro",
+    "Codice QR con i contatti (vCard) su ogni biglietto e file contatto (.vcf) da inviare",
+    "Avvisi se manca il prefisso internazionale, se l’e-mail è errata o i dati sono troppo lunghi; CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundener Agriturismo Esempio, 3 Personen), Muster-Kartenbogen als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Agriturismo Esempio inventato, 3 persone), foglio di biglietti di prova in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich BigliettoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Welches Papier brauche ich?",
+     "a": "Festes A4-Papier, das Ihr Drucker verarbeitet (Angabe im Handbuch des Druckers). Bitte zuerst einen Probebogen auf normalem Papier drucken. Papier und Druck sind nicht enthalten."
+    },
+    {
+     "q": "Kann ich die Datei an eine Druckerei geben?",
+     "a": "Das Programm ist für den eigenen Drucker gedacht. Eine Druckdatei mit Beschnitt und CMYK-Farben erstellt es nicht."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo BigliettoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Che carta serve?",
+     "a": "Carta A4 spessa adatta alla tua stampante (vedi il manuale). Stampa prima un foglio di prova su carta normale. Carta e stampa non sono incluse."
+    },
+    {
+     "q": "Posso dare il file a una tipografia?",
+     "a": "Il programma è pensato per la tua stampante. Non crea un file di stampa con abbondanza e colori CMYK."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Logo, Farbe und Betriebsdaten festlegen",
+    "Personen eintragen und Vorschau prüfen",
+    "Bogen drucken und schneiden"
+   ],
+   "it": [
+    "Imposta logo, colore e dati dell’attività",
+    "Inserisci le persone e controlla l’anteprima",
+    "Stampa il foglio e taglia"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "BigliettoChiaro · esempio",
+   "titel": {
+    "de": "Agriturismo Esempio – Visitenkarten",
+    "it": "Agriturismo Esempio – biglietti"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Anna Esempio",
+      "it": "Anna Esempio"
+     },
+     "neben": {
+      "de": "Inhaberin",
+      "it": "Titolare"
+     },
+     "chip": {
+      "de": "druckfertig",
+      "it": "pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Marco Esempio",
+      "it": "Marco Esempio"
+     },
+     "neben": {
+      "de": "Küche",
+      "it": "Cucina"
+     },
+     "chip": {
+      "de": "druckfertig",
+      "it": "pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Lucia Modello",
+      "it": "Lucia Modello"
+     },
+     "neben": {
+      "de": "Empfang",
+      "it": "Accoglienza"
+     },
+     "chip": {
+      "de": "Vorwahl fehlt",
+      "it": "manca il prefisso"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "10 Karten je A4-Bogen",
+     "it": "10 biglietti per foglio A4"
+    },
+    "punkte": [
+     {
+      "de": "85 × 55 mm, Schneidemarken",
+      "it": "85 × 55 mm, crocini di taglio"
+     },
+     {
+      "de": "QR-Code mit Kontaktdaten",
+      "it": "Codice QR con i contatti"
+     }
+    ]
+   }
+  },
+  "number": 115,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-16T11:34:16.345Z",
+  "fertigAm": "2026-12-16"
  }
 ]
