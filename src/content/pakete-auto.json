@@ -20884,5 +20884,659 @@
   },
   "erstellt": "2026-12-16T11:34:16.345Z",
   "fertigAm": "2026-12-16"
+ },
+ {
+  "slug": "sopralluogogara",
+  "brand": "SopralluogoGara",
+  "produktart": {
+   "de": "Ortstermin-Protokoll für Ausschreibungen",
+   "it": "Verbale di sopralluogo per le gare"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SopralluogoGara: Feststellungen vom Ortstermin mit Mehrkosten und offenen Fragen",
+   "it": "Anteprima di SopralluogoGara: rilievi del sopralluogo con costi aggiuntivi e quesiti aperti"
+  },
+  "tagline": {
+   "de": "Vom Ortstermin direkt ins Angebot.",
+   "it": "Dal sopralluogo direttamente all’offerta."
+  },
+  "benefit": {
+   "de": "Sie nehmen eine Checkliste zum Ortstermin mit, halten Maße, Hindernisse und Mehrkosten fest und haben offene Fragen rechtzeitig vor der Frist beisammen.",
+   "it": "Porti al sopralluogo una lista di controllo, registri misure, ostacoli e costi aggiuntivi e raccogli i quesiti aperti prima della scadenza."
+  },
+  "headline": {
+   "de": "Wo stehen die Maße, die Sie beim Ortstermin notiert haben?",
+   "it": "Dove sono finite le misure prese durante il sopralluogo?"
+  },
+  "intro": {
+   "de": "SopralluogoGara ist ein Programm für Ihren Computer. Vor dem Termin drucken Sie den Mitnahmebogen. Danach tragen Sie Ihre Feststellungen nach Bereich und Thema ein, schätzen Mehrkosten und formulieren Fragen. Daraus entsteht ein Protokoll auf Deutsch oder Italienisch.",
+   "it": "SopralluogoGara è un programma per il tuo computer. Prima dell’appuntamento stampi la scheda da portare. Dopo inserisci i rilievi per zona e tema, stimi i costi aggiuntivi e scrivi i quesiti. Ne nasce un verbale in italiano o tedesco."
+  },
+  "audience": {
+   "de": "Handwerks-, Bau- und Dienstleistungsbetriebe, die vor einem Angebot den Ort der Arbeiten besichtigen.",
+   "it": "Imprese artigiane, edili e di servizi che visitano i luoghi prima di presentare un’offerta."
+  },
+  "job": {
+   "de": "Den Ortstermin vorbereiten, Feststellungen geordnet festhalten und nichts davon im Angebot vergessen.",
+   "it": "Preparare il sopralluogo, registrare i rilievi in ordine e non dimenticarne nessuno nell’offerta."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Ein Termin je Datei, vom leeren Bogen bis zum Protokoll.",
+   "it": "Funziona senza internet e senza abbonamento. Un sopralluogo per file, dalla scheda vuota al verbale."
+  },
+  "features": {
+   "de": [
+    "Mitnahmebogen mit Checkliste in sechs Themen, Maßtabelle und Platz für Notizen (2 Seiten A4)",
+    "Feststellungen mit Bereich, Thema, Maß, Foto-Nummern, Auswirkung, geschätzten Mehrkosten und Stand",
+    "Protokoll drucken auf Deutsch oder Italienisch, mit Unterschriftszeilen; Mehrkosten nur auf Wunsch",
+    "Offene Fragen an den Auftraggeber als Text kopieren; Tage bis zur Rückfragen- und Abgabefrist",
+    "Mehrkosten je Thema, Merker für die Bescheinigung, Suche, Filter, PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Scheda da portare con lista di controllo in sei temi, tabella misure e spazio per appunti (2 pagine A4)",
+    "Rilievi con zona, tema, misura, numeri foto, effetto, costi aggiuntivi stimati e stato",
+    "Stampa del verbale in italiano o tedesco, con righe per le firme; costi solo se lo desideri",
+    "Quesiti aperti per la stazione appaltante da copiare come testo; giorni alla scadenza di quesiti e offerta",
+    "Costi aggiuntivi per tema, promemoria per l’attestato, ricerca, filtro, PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Malerarbeiten, 7 Feststellungen), Protokoll-Beispiel und leerem Mitnahmebogen als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (lavori inventati, 7 rilievi), verbale di esempio e scheda vuota in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SopralluogoGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Speichert das Programm auch meine Fotos?",
+     "a": "Nein. Sie tragen die Foto-Nummern ein; die Bilder bleiben auf Ihrem Handy oder in Ihrem Ordner."
+    },
+    {
+     "q": "Sagt mir das Programm, ob ein Ortstermin Pflicht ist?",
+     "a": "Nein. Das steht in den Ausschreibungsunterlagen. SopralluogoGara ist ein organisatorisches Werkzeug und ersetzt keine Rechts- oder Fachberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SopralluogoGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma salva anche le foto?",
+     "a": "No. Inserisci i numeri delle foto; le immagini restano sul telefono o nella tua cartella."
+    },
+    {
+     "q": "Il programma dice se il sopralluogo è obbligatorio?",
+     "a": "No. Lo stabiliscono i documenti di gara. SopralluogoGara è uno strumento organizzativo e non sostituisce una consulenza legale o tecnica."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Mitnahmebogen drucken und Termin wahrnehmen",
+    "Feststellungen, Maße und Fragen eintragen",
+    "Protokoll drucken und offene Fragen kopieren"
+   ],
+   "it": [
+    "Stampa la scheda e vai al sopralluogo",
+    "Inserisci rilievi, misure e quesiti",
+    "Stampa il verbale e copia i quesiti aperti"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SopralluogoGara · esempio",
+   "titel": {
+    "de": "Grundschule Esempio – Ortstermin",
+    "it": "Scuola Esempio – sopralluogo"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Eingang Hof: Tor nur 2,20 m breit",
+      "it": "Ingresso cortile: cancello largo 2,20 m"
+     },
+     "neben": {
+      "de": "480 €",
+      "it": "480 €"
+     },
+     "chip": {
+      "de": "Frage offen",
+      "it": "quesito aperto"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Klassenraum 1: 96,5 m² gemessen",
+      "it": "Aula 1: 96,5 m² misurati"
+     },
+     "neben": {
+      "de": "Plan: 88 m²",
+      "it": "pianta: 88 m²"
+     },
+     "chip": {
+      "de": "Betrag fehlt",
+      "it": "manca l’importo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Treppenhaus: Gerüst notwendig",
+      "it": "Vano scale: serve un ponteggio"
+     },
+     "neben": {
+      "de": "900 €",
+      "it": "900 €"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "aperto"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Technikraum: Strom und Wasser da",
+      "it": "Locale tecnico: elettricità e acqua"
+     },
+     "neben": {
+      "de": "Foto 11",
+      "it": "foto 11"
+     },
+     "chip": {
+      "de": "geklärt",
+      "it": "chiarito"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Drucken",
+     "it": "Stampa"
+    },
+    "punkte": [
+     {
+      "de": "Mitnahmebogen",
+      "it": "Scheda da portare"
+     },
+     {
+      "de": "Protokoll DE/IT",
+      "it": "Verbale IT/DE"
+     },
+     {
+      "de": "Fragen kopieren",
+      "it": "Copia quesiti"
+     }
+    ]
+   }
+  },
+  "number": 116,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-17T22:26:01.695Z",
+  "fertigAm": "2026-12-17"
+ },
+ {
+  "slug": "primadopo",
+  "brand": "PrimaDopo",
+  "produktart": {
+   "de": "Vorher-Nachher-Regler für die Website",
+   "it": "Cursore prima e dopo per il sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von PrimaDopo: Fälle mit Vorher- und Nachher-Bild für die Website",
+   "it": "Anteprima di PrimaDopo: casi con immagine prima e dopo per il sito"
+  },
+  "tagline": {
+   "de": "Zeigen Sie, was Ihre Arbeit verändert.",
+   "it": "Mostra cosa cambia con il tuo lavoro."
+  },
+  "benefit": {
+   "de": "Aus zwei Fotos wird ein Regler für Ihre Website: Besucher schieben zwischen Vorher und Nachher. Dazu Galerie, Vergleichsbild für Social Media und Referenzblatt.",
+   "it": "Da due foto nasce un cursore per il tuo sito: chi lo visita scorre tra prima e dopo. In più galleria, immagine di confronto per i social e scheda referenze."
+  },
+  "headline": {
+   "de": "Liegen Ihre besten Vorher-Nachher-Fotos nur auf dem Handy?",
+   "it": "Le tue migliori foto prima e dopo sono solo sul telefono?"
+  },
+  "intro": {
+   "de": "PrimaDopo ist ein Programm für Ihren Computer. Sie wählen zwei Fotos, richten sie übereinander aus und ergänzen Titel und Kurztext. Das Programm speichert eine einzige Website-Datei mit Bildern und Regler – ohne fremde Server und ohne Cookies.",
+   "it": "PrimaDopo è un programma per il tuo computer. Scegli due foto, le allinei e aggiungi titolo e testo breve. Il programma salva un unico file per il sito con immagini e cursore – senza server esterni e senza cookie."
+  },
+  "audience": {
+   "de": "Maler, Schreiner, Restauratoren, Gärtner, Reinigungs- und Renovierungsbetriebe, Innenausstatter.",
+   "it": "Imbianchini, falegnami, restauratori, giardinieri, imprese di pulizia e ristrutturazione, arredatori."
+  },
+  "job": {
+   "de": "Eigene Arbeiten anschaulich zeigen: auf der Website, in sozialen Netzwerken und auf Papier.",
+   "it": "Mostrare i propri lavori in modo chiaro: sul sito, sui social e su carta."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Kameradaten und Standort werden aus den Fotos entfernt, und das Programm erinnert an die Erlaubnis des Kunden.",
+   "it": "Funziona senza internet e senza abbonamento. I dati della fotocamera e la posizione vengono rimossi dalle foto e il programma ricorda il consenso del cliente."
+  },
+  "features": {
+   "de": [
+    "Bis zu 12 Fälle mit zwei Fotos, Titel und Kurztext auf Deutsch und Italienisch; fünf Bildformate",
+    "Ausschnitt und Vergrößerung je Foto, Ausrichten mit halb durchsichtigem Vorher-Bild",
+    "Website-Datei mit Bildern und Regler in einem, dazu fertiger Einbau-Code; Bedienung mit Maus, Finger und Tastatur",
+    "Galerie-Seite mit allen Fällen, Vergleichsbild 1080 × 1080 (JPG) und Referenzblatt als PDF",
+    "Fotos ohne Kameradaten und Standort; Merker, ob die Erlaubnis zur Veröffentlichung vorliegt"
+   ],
+   "it": [
+    "Fino a 12 casi con due foto, titolo e testo breve in italiano e tedesco; cinque formati immagine",
+    "Inquadratura e ingrandimento per ogni foto, allineamento con il „prima“ semitrasparente",
+    "File per il sito con immagini e cursore insieme, più codice da incorporare; uso con mouse, dito e tastiera",
+    "Pagina galleria con tutti i casi, immagine di confronto 1080 × 1080 (JPG) e scheda referenze in PDF",
+    "Foto senza dati della fotocamera e posizione; promemoria sul consenso alla pubblicazione"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Restauri Esempio, 2 gezeichnete Fälle), Beispiel-Galerie, Vergleichsbild, Referenzblatt und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio (Restauri Esempio inventata, 2 casi disegnati), galleria, immagine di confronto, scheda referenze e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich PrimaDopo?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Wie kommt der Regler auf meine Website?",
+     "a": "Sie laden die gespeicherte HTML-Datei auf Ihren Webspace und fügen den angezeigten Code ein. Ihre Website muss das Hochladen von HTML-Dateien und das Einfügen eines iframes erlauben; manche Baukästen tun das nicht."
+    },
+    {
+     "q": "Müssen die Fotos genau gleich aufgenommen sein?",
+     "a": "Möglichst vom selben Standort. Kleine Unterschiede gleichen Sie mit Ausschnitt und Vergrößerung selbst aus; eine automatische Ausrichtung gibt es nicht."
+    },
+    {
+     "q": "Welche Fotos kann ich verwenden?",
+     "a": "JPG, PNG und WebP. HEIC-Fotos vom iPhone speichern Sie bitte vorher als JPG."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo PrimaDopo?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Come arriva il cursore sul mio sito?",
+     "a": "Carichi il file HTML salvato sul tuo spazio web e incolli il codice mostrato. Il sito deve permettere di caricare file HTML e inserire un iframe; alcuni costruttori di siti non lo consentono."
+    },
+    {
+     "q": "Le foto devono essere scattate in modo identico?",
+     "a": "Meglio dallo stesso punto. Le piccole differenze le correggi tu con inquadratura e ingrandimento; non c’è un allineamento automatico."
+    },
+    {
+     "q": "Quali foto posso usare?",
+     "a": "JPG, PNG e WebP. Le foto HEIC dell’iPhone vanno prima salvate come JPG."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Vorher- und Nachher-Foto wählen und ausrichten",
+    "Titel und Kurztext eintragen",
+    "Website-Datei speichern und Code einfügen"
+   ],
+   "it": [
+    "Scegli e allinea la foto prima e quella dopo",
+    "Inserisci titolo e testo breve",
+    "Salva il file per il sito e incolla il codice"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "PrimaDopo · esempio",
+   "titel": {
+    "de": "Restauri Esempio – Vorher und Nachher",
+    "it": "Restauri Esempio – prima e dopo"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Fassade in der Via Esempio",
+      "it": "Facciata in Via Esempio"
+     },
+     "neben": {
+      "de": "2 Bilder · 4:3",
+      "it": "2 immagini · 4:3"
+     },
+     "chip": {
+      "de": "bereit",
+      "it": "pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Haustür aus Holz",
+      "it": "Portone in legno"
+     },
+     "neben": {
+      "de": "2 Bilder · 4:3",
+      "it": "2 immagini · 4:3"
+     },
+     "chip": {
+      "de": "Erlaubnis offen",
+      "it": "consenso da confermare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Treppe im Innenhof",
+      "it": "Scala del cortile"
+     },
+     "neben": {
+      "de": "Nachher fehlt",
+      "it": "manca il dopo"
+     },
+     "chip": {
+      "de": "Bild fehlt",
+      "it": "manca immagine"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Ausgabe",
+     "it": "Risultato"
+    },
+    "punkte": [
+     {
+      "de": "Website-Datei",
+      "it": "File per il sito"
+     },
+     {
+      "de": "Galerie-Seite",
+      "it": "Pagina galleria"
+     },
+     {
+      "de": "Bild 1080 × 1080",
+      "it": "Immagine 1080 × 1080"
+     },
+     {
+      "de": "Referenzblatt",
+      "it": "Scheda referenze"
+     }
+    ]
+   }
+  },
+  "number": 117,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-17T22:26:01.697Z",
+  "fertigAm": "2026-12-17"
+ },
+ {
+  "slug": "pranzopronto",
+  "brand": "PranzoPronto",
+  "produktart": {
+   "de": "Mittagskarte der Woche mit Aushang",
+   "it": "Menu del pranzo settimanale da esporre"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von PranzoPronto: Gerichte der Woche mit Preisen und Hinweisen",
+   "it": "Anteprima di PranzoPronto: piatti della settimana con prezzi e note"
+  },
+  "tagline": {
+   "de": "Die Woche geplant, der Aushang gedruckt.",
+   "it": "La settimana pianificata, il menu stampato."
+  },
+  "benefit": {
+   "de": "Sie tragen die Mittagsgerichte einmal ein und drucken daraus Wochenaushang, Tageskarte und Tischkarten – auf Italienisch, Deutsch oder zweisprachig.",
+   "it": "Inserisci i piatti del pranzo una sola volta e stampi menu settimanale, menu del giorno e segnatavolo – in italiano, tedesco o in entrambe le lingue."
+  },
+  "headline": {
+   "de": "Schreiben Sie die Mittagskarte jeden Morgen neu?",
+   "it": "Ogni mattina riscrivi il menu del pranzo?"
+  },
+  "intro": {
+   "de": "PranzoPronto ist ein Programm für Ihren Computer. Sie planen Gerichte je Tag und Gang mit Preis und Allergenen. Die Übersicht zeigt Tage ohne Hauptgericht oder ohne vegetarisches Angebot. Die ganze Woche lässt sich in die nächste übernehmen und dort anpassen.",
+   "it": "PranzoPronto è un programma per il tuo computer. Pianifichi i piatti per giorno e portata con prezzo e allergeni. Il riepilogo segnala i giorni senza primo e secondo o senza piatti vegetariani. Puoi copiare l’intera settimana nella prossima e modificarla."
+  },
+  "audience": {
+   "de": "Trattorien, Bars, Osterien, Kantinen und Agriturismi mit wechselndem Mittagstisch.",
+   "it": "Trattorie, bar, osterie, mense e agriturismi con menu del pranzo che cambia."
+  },
+  "job": {
+   "de": "Den Mittagstisch planen und ohne Grafikprogramm aushängen, auslegen und weitergeben.",
+   "it": "Pianificare il pranzo ed esporre, distribuire e condividere il menu senza programmi di grafica."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Einmal eintragen, dreimal drucken – und der Text für Nachrichten ist auch schon fertig.",
+   "it": "Funziona senza internet e senza abbonamento. Scrivi una volta, stampi tre formati – e il testo per i messaggi è già pronto."
+  },
+  "features": {
+   "de": [
+    "Gerichte je Tag und Gang mit Namen auf Italienisch und Deutsch, Preis, Allergenen und „vegetarisch“",
+    "Wochenaushang A4, Tageskarte A4 und vier Tischkarten A6 je Blatt – Italienisch, Deutsch oder zweisprachig",
+    "Ganze Woche in die nächste übernehmen; ausverkaufte Gerichte mit einem Klick ausblenden",
+    "Hinweise auf Tage ohne Hauptgericht oder ohne vegetarisches Gericht und auf fehlende deutsche Namen",
+    "Tagestext zum Einfügen in Nachrichten kopieren; Menüpreis, Suche, Filter, PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Piatti per giorno e portata con nome in italiano e tedesco, prezzo, allergeni e „vegetariano“",
+    "Menu settimanale A4, menu del giorno A4 e quattro segnatavolo A6 per foglio – italiano, tedesco o bilingue",
+    "Copia dell’intera settimana nella prossima; piatti esauriti nascosti con un clic",
+    "Avvisi per i giorni senza primo e secondo o senza piatto vegetariano e per i nomi tedeschi mancanti",
+    "Testo del giorno da incollare nei messaggi; prezzo fisso, ricerca, filtro, PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Osteria Esempio, 5 Tage, 18 Gerichte), Wochenaushang und Tischkarten als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Osteria Esempio inventata, 5 giorni, 18 piatti), menu settimanale e segnatavolo in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich PranzoPronto?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Übersetzt das Programm meine Gerichte?",
+     "a": "Nein. Sie tragen den deutschen Namen selbst ein. Fehlt er, erscheint der italienische Name und die Übersicht weist darauf hin."
+    },
+    {
+     "q": "Prüft das Programm die Allergene?",
+     "a": "Nein. Es druckt, was Sie eintragen. Die Angaben prüfen Sie bitte selbst anhand Ihrer Zutaten."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo PranzoPronto?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma traduce i miei piatti?",
+     "a": "No. Il nome tedesco lo inserisci tu. Se manca, compare il nome italiano e il riepilogo lo segnala."
+    },
+    {
+     "q": "Il programma controlla gli allergeni?",
+     "a": "No. Stampa ciò che inserisci. Verifica tu le indicazioni in base ai tuoi ingredienti."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Gerichte je Tag eintragen oder Vorwoche übernehmen",
+    "Hinweise prüfen und Sprache wählen",
+    "Aushang, Tageskarte oder Tischkarten drucken"
+   ],
+   "it": [
+    "Inserisci i piatti per giorno o copia la settimana",
+    "Controlla le note e scegli la lingua",
+    "Stampa menu settimanale, del giorno o segnatavolo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "PranzoPronto · esempio",
+   "titel": {
+    "de": "Osteria Esempio – Mittagskarte",
+    "it": "Osteria Esempio – menu del pranzo"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Mo · Nudeln mit Tomaten und Basilikum",
+      "it": "Lun · Pasta al pomodoro e basilico"
+     },
+     "neben": {
+      "de": "8,00 €",
+      "it": "8,00 €"
+     },
+     "chip": {
+      "de": "auf der Karte",
+      "it": "in menu"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Di · Linsensuppe",
+      "it": "Mar · Zuppa di lenticchie"
+     },
+     "neben": {
+      "de": "7,50 €",
+      "it": "7,50 €"
+     },
+     "chip": {
+      "de": "auf der Karte",
+      "it": "in menu"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Do · Fleischbällchen in Tomatensauce",
+      "it": "Gio · Polpette al sugo"
+     },
+     "neben": {
+      "de": "10,00 €",
+      "it": "10,00 €"
+     },
+     "chip": {
+      "de": "aus",
+      "it": "esaurito"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Fr · Pesce del giorno",
+      "it": "Ven · Pesce del giorno"
+     },
+     "neben": {
+      "de": "13,00 €",
+      "it": "13,00 €"
+     },
+     "chip": {
+      "de": "deutsche Fassung fehlt",
+      "it": "manca il testo tedesco"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Drucken",
+     "it": "Stampa"
+    },
+    "punkte": [
+     {
+      "de": "Wochenaushang A4",
+      "it": "Menu settimanale A4"
+     },
+     {
+      "de": "Tageskarte A4",
+      "it": "Menu del giorno A4"
+     },
+     {
+      "de": "4 Tischkarten A6",
+      "it": "4 segnatavolo A6"
+     }
+    ]
+   }
+  },
+  "number": 118,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-17T22:26:01.697Z",
+  "fertigAm": "2026-12-17"
  }
 ]
