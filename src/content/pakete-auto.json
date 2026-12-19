@@ -21538,5 +21538,617 @@
   },
   "erstellt": "2026-12-17T22:26:01.697Z",
   "fertigAm": "2026-12-17"
+ },
+ {
+  "slug": "contrastochiaro",
+  "brand": "ContrastoChiaro",
+  "produktart": {
+   "de": "Kontrast-Prüfer für Website-Farben",
+   "it": "Verifica contrasto dei colori del sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ContrastoChiaro: Farbpaare mit Kontrastwert und Bewertung",
+   "it": "Anteprima di ContrastoChiaro: coppie di colori con valore di contrasto e giudizio"
+  },
+  "tagline": {
+   "de": "Lesbare Farben, nachgerechnet statt geschätzt.",
+   "it": "Colori leggibili, calcolati invece che stimati."
+  },
+  "benefit": {
+   "de": "Sie tragen die Farbpaare Ihrer Website ein und sehen sofort den Kontrastwert nach WCAG 2.x – mit Vorschlag für eine dunklere oder hellere Farbe, wenn es nicht reicht.",
+   "it": "Inserisci le coppie di colori del tuo sito e vedi subito il valore di contrasto secondo le WCAG 2.x – con una proposta di colore più scuro o più chiaro quando non basta."
+  },
+  "headline": {
+   "de": "Ist die helle Schrift auf Ihrem Farbton wirklich gut lesbar?",
+   "it": "Il testo chiaro sul tuo colore si legge davvero bene?"
+  },
+  "intro": {
+   "de": "ContrastoChiaro ist ein kleines Programm für Ihren Computer. Für jedes Farbpaar (Text und Hintergrund) berechnet es das Kontrastverhältnis, zeigt eine Lesevorschau und bewertet nach den Stufen AA und AAA. Alles läuft offline.",
+   "it": "ContrastoChiaro è un piccolo programma per il tuo computer. Per ogni coppia di colori (testo e sfondo) calcola il rapporto di contrasto, mostra un’anteprima di lettura e valuta secondo i livelli AA e AAA. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Betriebe mit eigener Website, Grafikerinnen und Webdesigner, Vereine, Praxen und Unterkünfte.",
+   "it": "Attività con sito proprio, grafici e web designer, associazioni, studi e strutture ricettive."
+  },
+  "job": {
+   "de": "Farben für Website, Speisekarte oder Flyer so wählen, dass Texte gut lesbar bleiben.",
+   "it": "Scegliere i colori di sito, menu o volantini in modo che i testi restino leggibili."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Das Ergebnis ist ein Rechenwert – kein Gutachten zur Barrierefreiheit.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Il risultato è un calcolo – non una perizia sull’accessibilità."
+  },
+  "features": {
+   "de": [
+    "Farbpaare mit Verwendung, Schriftgröße und Bereich; Kontrastverhältnis nach WCAG 2.x mit Lesevorschau",
+    "Bewertung AA/AAA für normale und große Schrift, Ziel-Stufe AA oder AAA wählbar",
+    "Reicht der Kontrast nicht: Vorschlag für hellere oder dunklere Text- bzw. Hintergrundfarbe im gleichen Farbton, mit einem Klick übernehmen",
+    "Schnellprüfung mit Farbwähler und Hex-Code, Farben tauschen",
+    "Prüfbericht drucken oder als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Coppie di colori con utilizzo, dimensione del testo e ambito; rapporto di contrasto secondo WCAG 2.x con anteprima",
+    "Giudizio AA/AAA per testo normale e grande, livello obiettivo AA o AAA a scelta",
+    "Se il contrasto non basta: proposta di colore del testo o dello sfondo più chiaro o più scuro nella stessa tonalità, da applicare con un clic",
+    "Verifica rapida con selettore colore e codice esadecimale, scambio dei colori",
+    "Rapporto da stampare o in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundenes B&B Esempio, 7 Farbpaare), Beispiel-Prüfbericht und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (B&B Esempio inventato, 7 coppie di colori), rapporto di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ContrastoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Macht das meine Website barrierefrei?",
+     "a": "Nein. Der Kontrast ist ein wichtiger Punkt, aber nur einer von vielen. Das Programm rechnet Farbwerte nach und ersetzt keine vollständige Prüfung und keine Rechtsberatung."
+    },
+    {
+     "q": "Woher bekomme ich die Farbcodes?",
+     "a": "Aus Ihrem Markenblatt oder Ihrem Website-Baukasten. Sie geben den Hex-Code wie #0E4A42 ein oder wählen die Farbe im Farbfenster."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ContrastoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Così il mio sito diventa accessibile?",
+     "a": "No. Il contrasto è un punto importante, ma solo uno dei tanti. Il programma calcola i valori dei colori e non sostituisce una verifica completa né una consulenza legale."
+    },
+    {
+     "q": "Dove trovo i codici colore?",
+     "a": "Dal foglio di stile del tuo marchio o dal costruttore del sito. Inserisci il codice esadecimale come #0E4A42 oppure scegli il colore nella finestra colori."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Farbpaare eintragen",
+    "Bewertung und Vorschlag ansehen",
+    "Bericht drucken oder speichern"
+   ],
+   "it": [
+    "Inserisci le coppie di colori",
+    "Guarda giudizio e proposta",
+    "Stampa o salva il rapporto"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ContrastoChiaro · esempio",
+   "titel": {
+    "de": "Farben von B&B Esempio",
+    "it": "Colori di B&B Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Fließtext auf Creme",
+      "it": "Testo su crema"
+     },
+     "neben": {
+      "de": "13,99 : 1",
+      "it": "13,99 : 1"
+     },
+     "chip": {
+      "de": "AAA",
+      "it": "AAA"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Knopf: Weiß auf Gold",
+      "it": "Pulsante: bianco su oro"
+     },
+     "neben": {
+      "de": "2,93 : 1",
+      "it": "2,93 : 1"
+     },
+     "chip": {
+      "de": "zu schwach",
+      "it": "insufficiente"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Fußzeile grau auf Petrol",
+      "it": "Piè di pagina grigio su petrolio"
+     },
+     "neben": {
+      "de": "3,98 : 1",
+      "it": "3,98 : 1"
+     },
+     "chip": {
+      "de": "nur große Schrift",
+      "it": "solo testo grande"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Vorschlag",
+     "it": "Proposta"
+    },
+    "punkte": [
+     {
+      "de": "Hintergrund dunkler: #91722E",
+      "it": "Sfondo più scuro: #91722E"
+     },
+     {
+      "de": "erreicht 4,51 : 1",
+      "it": "raggiunge 4,51 : 1"
+     }
+    ]
+   }
+  },
+  "number": 119,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-19T11:00:20.100Z",
+  "fertigAm": "2026-12-19"
+ },
+ {
+  "slug": "lavorochiaro",
+  "brand": "LavoroChiaro",
+  "produktart": {
+   "de": "Stellenanzeigen für Website und Aushang",
+   "it": "Annunci di lavoro per sito e bacheca"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "marketing",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von LavoroChiaro: offene Stellen mit Frist und Status",
+   "it": "Anteprima di LavoroChiaro: posizioni aperte con scadenza e stato"
+  },
+  "tagline": {
+   "de": "Offene Stellen einmal schreiben, überall zeigen.",
+   "it": "Scrivi l’annuncio una volta, mostralo ovunque."
+  },
+  "benefit": {
+   "de": "Aus einem Eintrag entstehen Aushang (A4), Text für Ihre Website, Kurztext für Messenger und strukturierte Daten für Suchmaschinen – auf Deutsch und Italienisch.",
+   "it": "Da una sola scheda nascono avviso A4, testo per il sito, testo breve per i messaggi e dati strutturati per i motori di ricerca – in italiano e tedesco."
+  },
+  "headline": {
+   "de": "Suchen Sie Personal und schreiben jede Anzeige neu?",
+   "it": "Cerchi personale e riscrivi ogni volta l’annuncio?"
+  },
+  "intro": {
+   "de": "LavoroChiaro ist ein Programm für Ihren Computer. Sie tragen jede offene Stelle einmal ein: Aufgaben, Anforderungen, was Sie bieten, Frist und Bewerbungsweg. Daraus druckt und kopiert das Programm die passenden Fassungen.",
+   "it": "LavoroChiaro è un programma per il tuo computer. Inserisci ogni posizione una volta sola: mansioni, requisiti, cosa offri, scadenza e modo di candidarsi. Il programma ne ricava le versioni da stampare e copiare."
+  },
+  "audience": {
+   "de": "Gastronomie, Hotellerie, Handwerk, Handel und Praxen mit wenigen Mitarbeitenden.",
+   "it": "Ristorazione, ospitalità, artigianato, commercio e studi con pochi collaboratori."
+  },
+  "job": {
+   "de": "Offene Stellen klar und einheitlich veröffentlichen und den Überblick über Fristen behalten.",
+   "it": "Pubblicare le posizioni aperte in modo chiaro e uniforme e tenere d’occhio le scadenze."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo, ohne Bewerberdaten im Internet. Ob und wo Google die Anzeige zeigt, entscheidet Google.",
+   "it": "Acquisto unico, senza abbonamento, senza dati dei candidati su internet. Se e dove Google mostra l’annuncio lo decide Google."
+  },
+  "features": {
+   "de": [
+    "Offene Stellen mit Titel, Art, Beginn, Frist, Stand und Bewerbungsweg; Aufgaben, Erwartungen und Angebot auf Italienisch und Deutsch",
+    "Übersicht: online, Frist bald, Frist vorbei, besetzt, Entwürfe",
+    "Aushang A4 auf Italienisch, Deutsch oder zweisprachig drucken bzw. als PDF",
+    "Website-Text (HTML) und Kurztext für Messenger kopieren, fertige Website-Datei speichern",
+    "Strukturierte Daten (schema.org JobPosting) zum Einfügen, mit Hinweis auf fehlende Angaben"
+   ],
+   "it": [
+    "Posizioni aperte con titolo, tipo, inizio, scadenza, stato e modo di candidarsi; mansioni, requisiti e offerta in italiano e tedesco",
+    "Riepilogo: online, scadenza vicina, scaduta, coperte, bozze",
+    "Avviso A4 in italiano, tedesco o bilingue da stampare o in PDF",
+    "Copia del testo per il sito (HTML) e del testo breve per i messaggi, file per il sito pronto da salvare",
+    "Dati strutturati (schema.org JobPosting) da inserire, con avviso sui dati mancanti"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Trattoria Esempio, 4 Stellen), Beispiel-Aushang, Stellenliste und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (Trattoria Esempio inventata, 4 posizioni), avviso di esempio, elenco posizioni e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich LavoroChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Prüft das Programm, ob meine Anzeige rechtlich in Ordnung ist?",
+     "a": "Nein. Es hilft beim Schreiben und Veröffentlichen. Formulierungen, Gehaltsangaben und Pflichtangaben prüfen Sie selbst oder mit Ihrer Beratung."
+    },
+    {
+     "q": "Erscheint meine Stelle dann bei Google?",
+     "a": "Das Programm erzeugt die strukturierten Daten, die Google für Stellenanzeigen liest. Ob und wie Google sie anzeigt, kann niemand zusagen."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo LavoroChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma verifica se l’annuncio è in regola?",
+     "a": "No. Aiuta a scrivere e pubblicare. Formulazioni, retribuzione e dati obbligatori li verifichi tu o con il tuo consulente."
+    },
+    {
+     "q": "La posizione comparirà su Google?",
+     "a": "Il programma crea i dati strutturati che Google legge per gli annunci di lavoro. Se e come Google li mostra, nessuno può garantirlo."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Stelle eintragen",
+    "Aushang drucken und Texte kopieren",
+    "Frist und Status im Blick behalten"
+   ],
+   "it": [
+    "Inserisci la posizione",
+    "Stampa l’avviso e copia i testi",
+    "Tieni d’occhio scadenza e stato"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "LavoroChiaro · esempio",
+   "titel": {
+    "de": "Trattoria Esempio – offene Stellen",
+    "it": "Trattoria Esempio – posizioni aperte"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Aiuto cuoco/a · Teilzeit",
+      "it": "Aiuto cuoco/a · part-time"
+     },
+     "neben": {
+      "de": "Frist 31.01.",
+      "it": "scade 31/01"
+     },
+     "chip": {
+      "de": "online",
+      "it": "online"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Cameriere/a · Saison",
+      "it": "Cameriere/a · stagionale"
+     },
+     "neben": {
+      "de": "Frist in 3 Tagen",
+      "it": "scade tra 3 giorni"
+     },
+     "chip": {
+      "de": "Frist bald",
+      "it": "scadenza vicina"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Lavapiatti · Vollzeit",
+      "it": "Lavapiatti · tempo pieno"
+     },
+     "neben": {
+      "de": "seit 12.01.",
+      "it": "dal 12/01"
+     },
+     "chip": {
+      "de": "besetzt",
+      "it": "coperta"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Ausgabe",
+     "it": "Risultato"
+    },
+    "punkte": [
+     {
+      "de": "Aushang A4",
+      "it": "Avviso A4"
+     },
+     {
+      "de": "Website-Text",
+      "it": "Testo per il sito"
+     },
+     {
+      "de": "Kurztext",
+      "it": "Testo breve"
+     },
+     {
+      "de": "JobPosting-Daten",
+      "it": "Dati JobPosting"
+     }
+    ]
+   }
+  },
+  "number": 120,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-19T11:00:20.100Z",
+  "fertigAm": "2026-12-19"
+ },
+ {
+  "slug": "etichettacucina",
+  "brand": "EtichettaCucina",
+  "produktart": {
+   "de": "Küchen-Etiketten mit Verbrauchsdatum",
+   "it": "Etichette da cucina con data di consumo"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von EtichettaCucina: vorbereitete Lebensmittel mit Verbrauchsdatum",
+   "it": "Anteprima di EtichettaCucina: preparazioni con data di consumo"
+  },
+  "tagline": {
+   "de": "Was wann vorbereitet wurde – auf jedem Behälter.",
+   "it": "Cosa è stato preparato e quando – su ogni contenitore."
+  },
+  "benefit": {
+   "de": "Sie tragen Vorbereitetes mit Datum und Ihrer eigenen Haltbarkeit ein. Das Programm druckt Etiketten und zeigt, was heute fällig oder schon abgelaufen ist.",
+   "it": "Inserisci le preparazioni con data e la tua durata di conservazione. Il programma stampa le etichette e mostra cosa scade oggi o è già scaduto."
+  },
+  "headline": {
+   "de": "Wissen in Ihrer Küche alle, wie alt die Sauce im Kühlschrank ist?",
+   "it": "In cucina tutti sanno da quando c’è quel sugo in frigo?"
+  },
+  "intro": {
+   "de": "EtichettaCucina ist ein Programm für Ihren Computer. Für jede Vorbereitung tragen Sie Produkt, Datum, Lagerung und die Tage ein, die Ihr Betrieb festgelegt hat. Daraus entstehen Etiketten im A4-Bogen und eine Tagesliste.",
+   "it": "EtichettaCucina è un programma per il tuo computer. Per ogni preparazione inserisci prodotto, data, conservazione e i giorni stabiliti dalla tua attività. Ne nascono etichette su foglio A4 e un elenco del giorno."
+  },
+  "audience": {
+   "de": "Restaurants, Bars, Pasticcerien, Caterer, Frühstücksküchen in B&B und Hotels.",
+   "it": "Ristoranti, bar, pasticcerie, catering, cucine colazione di B&B e hotel."
+  },
+  "job": {
+   "de": "Vorbereitete Lebensmittel einheitlich kennzeichnen und rechtzeitig verbrauchen.",
+   "it": "Etichettare le preparazioni in modo uniforme e consumarle in tempo."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Fristen legen Sie fest – das Programm ersetzt kein HACCP-Konzept.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Le durate le decidi tu – il programma non sostituisce il piano HACCP."
+  },
+  "features": {
+   "de": [
+    "Vorbereitungen mit Produkt, Kategorie, Datum, eigenen Haltbarkeitstagen, Lagerung, Allergenen und Kürzel",
+    "Eigene Tage je Kategorie als Vorschlag; das Verbrauchsdatum wird berechnet",
+    "Tagesliste nach Datum mit „heute letzter Tag“ und „abgelaufen“, Knöpfe verbraucht/entsorgt",
+    "Etiketten für A4-Bögen 3 × 8 (70 × 37 mm), Italienisch, Deutsch oder zweisprachig, erstes freies Feld wählbar",
+    "Tagesliste kopieren, Drucken/PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Preparazioni con prodotto, categoria, data, giorni di conservazione tuoi, conservazione, allergeni e sigla",
+    "I tuoi giorni per categoria come proposta; la data di consumo viene calcolata",
+    "Elenco del giorno per data con „ultimo giorno oggi“ e „scaduto“, pulsanti consumato/eliminato",
+    "Etichette per fogli A4 3 × 8 (70 × 37 mm), in italiano, tedesco o bilingue, prima casella libera a scelta",
+    "Copia dell’elenco del giorno, stampa/PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Osteria Esempio, 8 Vorbereitungen), Beispiel-Etikettenbogen, Tagesliste und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (Osteria Esempio inventata, 8 preparazioni), foglio etichette di esempio, elenco del giorno e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich EtichettaCucina?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Sagt mir das Programm, wie lange etwas haltbar ist?",
+     "a": "Nein. Die Tage legen Sie nach Ihrem eigenen HACCP-Konzept fest. Das Programm rechnet nur das Datum aus und druckt es."
+    },
+    {
+     "q": "Welche Etiketten brauche ich?",
+     "a": "Normale A4-Etikettenbögen 3 × 8 (70 × 37 mm) oder einfaches Papier zum Ausschneiden."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo EtichettaCucina?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma mi dice quanto dura un prodotto?",
+     "a": "No. I giorni li stabilisci tu secondo il tuo piano HACCP. Il programma calcola solo la data e la stampa."
+    },
+    {
+     "q": "Quali etichette servono?",
+     "a": "Normali fogli A4 di etichette 3 × 8 (70 × 37 mm) oppure carta semplice da ritagliare."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Vorbereitung eintragen",
+    "Etiketten drucken und aufkleben",
+    "Tagesliste prüfen und abhaken"
+   ],
+   "it": [
+    "Inserisci la preparazione",
+    "Stampa e applica le etichette",
+    "Controlla l’elenco del giorno"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "EtichettaCucina · esempio",
+   "titel": {
+    "de": "Osteria Esempio – Kühlraum",
+    "it": "Osteria Esempio – cella frigo"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Ragù di carne",
+      "it": "Ragù di carne"
+     },
+     "neben": {
+      "de": "bis Do 14.01.",
+      "it": "entro gio 14/01"
+     },
+     "chip": {
+      "de": "noch 2 Tage",
+      "it": "ancora 2 giorni"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Pesto di basilico",
+      "it": "Pesto di basilico"
+     },
+     "neben": {
+      "de": "bis heute",
+      "it": "entro oggi"
+     },
+     "chip": {
+      "de": "heute",
+      "it": "oggi"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Crema pasticcera",
+      "it": "Crema pasticcera"
+     },
+     "neben": {
+      "de": "bis gestern",
+      "it": "entro ieri"
+     },
+     "chip": {
+      "de": "abgelaufen",
+      "it": "scaduto"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Etikett",
+     "it": "Etichetta"
+    },
+    "punkte": [
+     {
+      "de": "Produkt und Datum",
+      "it": "Prodotto e data"
+     },
+     {
+      "de": "verbrauchen bis",
+      "it": "consumare entro"
+     },
+     {
+      "de": "Lagerung und Kürzel",
+      "it": "Conservazione e sigla"
+     }
+    ]
+   }
+  },
+  "number": 121,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit ausgefülltem Beispiel.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio compilato."
+  },
+  "erstellt": "2026-12-19T11:00:20.100Z",
+  "fertigAm": "2026-12-19"
  }
 ]
