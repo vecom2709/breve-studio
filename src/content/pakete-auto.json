@@ -22150,5 +22150,605 @@
   },
   "erstellt": "2026-12-19T11:00:20.100Z",
   "fertigAm": "2026-12-19"
+ },
+ {
+  "slug": "schemabottega",
+  "brand": "SchemaBottega",
+  "produktart": {
+   "de": "Strukturierte Daten für lokale Betriebe",
+   "it": "Dati strutturati per attività locali"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SchemaBottega: Formular und erzeugter JSON-LD-Code",
+   "it": "Anteprima di SchemaBottega: modulo e codice JSON-LD generato"
+  },
+  "tagline": {
+   "de": "Ihre Betriebsdaten so, dass Suchmaschinen sie lesen können.",
+   "it": "I dati della tua attività, leggibili dai motori di ricerca."
+  },
+  "benefit": {
+   "de": "Sie füllen ein Formular aus – Adresse, Telefon, Öffnungszeiten, Betriebsferien. Das Programm erzeugt daraus geprüften Code nach schema.org zum Einfügen in Ihre Website.",
+   "it": "Compili un modulo – indirizzo, telefono, orari, ferie. Il programma ne ricava codice verificato secondo schema.org da inserire nel tuo sito."
+  },
+  "headline": {
+   "de": "Stehen Ihre Öffnungszeiten auch maschinenlesbar auf der Website?",
+   "it": "I tuoi orari sono sul sito anche in forma leggibile dalle macchine?"
+  },
+  "intro": {
+   "de": "SchemaBottega ist ein Programm für Ihren Computer. Es erstellt den Baustein „strukturierte Daten“ (JSON-LD) für lokale Betriebe und prüft Pflichtangaben und Formate, bevor Sie den Code einfügen oder an Ihre Webagentur schicken.",
+   "it": "SchemaBottega è un programma per il tuo computer. Crea il blocco „dati strutturati“ (JSON-LD) per attività locali e controlla dati obbligatori e formati prima che tu inserisca il codice o lo invii alla tua web agency."
+  },
+  "audience": {
+   "de": "Restaurants, Bars, Unterkünfte, Geschäfte, Handwerksbetriebe und Büros mit eigener Website.",
+   "it": "Ristoranti, bar, strutture ricettive, negozi, artigiani e studi con sito proprio."
+  },
+  "job": {
+   "de": "Betriebsangaben einheitlich und maschinenlesbar auf die eigene Website bringen.",
+   "it": "Portare i dati dell’attività sul proprio sito in modo uniforme e leggibile dalle macchine."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internetverbindung. Ob Suchmaschinen die Angaben anzeigen, entscheiden sie selbst – keine Garantie für Platzierungen.",
+   "it": "Acquisto unico, senza abbonamento e senza connessione. Se i motori di ricerca mostrano i dati lo decidono loro – nessuna garanzia di posizionamento."
+  },
+  "features": {
+   "de": [
+    "19 Betriebsarten nach schema.org, Name, Beschreibung, Website, Telefon, E-Mail, Preisniveau, Logo und Foto",
+    "Adresse mit Koordinaten, Öffnungszeiten mit zwei Zeiträumen je Tag, Betriebsferien und Schließtage",
+    "Bei Gastronomie: Küche, Speisekarte, Reservierung; dazu Profil-Links und gesprochene Sprachen",
+    "Laufende Prüfung (Pflichtangaben, Telefon international, PLZ, Zeiten, Adressen) und Übersichtskarte",
+    "Code kopieren oder als .html speichern, Einbau-Anleitung, Drucken/PDF, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "19 tipi di attività secondo schema.org, nome, descrizione, sito, telefono, e-mail, fascia di prezzo, logo e foto",
+    "Indirizzo con coordinate, orari con due fasce al giorno, ferie e giorni di chiusura",
+    "Per la ristorazione: cucina, menù, prenotazione; inoltre link ai profili e lingue parlate",
+    "Controllo continuo (dati obbligatori, telefono internazionale, CAP, orari, indirizzi) e scheda riassuntiva",
+    "Copia del codice o salvataggio come .html, istruzioni di inserimento, stampa/PDF, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Trattoria Esempio), Beispiel-Datenblatt und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (Trattoria Esempio inventata), scheda di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SchemaBottega?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Bringt der Code mich in der Suche nach oben?",
+     "a": "Das kann niemand versprechen. Strukturierte Daten helfen Suchmaschinen, Ihre Angaben richtig zu lesen; was angezeigt wird, entscheiden sie selbst."
+    },
+    {
+     "q": "Wo kommt der Code hin?",
+     "a": "Einmal auf die Startseite oder Kontaktseite, im Bereich <head> oder vor </body>. Das Programm erklärt den Einbau Schritt für Schritt; Sie können den Code auch Ihrer Webagentur schicken."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SchemaBottega?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il codice mi porta in alto nei risultati?",
+     "a": "Nessuno può prometterlo. I dati strutturati aiutano i motori di ricerca a leggere bene i tuoi dati; cosa mostrare lo decidono loro."
+    },
+    {
+     "q": "Dove va inserito il codice?",
+     "a": "Una volta nella home o nella pagina contatti, nella sezione <head> o prima di </body>. Il programma spiega l’inserimento passo per passo; puoi anche inviare il codice alla tua web agency."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Angaben ins Formular eintragen",
+    "Prüfung ansehen und korrigieren",
+    "Code kopieren und einfügen"
+   ],
+   "it": [
+    "Compila il modulo",
+    "Guarda il controllo e correggi",
+    "Copia e inserisci il codice"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SchemaBottega · esempio",
+   "titel": {
+    "de": "Trattoria Esempio – Prüfung",
+    "it": "Trattoria Esempio – controllo"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Pflichtangaben",
+      "it": "Dati obbligatori"
+     },
+     "neben": {
+      "de": "vollständig",
+      "it": "completi"
+     },
+     "chip": {
+      "de": "ok",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Öffnungszeiten Di–So",
+      "it": "Orari mar–dom"
+     },
+     "neben": {
+      "de": "12:30–15:00, 19:30–23:00",
+      "it": "12:30–15:00, 19:30–23:00"
+     },
+     "chip": {
+      "de": "ok",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Telefon 0922 …",
+      "it": "Telefono 0922 …"
+     },
+     "neben": {
+      "de": "bitte mit +39",
+      "it": "aggiungi +39"
+     },
+     "chip": {
+      "de": "Hinweis",
+      "it": "avviso"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "JSON-LD",
+     "it": "JSON-LD"
+    },
+    "punkte": [
+     {
+      "de": "@type: Restaurant",
+      "it": "@type: Restaurant"
+     },
+     {
+      "de": "Betriebsferien 7.–20. Januar",
+      "it": "Ferie 7–20 gennaio"
+     }
+    ]
+   }
+  },
+  "number": 122,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-20T06:55:24.324Z",
+  "fertigAm": "2026-12-20"
+ },
+ {
+  "slug": "iconasito",
+  "brand": "IconaSito",
+  "produktart": {
+   "de": "Favicon- und App-Symbol-Generator",
+   "it": "Generatore di favicon e icone app"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "design-media",
+  "prices": [
+   {
+    "amount": 19,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von IconaSito: Website-Symbol in mehreren Größen",
+   "it": "Anteprima di IconaSito: icona del sito in più dimensioni"
+  },
+  "tagline": {
+   "de": "Ihr Logo im Browser-Tab und auf dem Handy-Startbildschirm.",
+   "it": "Il tuo logo nella scheda del browser e sul telefono."
+  },
+  "benefit": {
+   "de": "Aus Ihrem Logo oder einem Monogramm entstehen alle Symbol-Dateien, die eine Website braucht – mit Vorschau, Prüfung und fertigem Einbau-Code.",
+   "it": "Dal tuo logo o da un monogramma nascono tutti i file di icone che servono a un sito – con anteprima, controllo e codice pronto da inserire."
+  },
+  "headline": {
+   "de": "Zeigt Ihr Browser-Tab noch ein leeres Standard-Symbol?",
+   "it": "La scheda del tuo sito mostra ancora un’icona vuota?"
+  },
+  "intro": {
+   "de": "IconaSito ist ein Programm für Ihren Computer. Sie wählen ein Logo oder tippen ein bis drei Buchstaben, bestimmen Form und Farben und speichern ein ZIP mit Favicon, App-Symbolen, Manifest und Einbau-Code. Ihr Logo wird dabei nicht hochgeladen.",
+   "it": "IconaSito è un programma per il tuo computer. Scegli un logo o scrivi da una a tre lettere, decidi forma e colori e salvi uno ZIP con favicon, icone app, manifest e codice da inserire. Il logo non viene caricato da nessuna parte."
+  },
+  "audience": {
+   "de": "Betriebe mit eigener Website, Vereine, Praxen, Unterkünfte, Grafikerinnen und Webdesigner.",
+   "it": "Attività con sito proprio, associazioni, studi, strutture ricettive, grafici e web designer."
+  },
+  "job": {
+   "de": "Ein einheitliches Website-Symbol für Browser, Lesezeichen und Handy erstellen.",
+   "it": "Creare un’icona del sito uniforme per browser, preferiti e telefono."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo, ohne Internetverbindung und ohne Upload Ihres Logos.",
+   "it": "Acquisto unico, senza abbonamento, senza connessione e senza caricare il tuo logo."
+  },
+  "features": {
+   "de": [
+    "Quelle: eigenes Logo (PNG, JPG, WebP, SVG) oder Monogramm aus 1–3 Buchstaben mit Schrift, Farbe und Größe",
+    "Form Quadrat, abgerundet oder Kreis, Hintergrundfarbe oder durchsichtig, Innenabstand",
+    "Vorschau im Browser-Tab (hell und dunkel), auf dem Handy und in allen Größen",
+    "Prüfung von Bildgröße, Seitenverhältnis und Kontrast",
+    "ZIP mit favicon.ico (16/32/48), PNG 16 bis 512, maskable-Symbol, Manifest, Einbau-Code und Kurzanleitung"
+   ],
+   "it": [
+    "Origine: logo proprio (PNG, JPG, WebP, SVG) o monogramma da 1–3 lettere con carattere, colore e dimensione",
+    "Forma quadrata, arrotondata o cerchio, colore di sfondo o trasparente, margine interno",
+    "Anteprima nella scheda del browser (chiara e scura), sul telefono e in tutte le dimensioni",
+    "Controllo di dimensione dell’immagine, proporzioni e contrasto",
+    "ZIP con favicon.ico (16/32/48), PNG da 16 a 512, icona maskable, manifest, codice da inserire e guida rapida"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Trattoria Esempio), Beispiel-Übersicht und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (Trattoria Esempio inventata), riepilogo di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich IconaSito?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Wird mein Logo irgendwo hochgeladen?",
+     "a": "Nein. Alles wird auf Ihrem Computer berechnet; das Programm braucht keine Internetverbindung."
+    },
+    {
+     "q": "Ich habe kein Logo – geht es trotzdem?",
+     "a": "Ja. Mit dem Monogramm erstellen Sie ein Symbol aus ein bis drei Buchstaben in Ihren Farben."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo IconaSito?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il mio logo viene caricato da qualche parte?",
+     "a": "No. Tutto viene calcolato sul tuo computer; il programma non ha bisogno di internet."
+    },
+    {
+     "q": "Non ho un logo – funziona lo stesso?",
+     "a": "Sì. Con il monogramma crei un’icona da una a tre lettere nei tuoi colori."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Logo wählen oder Buchstaben tippen",
+    "Form und Farben einstellen",
+    "ZIP speichern und hochladen"
+   ],
+   "it": [
+    "Scegli il logo o scrivi le lettere",
+    "Imposta forma e colori",
+    "Salva lo ZIP e caricalo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "IconaSito · esempio",
+   "titel": {
+    "de": "Symbole für Trattoria Esempio",
+    "it": "Icone per Trattoria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "favicon.ico",
+      "it": "favicon.ico"
+     },
+     "neben": {
+      "de": "16 / 32 / 48 px",
+      "it": "16 / 32 / 48 px"
+     },
+     "chip": {
+      "de": "fertig",
+      "it": "pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "apple-touch-icon.png",
+      "it": "apple-touch-icon.png"
+     },
+     "neben": {
+      "de": "180 px",
+      "it": "180 px"
+     },
+     "chip": {
+      "de": "fertig",
+      "it": "pronto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Kontrast Schrift/Hintergrund",
+      "it": "Contrasto testo/sfondo"
+     },
+     "neben": {
+      "de": "4,83 : 1",
+      "it": "4,83 : 1"
+     },
+     "chip": {
+      "de": "ok",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Monogramm",
+     "it": "Monogramma"
+    },
+    "punkte": [
+     {
+      "de": "„TE“, abgerundet",
+      "it": "„TE“, arrotondato"
+     },
+     {
+      "de": "ZIP mit 10 Dateien",
+      "it": "ZIP con 10 file"
+     }
+    ]
+   }
+  },
+  "number": 123,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-20T06:55:24.324Z",
+  "fertigAm": "2026-12-20"
+ },
+ {
+  "slug": "misurechiare",
+  "brand": "MisureChiare",
+  "produktart": {
+   "de": "Aufmaß-Rechner für Handwerker",
+   "it": "Computo misure per artigiani"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von MisureChiare: Aufmaß mit Materialliste",
+   "it": "Anteprima di MisureChiare: computo con lista materiali"
+  },
+  "tagline": {
+   "de": "Vom Aufmaß zur Materialliste – mit Verschnitt und Gebinden.",
+   "it": "Dal rilievo alla lista materiali – con sfrido e confezioni."
+  },
+  "benefit": {
+   "de": "Sie tragen Räume und Maße ein. Das Programm rechnet Flächen, Längen und Stück, schlägt Verschnitt auf, rundet auf ganze Kartons oder Eimer und fasst gleiches Material zusammen.",
+   "it": "Inserisci locali e misure. Il programma calcola superfici, lunghezze e pezzi, aggiunge lo sfrido, arrotonda a scatole o secchi interi e raggruppa lo stesso materiale."
+  },
+  "headline": {
+   "de": "Reichen die Fliesen – oder fehlt am Ende ein Karton?",
+   "it": "Le piastrelle bastano – o alla fine manca una scatola?"
+  },
+  "intro": {
+   "de": "MisureChiare ist ein Programm für Ihren Computer. Je Position geben Sie Raum, Art der Menge, Maße, Abzüge für Türen und Fenster, Material, Verschnitt, Inhalt je Gebinde und optional Ihren Preis ein. Daraus entstehen Aufmaß, Materialliste und Summen.",
+   "it": "MisureChiare è un programma per il tuo computer. Per ogni voce inserisci locale, tipo di quantità, misure, detrazioni per porte e finestre, materiale, sfrido, contenuto per confezione e se vuoi il tuo prezzo. Ne nascono computo, lista materiali e totali."
+  },
+  "audience": {
+   "de": "Fliesenleger, Maler, Bodenleger, Trockenbauer, Elektriker und kleine Bauunternehmen.",
+   "it": "Piastrellisti, imbianchini, posatori, cartongessisti, elettricisti e piccole imprese edili."
+  },
+  "job": {
+   "de": "Mengen auf der Baustelle schnell ermitteln und Material vollständig bestellen.",
+   "it": "Calcolare rapidamente le quantità in cantiere e ordinare il materiale completo."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Eine Rechenhilfe – Maße und Mengen prüfen Sie selbst; kein verbindliches Angebot.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Uno strumento di calcolo – misure e quantità le verifichi tu; non è un preventivo vincolante."
+  },
+  "features": {
+   "de": [
+    "Positionen je Raum: Fläche (Länge × Breite), laufende Meter oder Stück, Anzahl gleicher Teile",
+    "Abzüge für Türen und Fenster, Verschnitt in Prozent mit eigenem Standardwert",
+    "Gebinde (Karton, Eimer, Stange) werden aufgerundet, optional Betrag mit Ihrem Preis",
+    "Übersicht mit Summen, Materialliste (gleiches Material zusammengefasst) und Mengen je Raum",
+    "Materialliste drucken oder als Text kopieren, Drucken/PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Voci per locale: superficie (lunghezza × larghezza), metri lineari o pezzi, quantità di parti uguali",
+    "Detrazioni per porte e finestre, sfrido in percentuale con valore standard tuo",
+    "Confezioni (scatola, secchio, barra) arrotondate per eccesso, importo facoltativo con il tuo prezzo",
+    "Riepilogo con totali, lista materiali (stesso materiale raggruppato) e quantità per locale",
+    "Stampa o copia come testo della lista materiali, stampa/PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Baustelle Casa Esempio, 9 Positionen), Beispiel-Aufmaß, Beispiel-Materialliste und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (cantiere Casa Esempio inventato, 9 voci), computo di esempio, lista materiali di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich MisureChiare?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Rechnet das Programm nach einer Abrechnungsnorm?",
+     "a": "Nein. Es rechnet die Maße so, wie Sie sie eingeben. Regeln für Abzüge oder Übermessungen legen Sie selbst fest."
+    },
+    {
+     "q": "Funktioniert es auf dem Tablet auf der Baustelle?",
+     "a": "Das Programm passt sich kleinen Bildschirmen an. Auf dem Tablet öffnen Sie die Programm-Datei im Browser; zum Übertragen nutzen Sie „Speichern (.json)“ und „Datei öffnen“."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo MisureChiare?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma calcola secondo una norma di misurazione?",
+     "a": "No. Calcola le misure come le inserisci. Le regole per detrazioni o vuoti per pieni le decidi tu."
+    },
+    {
+     "q": "Funziona sul tablet in cantiere?",
+     "a": "Il programma si adatta agli schermi piccoli. Sul tablet apri il file del programma nel browser; per trasferire i dati usi „Salva (.json)“ e „Apri file“."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Räume und Maße eintragen",
+    "Verschnitt und Gebinde ergänzen",
+    "Materialliste drucken oder kopieren"
+   ],
+   "it": [
+    "Inserisci locali e misure",
+    "Aggiungi sfrido e confezioni",
+    "Stampa o copia la lista materiali"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "MisureChiare · esempio",
+   "titel": {
+    "de": "Casa Esempio – Materialliste",
+    "it": "Casa Esempio – lista materiali"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Feinsteinzeug 60 × 60",
+      "it": "Gres porcellanato 60 × 60"
+     },
+     "neben": {
+      "de": "11,04 m²",
+      "it": "11,04 m²"
+     },
+     "chip": {
+      "de": "8 Kartons",
+      "it": "8 scatole"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Wandfliese 30 × 60",
+      "it": "Piastrella parete 30 × 60"
+     },
+     "neben": {
+      "de": "18,83 m²",
+      "it": "18,83 m²"
+     },
+     "chip": {
+      "de": "12 Kartons",
+      "it": "12 scatole"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Sockelleiste 8 cm",
+      "it": "Battiscopa 8 cm"
+     },
+     "neben": {
+      "de": "11,22 m",
+      "it": "11,22 m"
+     },
+     "chip": {
+      "de": "5 Stangen",
+      "it": "5 barre"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Bad",
+     "it": "Bagno"
+    },
+    "punkte": [
+     {
+      "de": "Boden 4,32 m²",
+      "it": "Pavimento 4,32 m²"
+     },
+     {
+      "de": "Wände 15,20 m² (abzgl. Tür)",
+      "it": "Pareti 15,20 m² (porta esclusa)"
+     }
+    ]
+   }
+  },
+  "number": 124,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-20T06:55:24.324Z",
+  "fertigAm": "2026-12-20"
  }
 ]
