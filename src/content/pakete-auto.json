@@ -22750,5 +22750,632 @@
   },
   "erstellt": "2026-12-20T06:55:24.324Z",
   "fertigAm": "2026-12-20"
+ },
+ {
+  "slug": "sostegnobando",
+  "brand": "SostegnoBando",
+  "produktart": {
+   "de": "Unterstützungsbriefe für Förderanträge",
+   "it": "Lettere di sostegno per i bandi"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb oder Verein",
+     "it": "per attività o associazione"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SostegnoBando: Liste der Unterstützer mit Status",
+   "it": "Anteprima di SostegnoBando: elenco dei sostenitori con stato"
+  },
+  "tagline": {
+   "de": "Unterstützungsschreiben anfragen und rechtzeitig sammeln.",
+   "it": "Chiedere e raccogliere in tempo le lettere di sostegno."
+  },
+  "benefit": {
+   "de": "Sie tragen ein, wer Ihr Projekt unterstützen soll. Das Programm erstellt je Unterstützer einen Brief-Entwurf und eine Anfrage-E-Mail und zeigt, welche Schreiben noch fehlen und welche Fristen drängen.",
+   "it": "Inserisci chi deve sostenere il tuo progetto. Il programma prepara per ogni sostenitore una bozza di lettera e un’e-mail di richiesta e mostra quali lettere mancano e quali scadenze incalzano."
+  },
+  "headline": {
+   "de": "Fehlt kurz vor der Abgabe noch der Brief der Gemeinde?",
+   "it": "A pochi giorni dalla scadenza manca ancora la lettera del Comune?"
+  },
+  "intro": {
+   "de": "SostegnoBando ist ein Programm für Ihren Computer. Sie erfassen Ihren Antrag und die Organisationen, die ihn mit einem Schreiben unterstützen sollen – mit Ansprechperson, Art des Schreibens, Beitrag, Status und Frist. Aus anpassbaren Vorlagen entstehen Brief-Entwürfe und Anfrage-E-Mails.",
+   "it": "SostegnoBando è un programma per il tuo computer. Inserisci la tua domanda e le organizzazioni che devono sostenerla con una lettera – con referente, tipo di lettera, contributo, stato e scadenza. Da modelli personalizzabili nascono bozze di lettere ed e-mail di richiesta."
+  },
+  "audience": {
+   "de": "Vereine, Genossenschaften, kleine Betriebe und Freiberufler, die Förderanträge oder Projektvorschläge einreichen.",
+   "it": "Associazioni, cooperative, piccole imprese e professionisti che presentano domande di finanziamento o proposte di progetto."
+  },
+  "job": {
+   "de": "Unterstützungs- und Absichtsschreiben vollständig und fristgerecht für den Antrag sammeln.",
+   "it": "Raccogliere complete e in tempo le lettere di sostegno e di intenti per la domanda."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Eine Organisationshilfe – ob Schreiben verlangt werden, regelt die jeweilige Ausschreibung; keine Rechts- oder Förderberatung.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Uno strumento organizzativo – se le lettere siano richieste lo stabilisce il bando; non è una consulenza legale o sui finanziamenti."
+  },
+  "features": {
+   "de": [
+    "Antrag mit Projekttitel, Förderprogramm, Abgabefrist und Ihren Kontaktdaten",
+    "Unterstützer mit Ansprechperson, Funktion, Ort, E-Mail, Art des Schreibens (Unterstützung, Absicht, Kooperation), Status, Frist und Beitrag",
+    "Übersicht mit Zählern, Fortschrittsbalken, überfälligen Fristen und Tagen bis zur Abgabe; Suche und Statusfilter",
+    "Brief-Entwurf je Unterstützer aus vier anpassbaren Vorlagen – offene Stellen markiert, drucken/PDF oder kopieren",
+    "Anfrage-E-Mail mit Entwurf kopieren oder im E-Mail-Programm öffnen; Liste drucken, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Domanda con titolo del progetto, bando, scadenza e i tuoi contatti",
+    "Sostenitori con referente, ruolo, luogo, e-mail, tipo di lettera (sostegno, intenti, collaborazione), stato, scadenza e contributo",
+    "Riepilogo con contatori, barra di avanzamento, scadenze superate e giorni alla consegna; ricerca e filtro per stato",
+    "Bozza di lettera per ogni sostenitore da quattro modelli personalizzabili – parti da completare evidenziate, stampa/PDF o copia",
+    "E-mail di richiesta con bozza da copiare o da aprire nel programma di posta; stampa elenco, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundener Verein Esempio, vier Unterstützer), Beispiel-Übersicht als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (associazione Esempio inventata, quattro sostenitori), riepilogo di esempio in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SostegnoBando?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Schreibt das Programm die Briefe für die Unterstützer?",
+     "a": "Es erstellt Entwürfe aus Ihren Angaben. Die unterstützende Organisation prüft, ändert und unterschreibt sie selbst."
+    },
+    {
+     "q": "Weiß das Programm, ob meine Ausschreibung solche Schreiben verlangt?",
+     "a": "Nein. Das steht in den Unterlagen der Ausschreibung. Das Programm hilft beim Organisieren."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SostegnoBando?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma scrive le lettere per i sostenitori?",
+     "a": "Prepara bozze dai tuoi dati. L’organizzazione che sostiene le controlla, le modifica e le firma."
+    },
+    {
+     "q": "Il programma sa se il mio bando richiede queste lettere?",
+     "a": "No. Lo trovi nei documenti del bando. Il programma aiuta a organizzarti."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Antrag und Unterstützer eintragen",
+    "Entwürfe und Anfragen verschicken",
+    "Eingang und Fristen verfolgen"
+   ],
+   "it": [
+    "Inserisci domanda e sostenitori",
+    "Invia bozze e richieste",
+    "Segui arrivi e scadenze"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SostegnoBando · esempio",
+   "titel": {
+    "de": "Verein Esempio – Unterstützer",
+    "it": "Associazione Esempio – sostenitori"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Mittelschule Esempio",
+      "it": "Scuola Media Esempio"
+     },
+     "neben": {
+      "de": "Kooperation",
+      "it": "Collaborazione"
+     },
+     "chip": {
+      "de": "erhalten",
+      "it": "ricevuta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Gemeinde Esempio",
+      "it": "Comune di Esempio"
+     },
+     "neben": {
+      "de": "bis 12.02.",
+      "it": "entro 12/02"
+     },
+     "chip": {
+      "de": "angefragt",
+      "it": "richiesta"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Keramikwerkstatt Esempio",
+      "it": "Bottega Ceramiche Esempio"
+     },
+     "neben": {
+      "de": "bis 20.01.",
+      "it": "entro 20/01"
+     },
+     "chip": {
+      "de": "Brief fehlt",
+      "it": "manca lettera"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Abgabe in 64 Tagen",
+     "it": "Scadenza tra 64 giorni"
+    },
+    "punkte": [
+     {
+      "de": "1 von 4 Schreiben erhalten",
+      "it": "1 lettera su 4 ricevuta"
+     },
+     {
+      "de": "Entwurf für die Gemeinde bereit",
+      "it": "Bozza per il Comune pronta"
+     }
+    ]
+   }
+  },
+  "number": 125,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-24T12:43:56.380Z",
+  "fertigAm": "2026-12-24"
+ },
+ {
+  "slug": "menugruppo",
+  "brand": "MenuGruppo",
+  "produktart": {
+   "de": "Menüauswahl für Gruppen und Feiern",
+   "it": "Scelta del menù per gruppi e feste"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von MenuGruppo: Küchenliste mit Stückzahlen je Gericht",
+   "it": "Anteprima di MenuGruppo: lista cucina con quantità per piatto"
+  },
+  "tagline": {
+   "de": "Wer isst was? Menüwahl sammeln, Küchenliste drucken.",
+   "it": "Chi mangia cosa? Scelte raccolte, lista cucina pronta."
+  },
+  "benefit": {
+   "de": "Sie legen das Menü mit wählbaren Gerichten an und tragen die Wahl jedes Gastes ein. Das Programm zählt die Gerichte für die Küche, sammelt Unverträglichkeiten, ordnet nach Tischen und druckt Platzkarten.",
+   "it": "Imposti il menù con i piatti a scelta e inserisci la scelta di ogni ospite. Il programma conta i piatti per la cucina, raccoglie le intolleranze, ordina per tavolo e stampa i segnaposto."
+  },
+  "headline": {
+   "de": "Taufe mit 40 Gästen – und die Auswahl steht auf fünf Zetteln?",
+   "it": "Battesimo con 40 ospiti – e le scelte sono su cinque foglietti?"
+  },
+  "intro": {
+   "de": "MenuGruppo ist ein Programm für Ihren Computer. Für jede Feier legen Sie Gänge und Gerichte mit Allergen-Hinweis an, erfassen die Gäste mit Tisch und Auswahl und erhalten Küchenliste, Tischliste, Platzkarten und einen Auswahl-Text, den Sie der Gruppe schicken.",
+   "it": "MenuGruppo è un programma per il tuo computer. Per ogni festa imposti portate e piatti con nota sugli allergeni, inserisci gli ospiti con tavolo e scelta e ottieni lista cucina, lista per tavolo, segnaposto e un testo di scelta da mandare al gruppo."
+  },
+  "audience": {
+   "de": "Restaurants, Trattorien, Agriturismi, Caterer und Festsäle, die Gruppen, Feiern und Firmenessen bewirten.",
+   "it": "Ristoranti, trattorie, agriturismi, catering e sale ricevimenti che servono gruppi, feste e cene aziendali."
+  },
+  "job": {
+   "de": "Die Menüwahl einer Gruppe geordnet erfassen und der Küche klare Stückzahlen geben.",
+   "it": "Raccogliere in ordine le scelte di un gruppo e dare alla cucina quantità chiare."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Eine Organisationshilfe – Allergen-Angaben tragen Sie selbst ein und prüfen sie; ersetzt nicht die Pflicht-Information für Gäste.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Uno strumento organizzativo – gli allergeni li inserisci e verifichi tu; non sostituisce l’informazione obbligatoria per gli ospiti."
+  },
+  "features": {
+   "de": [
+    "Anlass mit Datum, Uhrzeit, Ansprechperson, Auswahlfrist und Preis für Erwachsene und Kinder",
+    "Beliebig viele Gänge und Gerichte mit Allergen-Hinweis; ein Gericht pro Gang gilt automatisch für alle",
+    "Gäste mit Tisch, Kind, Wahl je Gang und Hinweis; mehrere Namen auf einmal einfügen",
+    "Küchenliste mit Stückzahlen je Gericht und allen Hinweisen, Tischliste und Platzkarten (A4) zum Drucken",
+    "Auswahl-Text für die Gruppe zum Kopieren, Zähler mit Summe, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Evento con data, ora, referente, termine per la scelta e prezzo per adulti e bambini",
+    "Portate e piatti a piacere con nota sugli allergeni; un solo piatto per portata vale automaticamente per tutti",
+    "Ospiti con tavolo, bambino, scelta per portata e nota; più nomi inseriti in una volta",
+    "Lista cucina con quantità per piatto e tutte le note, lista per tavolo e segnaposto (A4) da stampare",
+    "Testo di scelta da copiare per il gruppo, contatori con totale, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Taufe in der Trattoria Esempio, 8 Gäste), Beispiel-Küchenliste als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (battesimo inventato alla Trattoria Esempio, 8 ospiti), lista cucina di esempio in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich MenuGruppo?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Können die Gäste selbst online wählen?",
+     "a": "Nein. Sie schicken den Auswahl-Text an die Ansprechperson der Gruppe und tragen die Antworten im Programm ein. So bleiben alle Daten bei Ihnen."
+    },
+    {
+     "q": "Ersetzt die Allergen-Spalte die Allergen-Information?",
+     "a": "Nein. Sie ist eine Arbeitshilfe für Küche und Service; die vorgeschriebene Information für Gäste bleibt Ihre Aufgabe."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo MenuGruppo?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Gli ospiti possono scegliere online da soli?",
+     "a": "No. Mandi il testo di scelta al referente del gruppo e inserisci le risposte nel programma. Così tutti i dati restano a te."
+    },
+    {
+     "q": "La colonna allergeni sostituisce l’informazione sugli allergeni?",
+     "a": "No. È un aiuto per cucina e sala; l’informazione obbligatoria per gli ospiti resta a tuo carico."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Menü mit Gerichten anlegen",
+    "Gäste und Auswahl eintragen",
+    "Küchenliste und Platzkarten drucken"
+   ],
+   "it": [
+    "Imposta il menù con i piatti",
+    "Inserisci ospiti e scelte",
+    "Stampa lista cucina e segnaposto"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "MenuGruppo · esempio",
+   "titel": {
+    "de": "Taufe Familie Esempio – Küchenliste",
+    "it": "Battesimo famiglia Esempio – lista cucina"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Schwertfisch-Röllchen",
+      "it": "Involtini di pesce spada"
+     },
+     "neben": {
+      "de": "Hauptgang",
+      "it": "Secondo"
+     },
+     "chip": {
+      "de": "2 ×",
+      "it": "2 ×"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Kalbsbraten mit Kartoffeln",
+      "it": "Arrosto di vitello con patate"
+     },
+     "neben": {
+      "de": "Hauptgang",
+      "it": "Secondo"
+     },
+     "chip": {
+      "de": "3 ×",
+      "it": "3 ×"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Noch nicht gewählt",
+      "it": "Ancora da scegliere"
+     },
+     "neben": {
+      "de": "Hauptgang",
+      "it": "Secondo"
+     },
+     "chip": {
+      "de": "2 offen",
+      "it": "2 aperte"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Lucia Prova, Tisch 2",
+      "it": "Lucia Prova, tavolo 2"
+     },
+     "neben": {
+      "de": "Hinweis",
+      "it": "Nota"
+     },
+     "chip": {
+      "de": "keine Nüsse",
+      "it": "niente frutta a guscio"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "8 Gäste · 3 Tische",
+     "it": "8 ospiti · 3 tavoli"
+    },
+    "punkte": [
+     {
+      "de": "6 Erwachsene, 2 Kinder",
+      "it": "6 adulti, 2 bambini"
+     },
+     {
+      "de": "Platzkarten bereit zum Druck",
+      "it": "Segnaposto pronti per la stampa"
+     }
+    ]
+   }
+  },
+  "number": 126,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-24T12:43:56.380Z",
+  "fertigAm": "2026-12-24"
+ },
+ {
+  "slug": "anteprimalink",
+  "brand": "AnteprimaLink",
+  "produktart": {
+   "de": "Link-Vorschau-Planer für Social Media",
+   "it": "Anteprima dei link per social e chat"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von AnteprimaLink: Link-Karte mit Bild, Titel und Beschreibung",
+   "it": "Anteprima di AnteprimaLink: scheda del link con immagine, titolo e descrizione"
+  },
+  "tagline": {
+   "de": "Bild, Titel und Code für geteilte Links planen.",
+   "it": "Immagine, titolo e codice per i link condivisi."
+  },
+  "benefit": {
+   "de": "Sie geben je Seite Titel, Beschreibung und ein Bild an. Das Programm schneidet das Bild auf 1200 × 630 Pixel zu, zeigt eine vereinfachte Vorschau, prüft Längen und Bildgröße und erstellt den Code für Ihre Website.",
+   "it": "Per ogni pagina inserisci titolo, descrizione e un’immagine. Il programma ritaglia l’immagine a 1200 × 630 pixel, mostra un’anteprima semplificata, controlla lunghezze e dimensioni e crea il codice per il tuo sito."
+  },
+  "headline": {
+   "de": "Wird Ihr Link im Chat ohne Bild und mit falschem Titel angezeigt?",
+   "it": "Il tuo link in chat appare senza immagine e con il titolo sbagliato?"
+  },
+  "intro": {
+   "de": "AnteprimaLink ist ein Programm für Ihren Computer. Sie planen für mehrere Seiten die Angaben, die beim Teilen eines Links gezeigt werden (Open Graph): Titel, Beschreibung, Name der Website, Sprache und Vorschaubild. Ergebnis: das zugeschnittene Bild als JPG und der fertige Code zum Einfügen.",
+   "it": "AnteprimaLink è un programma per il tuo computer. Pianifichi per più pagine i dati mostrati quando si condivide un link (Open Graph): titolo, descrizione, nome del sito, lingua e immagine di anteprima. Risultato: l’immagine ritagliata in JPG e il codice pronto da inserire."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Freiberufler und Vereine mit eigener Website sowie Webdesigner, die Seiten für Kunden pflegen.",
+   "it": "Piccole imprese, professionisti e associazioni con un proprio sito e web designer che curano siti per clienti."
+  },
+  "job": {
+   "de": "Links zur eigenen Website beim Teilen mit passendem Bild und Text erscheinen lassen.",
+   "it": "Far apparire i link al proprio sito con immagine e testo giusti quando vengono condivisi."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Bilder werden nicht hochgeladen. Wie Plattformen Vorschauen zeigen, entscheiden sie selbst; die Vorschau im Programm ist vereinfacht.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Le immagini non vengono caricate. Come le piattaforme mostrano le anteprime lo decidono loro; l’anteprima nel programma è semplificata."
+  },
+  "features": {
+   "de": [
+    "Mehrere Seiten je Datei: Adresse, Titel und Beschreibung mit Zeichenzähler, Name der Website, Art und Sprache",
+    "Vorschaubild wählen oder hineinziehen, Zuschnitt auf 1200 × 630 mit Vergrößerung und Ausschnitt, Export als JPG ohne Metadaten",
+    "Vereinfachte, markenneutrale Vorschau als Messenger-, Netzwerk- und Kompakt-Karte",
+    "Prüfung von Adresse, Titel- und Beschreibungslänge, Bildgröße, Dateigröße und Alt-Text",
+    "Open-Graph-Code (og:*, twitter:card) zum Kopieren, Code aller Seiten als Textdatei, Drucken/PDF, Speichern und Laden"
+   ],
+   "it": [
+    "Più pagine per file: indirizzo, titolo e descrizione con conteggio caratteri, nome del sito, tipo e lingua",
+    "Scegli o trascina l’immagine, ritaglio a 1200 × 630 con ingrandimento e inquadratura, esportazione in JPG senza metadati",
+    "Anteprima semplificata e neutra come scheda di messaggistica, social network e compatta",
+    "Controllo di indirizzo, lunghezza di titolo e descrizione, dimensioni, peso del file e testo alternativo",
+    "Codice Open Graph (og:*, twitter:card) da copiare, codice di tutte le pagine come file di testo, stampa/PDF, salvataggio e apertura"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Trattoria Esempio mit gezeichneter Illustration), Beispiel-Übersicht als PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e in ZIP per Mac, in italiano e tedesco, con esempio (Trattoria Esempio inventata con illustrazione disegnata), riepilogo di esempio in PDF e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich AnteprimaLink?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Ändert das Programm meine Website?",
+     "a": "Nein. Es erstellt Bild und Code. Beides bauen Sie selbst ein oder geben es an Ihre Webagentur weiter."
+    },
+    {
+     "q": "Sieht die Vorschau überall genau so aus?",
+     "a": "Nein. Jede Plattform gestaltet Vorschauen etwas anders und speichert sie zwischen. Das Programm zeigt eine vereinfachte, markenneutrale Darstellung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo AnteprimaLink?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma modifica il mio sito?",
+     "a": "No. Crea immagine e codice. Li inserisci tu o li passi alla tua web agency."
+    },
+    {
+     "q": "L’anteprima appare ovunque così?",
+     "a": "No. Ogni piattaforma disegna l’anteprima in modo un po’ diverso e la conserva in memoria. Il programma mostra una rappresentazione semplificata e neutra."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Seite, Titel und Beschreibung eintragen",
+    "Bild wählen und zuschneiden",
+    "Bild speichern und Code einfügen"
+   ],
+   "it": [
+    "Inserisci pagina, titolo e descrizione",
+    "Scegli e ritaglia l’immagine",
+    "Salva l’immagine e inserisci il codice"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "trattoria-esempio.it",
+   "titel": {
+    "de": "Mittagskarte der Trattoria Esempio",
+    "it": "Il menù del pranzo della Trattoria Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Titel",
+      "it": "Titolo"
+     },
+     "neben": {
+      "de": "34 Zeichen",
+      "it": "34 caratteri"
+     },
+     "chip": {
+      "de": "passt",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Beschreibung",
+      "it": "Descrizione"
+     },
+     "neben": {
+      "de": "126 Zeichen",
+      "it": "126 caratteri"
+     },
+     "chip": {
+      "de": "passt",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Bild 1200 × 630",
+      "it": "Immagine 1200 × 630"
+     },
+     "neben": "34 KB",
+     "chip": {
+      "de": "bereit",
+      "it": "pronta"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Startseite",
+      "it": "Home"
+     },
+     "neben": {
+      "de": "ohne Bild",
+      "it": "senza immagine"
+     },
+     "chip": {
+      "de": "fehlt",
+      "it": "manca"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Code für den Kopfbereich",
+     "it": "Codice per l’intestazione"
+    },
+    "punkte": [
+     {
+      "de": "og:title, og:description, og:image",
+      "it": "og:title, og:description, og:image"
+     },
+     {
+      "de": "Bild als JPG gespeichert",
+      "it": "Immagine salvata in JPG"
+     }
+    ]
+   }
+  },
+  "number": 127,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Windows: Setup-Datei – Doppelklick, Sprache wählen, fertig, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Windows: file di installazione – doppio clic, scegli la lingua, fatto, con guida rapida illustrata; per Mac in ZIP. Italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-24T12:43:56.380Z",
+  "fertigAm": "2026-12-24"
  }
 ]
