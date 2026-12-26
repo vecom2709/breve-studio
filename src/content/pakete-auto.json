@@ -23377,5 +23377,620 @@
   },
   "erstellt": "2026-12-24T12:43:56.380Z",
   "fertigAm": "2026-12-24"
+ },
+ {
+  "slug": "avanzamentochiaro",
+  "brand": "AvanzamentoChiaro",
+  "produktart": {
+   "de": "Fortschritts-Abrechnung für Aufträge",
+   "it": "Stati di avanzamento lavori (SAL)"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von AvanzamentoChiaro: Positionen mit Fortschritt in Prozent und Betrag des Abschnitts",
+   "it": "Anteprima di AvanzamentoChiaro: voci con avanzamento in percentuale e importo dello stato"
+  },
+  "tagline": {
+   "de": "Ausgeführte Mengen je Abschnitt erfassen und abrechnen.",
+   "it": "Quantità eseguite per ogni stato, conteggiate in ordine."
+  },
+  "benefit": {
+   "de": "Sie tragen die Positionen des Auftrags einmal ein und erfassen danach je Abschnitt die ausgeführten Mengen. Das Programm rechnet Fortschritt, Betrag des Abschnitts, Abschlag und Einbehalt nach Ihren Prozentsätzen.",
+   "it": "Inserisci una volta le voci del contratto e poi, per ogni stato, le quantità eseguite. Il programma calcola avanzamento, importo dello stato, ribasso e ritenuta secondo le tue percentuali."
+  },
+  "headline": {
+   "de": "Rechnen Sie den Baufortschritt noch mit Zettel und Taschenrechner ab?",
+   "it": "Calcoli ancora gli stati di avanzamento a mano?"
+  },
+  "intro": {
+   "de": "AvanzamentoChiaro ist ein Programm für Ihren Computer. Es hält für einen Auftrag die Positionen mit Menge und Einheitspreis fest und führt die Abschnitte der Fortschritts-Abrechnung (SAL) nacheinander. Jede Zusammenfassung lässt sich drucken oder als PDF speichern.",
+   "it": "AvanzamentoChiaro è un programma per il tuo computer. Per un appalto tiene le voci con quantità e prezzo unitario e gestisce uno dopo l’altro gli stati di avanzamento lavori (SAL). Ogni riepilogo si stampa o si salva in PDF."
+  },
+  "audience": {
+   "de": "Handwerks- und Baubetriebe, die öffentliche oder private Aufträge in Abschnitten abrechnen.",
+   "it": "Imprese edili e artigiane che contabilizzano appalti pubblici o privati per stati di avanzamento."
+  },
+  "job": {
+   "de": "Den Stand eines Auftrags nachvollziehbar abrechnen, ohne Rechenfehler zwischen den Abschnitten.",
+   "it": "Contabilizzare l’avanzamento di un appalto in modo chiaro, senza errori tra uno stato e l’altro."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Prozentsätze bestimmen Sie selbst nach Ihrem Vertrag; das Programm ersetzt nicht die Prüfung durch Bauleitung oder Fachleute.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Le percentuali le decidi tu in base al tuo contratto; il programma non sostituisce la verifica della direzione lavori o di professionisti."
+  },
+  "features": {
+   "de": [
+    "Positionen mit Nummer, Beschreibung, Einheit, Vertragsmenge, Einheitspreis und Kennzeichen „ohne Abschlag“ (z. B. Sicherheitskosten)",
+    "Beliebig viele Abschnitte (SAL) mit Datum, Notiz und der im Zeitraum ausgeführten Menge je Position",
+    "Je Position bisher, dieser Abschnitt, gesamt und Fortschritt in Prozent, Warnung bei überschrittener Vertragsmenge",
+    "Abschlag und Einbehalt nach Ihren Prozentsätzen: Betrag, Netto, Einbehalt und Betrag des Abschnitts",
+    "Übersicht aller Abschnitte mit Summen, Drucken/PDF, Speichern und Laden je Auftrag als Datei"
+   ],
+   "it": [
+    "Voci con numero, descrizione, unità, quantità contrattuale, prezzo unitario e indicazione „non soggetta a ribasso“ (es. oneri della sicurezza)",
+    "Stati (SAL) quanti vuoi con data, nota e quantità eseguita nel periodo per ogni voce",
+    "Per ogni voce precedente, questo stato, totale e avanzamento in percentuale, avviso se si supera la quantità contrattuale",
+    "Ribasso e ritenuta con le tue percentuali: importo, netto, ritenuta e importo dello stato",
+    "Panoramica di tutti gli stati con totali, stampa/PDF, salvataggio e apertura di un file per appalto"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispielauftrag und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con appalto di esempio inventato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich AvanzamentoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Ersetzt das Programm die offizielle Baubuchhaltung?",
+     "a": "Nein. Es ist eine Rechen- und Übersichtshilfe. Welche Unterlagen Ihr Auftraggeber verlangt, regelt Ihr Vertrag."
+    },
+    {
+     "q": "Kann ich mehrere Aufträge führen?",
+     "a": "Ja, je Auftrag eine Datei. Sie speichern und öffnen die Dateien im Programm."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo AvanzamentoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Sostituisce la contabilità lavori ufficiale?",
+     "a": "No. È un aiuto per calcoli e panoramica. Quali documenti chiede il committente lo stabilisce il tuo contratto."
+    },
+    {
+     "q": "Posso gestire più appalti?",
+     "a": "Sì, un file per ogni appalto. Li salvi e li apri dal programma."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Positionen des Auftrags eintragen",
+    "Je Abschnitt die ausgeführten Mengen erfassen",
+    "Zusammenfassung drucken"
+   ],
+   "it": [
+    "Inserisci le voci dell’appalto",
+    "Per ogni stato inserisci le quantità eseguite",
+    "Stampa il riepilogo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "impresa-esempio.it/sal",
+   "titel": {
+    "de": "SAL 2 · Schule Esempio",
+    "it": "SAL 2 · Scuola Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Putz Innenwände",
+      "it": "Intonaco pareti interne"
+     },
+     "neben": {
+      "de": "100 %",
+      "it": "100 %"
+     },
+     "chip": {
+      "de": "fertig",
+      "it": "finito"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Bodenfliesen",
+      "it": "Pavimento in piastrelle"
+     },
+     "neben": {
+      "de": "60 %",
+      "it": "60 %"
+     },
+     "chip": {
+      "de": "läuft",
+      "it": "in corso"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Fenster",
+      "it": "Infissi"
+     },
+     "neben": {
+      "de": "0 %",
+      "it": "0 %"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "da fare"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Betrag Abschnitt",
+      "it": "Importo dello stato"
+     },
+     "neben": {
+      "de": "Beispiel",
+      "it": "Esempio"
+     },
+     "chip": {
+      "de": "berechnet",
+      "it": "calcolato"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Fortschritt gesamt",
+     "it": "Avanzamento totale"
+    },
+    "punkte": [
+     {
+      "de": "Abschlag und Einbehalt nach Vertrag",
+      "it": "Ribasso e ritenuta da contratto"
+     },
+     {
+      "de": "Zusammenfassung als PDF",
+      "it": "Riepilogo in PDF"
+     }
+    ]
+   }
+  },
+  "number": 128,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Programm für Windows (Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF. Rechenhilfe; ersetzt nicht die vorgeschriebene Bauabrechnung und keine Prüfung durch Bauleitung oder Fachleute.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Programma per Windows (file di installazione: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata) e in ZIP per Mac, in italiano e tedesco, con esempio inventato e PDF di esempio. Strumento di calcolo; non sostituisce la contabilità lavori prevista né la verifica della direzione lavori o di professionisti."
+  },
+  "erstellt": "2026-12-26T10:20:15.333Z",
+  "fertigAm": "2026-12-26"
+ },
+ {
+  "slug": "spedizionichiare",
+  "brand": "SpedizioniChiare",
+  "produktart": {
+   "de": "Versandliste mit Packzettel",
+   "it": "Registro spedizioni con distinta"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SpedizioniChiare: Liste der Sendungen mit Status",
+   "it": "Anteprima di SpedizioniChiare: elenco delle spedizioni con stato"
+  },
+  "tagline": {
+   "de": "Pakete an Kunden im Blick – vom Packen bis zur Zustellung.",
+   "it": "I pacchi ai clienti in ordine, dall’imballo alla consegna."
+  },
+  "benefit": {
+   "de": "Sie erfassen jede Sendung mit Empfänger, Inhalt, Versanddienst und Sendungsnummer. Das Programm zeigt, was noch gepackt oder unterwegs ist, und druckt Packzettel und Adressetiketten.",
+   "it": "Registri ogni spedizione con destinatario, contenuto, corriere e numero di tracciamento. Il programma mostra cosa è da imballare o in viaggio e stampa distinte e etichette indirizzo."
+  },
+  "headline": {
+   "de": "Wissen Sie auf Anhieb, welches Paket noch unterwegs ist?",
+   "it": "Sai subito quale pacco è ancora in viaggio?"
+  },
+  "intro": {
+   "de": "SpedizioniChiare ist ein Programm für Ihren Computer, gedacht für kleine Läden und Hersteller, die Aufträge per Telefon, Messenger oder E-Mail annehmen und selbst verschicken.",
+   "it": "SpedizioniChiare è un programma per il tuo computer, pensato per piccoli negozi e produttori che ricevono ordini per telefono, messaggio o e-mail e spediscono da soli."
+  },
+  "audience": {
+   "de": "Kleine Läden, Manufakturen und Direktvermarkter, die Ware an Kunden verschicken.",
+   "it": "Piccoli negozi, laboratori e produttori che spediscono merce ai clienti."
+  },
+  "job": {
+   "de": "Den Überblick über ausgehende Sendungen behalten und Pakete ordentlich beschriften.",
+   "it": "Tenere traccia delle spedizioni in uscita ed etichettare i pacchi in ordine."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo, ohne Internet und ohne Anbindung an Versanddienste. Die Daten Ihrer Kunden bleiben auf Ihrem Gerät.",
+   "it": "Acquisto unico, senza abbonamento, senza internet e senza collegamento ai corrieri. I dati dei tuoi clienti restano sul tuo dispositivo."
+  },
+  "features": {
+   "de": [
+    "Sendungen mit Datum, Bestellzeichen, Empfänger, Adresse, Land, Inhalt (Artikel × Menge), Gewicht, Versanddienst, Sendungsnummer und Kosten",
+    "Status zu packen → gepackt → unterwegs → zugestellt (oder Problem), mit einem Klick weiterschalten; Suche und Filter nach Status und Versanddienst",
+    "Packzettel (je Sendung eine A4-Seite mit Abhak-Kästchen) und Adressetiketten (8 je A4) für ausgewählte Sendungen",
+    "Versandkosten je Monat und Versanddienst",
+    "Liste drucken/PDF, Export als CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Spedizioni con data, riferimento ordine, destinatario, indirizzo, paese, contenuto (articolo × quantità), peso, corriere, numero di tracciamento e costo",
+    "Stato da imballare → imballato → in viaggio → consegnato (o problema), avanzamento con un clic; ricerca e filtri per stato e corriere",
+    "Distinte (una pagina A4 per spedizione con caselle da spuntare) ed etichette indirizzo (8 per A4) per le spedizioni selezionate",
+    "Costi di spedizione per mese e corriere",
+    "Stampa elenco/PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenen Beispielsendungen und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con spedizioni di esempio inventate e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SpedizioniChiare?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Ist das Programm mit Versanddiensten verbunden?",
+     "a": "Nein. Die Sendungsnummer tragen Sie selbst ein; die Verfolgung erfolgt weiterhin beim jeweiligen Versanddienst."
+    },
+    {
+     "q": "Ist der Packzettel ein offizielles Begleitdokument?",
+     "a": "Nein. Er ist eine Inhaltsliste für Kunde und Lager. Steuerliche oder rechtliche Begleitpapiere erstellen Sie wie bisher."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SpedizioniChiare?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma è collegato ai corrieri?",
+     "a": "No. Il numero di tracciamento lo inserisci tu; il tracciamento resta sul sito del corriere."
+    },
+    {
+     "q": "La distinta è un documento di trasporto ufficiale?",
+     "a": "No. È un elenco del contenuto per cliente e magazzino. I documenti fiscali o di legge li prepari come sempre."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Sendung mit Empfänger und Inhalt anlegen",
+    "Packzettel und Etikett drucken",
+    "Status bis zur Zustellung nachführen"
+   ],
+   "it": [
+    "Crea la spedizione con destinatario e contenuto",
+    "Stampa distinta ed etichetta",
+    "Aggiorna lo stato fino alla consegna"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "bottega-esempio.it/spedizioni",
+   "titel": {
+    "de": "Sendungen · Bottega Esempio",
+    "it": "Spedizioni · Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Anna Esempio, Bozen",
+      "it": "Anna Esempio, Bolzano"
+     },
+     "neben": {
+      "de": "2 Gläser Pesto",
+      "it": "2 vasetti di pesto"
+     },
+     "chip": {
+      "de": "zu packen",
+      "it": "da imballare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Marco Prova, Köln",
+      "it": "Marco Prova, Colonia"
+     },
+     "neben": {
+      "de": "Olivenöl 3 l",
+      "it": "Olio 3 l"
+     },
+     "chip": {
+      "de": "unterwegs",
+      "it": "in viaggio"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Lucia Demo, Palermo",
+      "it": "Lucia Demo, Palermo"
+     },
+     "neben": {
+      "de": "Geschenkkorb",
+      "it": "Cesto regalo"
+     },
+     "chip": {
+      "de": "zugestellt",
+      "it": "consegnato"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Packzettel",
+     "it": "Distinta"
+    },
+    "punkte": [
+     {
+      "de": "Inhalt mit Stückzahl",
+      "it": "Contenuto con quantità"
+     },
+     {
+      "de": "Adressetikett",
+      "it": "Etichetta indirizzo"
+     }
+    ]
+   }
+  },
+  "number": 129,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Programm für Windows (Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF. Keine Verbindung zu Versanddiensten; der Packzettel ist kein Steuer-, Transport- oder Zolldokument.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Programma per Windows (file di installazione: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata) e in ZIP per Mac, in italiano e tedesco, con esempio inventato e PDF di esempio. Nessun collegamento ai corrieri; la distinta non è un documento fiscale, di trasporto o doganale."
+  },
+  "erstellt": "2026-12-26T10:20:15.334Z",
+  "fertigAm": "2026-12-26"
+ },
+ {
+  "slug": "mazzochiaro",
+  "brand": "MazzoChiaro",
+  "produktart": {
+   "de": "Schlüsselbuch für Vermieter und Betriebe",
+   "it": "Registro chiavi per host e attività"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 25,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von MazzoChiaro: Schlüssel mit Ausgabe und Rückgabe",
+   "it": "Anteprima di MazzoChiaro: chiavi con consegna e restituzione"
+  },
+  "tagline": {
+   "de": "Wer hat welchen Schlüssel? Ausgabe und Rückgabe im Blick.",
+   "it": "Chi ha quale chiave? Consegne e rientri sotto controllo."
+  },
+  "benefit": {
+   "de": "Sie legen Ihre Schlüssel mit Kennzeichen und Anzahl der Exemplare an und tragen jede Ausgabe mit Person und Rückgabetermin ein. Das Programm zeigt, wo jedes Exemplar ist und was überfällig ist, und druckt Quittungen.",
+   "it": "Inserisci le chiavi con codice e numero di copie e registri ogni consegna con persona e data di restituzione. Il programma mostra dove si trova ogni copia, cosa è in ritardo e stampa le ricevute di consegna."
+  },
+  "headline": {
+   "de": "Fehlt schon wieder ein Schlüssel und niemand weiß, wer ihn hat?",
+   "it": "Manca di nuovo una chiave e nessuno sa chi ce l’ha?"
+  },
+  "intro": {
+   "de": "MazzoChiaro ist ein Programm für Ihren Computer. Es führt ein Schlüsselbuch für Ferienwohnungen, Büros, Läden oder Vereinsräume: Schlüssel, Exemplare, Ausgaben und Rückgaben.",
+   "it": "MazzoChiaro è un programma per il tuo computer. Tiene un registro chiavi per case vacanza, uffici, negozi o sedi di associazioni: chiavi, copie, consegne e restituzioni."
+  },
+  "audience": {
+   "de": "Vermieter von Ferienwohnungen, kleine Hotels, Büros, Läden und Vereine.",
+   "it": "Host di case vacanza, piccoli hotel, uffici, negozi e associazioni."
+  },
+  "job": {
+   "de": "Jederzeit wissen, wo welcher Schlüssel ist, und Rückgaben nicht vergessen.",
+   "it": "Sapere sempre dove si trova ogni chiave e non dimenticare le restituzioni."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Namen und Daten bleiben auf Ihrem Gerät. Die Schlüssel-Kennzeichen sind bewusst neutral, ohne Adresse am Anhänger.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Nomi e dati restano sul tuo dispositivo. I codici delle chiavi sono volutamente neutri, senza indirizzo sul portachiavi."
+  },
+  "features": {
+   "de": [
+    "Schlüssel mit neutralem Kennzeichen, Objekt, Raum/Tür, Anzahl Exemplare und Notiz",
+    "Ausgabe an eine Person mit Datum, Rückgabetermin (Vorschlag nach üblicher Leihdauer), Anzahl und Notiz – prüft die verfügbaren Exemplare",
+    "Übersicht verfügbar, ausgegeben, überfällig und verloren; Rückgabe oder Verlust mit einem Klick",
+    "Ausgabe-Quittung (A4) mit Unterschriftsfeldern zum Drucken",
+    "Verlauf je Schlüssel mit Suche, Übersicht drucken/PDF, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Chiavi con codice neutro, immobile, locale/porta, numero di copie e nota",
+    "Consegna a una persona con data, restituzione prevista (proposta secondo la durata abituale), quantità e nota – controlla le copie disponibili",
+    "Panoramica disponibili, consegnate, in ritardo e perse; restituzione o smarrimento con un clic",
+    "Ricevuta di consegna (A4) con spazi per la firma da stampare",
+    "Storico per chiave con ricerca, stampa della panoramica/PDF, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich MazzoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Brauche ich dafür Internet?",
+     "a": "Nein. Das Programm läuft offline, die Daten bleiben auf Ihrem Gerät."
+    },
+    {
+     "q": "Kann ich die Quittung unterschreiben lassen?",
+     "a": "Ja. Die Quittung hat Felder für beide Unterschriften und lässt sich drucken."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo MazzoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Serve internet?",
+     "a": "No. Il programma funziona offline, i dati restano sul tuo dispositivo."
+    },
+    {
+     "q": "Posso far firmare la ricevuta?",
+     "a": "Sì. La ricevuta ha gli spazi per entrambe le firme e si stampa."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Schlüssel und Exemplare anlegen",
+    "Ausgabe eintragen und Quittung drucken",
+    "Rückgabe mit einem Klick vermerken"
+   ],
+   "it": [
+    "Inserisci chiavi e copie",
+    "Registra la consegna e stampa la ricevuta",
+    "Segna la restituzione con un clic"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "casa-esempio.it/chiavi",
+   "titel": {
+    "de": "Schlüssel · Casa Esempio",
+    "it": "Chiavi · Casa Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "K01 Eingang",
+      "it": "K01 Ingresso"
+     },
+     "neben": {
+      "de": "2 von 3 da",
+      "it": "2 su 3 presenti"
+     },
+     "chip": {
+      "de": "verfügbar",
+      "it": "disponibile"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "K02 Keller",
+      "it": "K02 Cantina"
+     },
+     "neben": {
+      "de": "bei Elektriker Esempio",
+      "it": "all’elettricista Esempio"
+     },
+     "chip": {
+      "de": "überfällig",
+      "it": "in ritardo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "K03 Briefkasten",
+      "it": "K03 Cassetta posta"
+     },
+     "neben": {
+      "de": "bis 30.4.",
+      "it": "fino al 30/4"
+     },
+     "chip": {
+      "de": "ausgegeben",
+      "it": "consegnata"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Ausgabe-Quittung",
+     "it": "Ricevuta di consegna"
+    },
+    "punkte": [
+     {
+      "de": "Mit Unterschriftsfeldern",
+      "it": "Con spazi per la firma"
+     },
+     {
+      "de": "Rückgabe mit einem Klick",
+      "it": "Restituzione con un clic"
+     }
+    ]
+   }
+  },
+  "number": 130,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Programm für Windows (Setup-Datei: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF. Die Quittung ist eine einfache Übergabe-Bestätigung, keine vertragliche Regelung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Programma per Windows (file di installazione: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata) e in ZIP per Mac, in italiano e tedesco, con esempio inventato e PDF di esempio. La ricevuta è una semplice conferma di consegna, non un accordo contrattuale."
+  },
+  "erstellt": "2026-12-26T10:20:15.334Z",
+  "fertigAm": "2026-12-26"
  }
 ]
