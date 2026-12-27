@@ -23992,5 +23992,605 @@
   },
   "erstellt": "2026-12-26T10:20:15.334Z",
   "fertigAm": "2026-12-26"
+ },
+ {
+  "slug": "avvisosito",
+  "brand": "AvvisoSito",
+  "produktart": {
+   "de": "Hinweisleiste mit Zeitplan für Websites",
+   "it": "Barra avvisi programmata per siti web"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Website",
+     "it": "per sito"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von AvvisoSito: geplante Hinweise mit Zeitraum und Status",
+   "it": "Anteprima di AvvisoSito: avvisi programmati con periodo e stato"
+  },
+  "tagline": {
+   "de": "Hinweise auf der Website, die von selbst kommen und gehen.",
+   "it": "Avvisi sul sito che compaiono e spariscono da soli."
+  },
+  "benefit": {
+   "de": "Sie planen Hinweise mit Text, Link, Farbe und Zeitraum. Das Programm erzeugt einen kleinen Code-Baustein für Ihre Website, der jeweils nur den gültigen Hinweis zeigt, und druckt denselben Text als Aushang für die Tür.",
+   "it": "Pianifichi gli avvisi con testo, link, colore e periodo. Il programma crea un piccolo blocco di codice per il tuo sito che mostra solo l’avviso valido in quel momento e stampa lo stesso testo come cartello per la porta."
+  },
+  "headline": {
+   "de": "Steht auf Ihrer Website noch der Weihnachtshinweis vom letzten Jahr?",
+   "it": "Sul tuo sito c’è ancora l’avviso di Natale dell’anno scorso?"
+  },
+  "intro": {
+   "de": "AvvisoSito ist ein Programm für Ihren Computer. Sie tragen alle Hinweise des Jahres einmal ein; der erzeugte Baustein blendet sie auf Ihrer Website zum richtigen Zeitpunkt ein und aus.",
+   "it": "AvvisoSito è un programma per il tuo computer. Inserisci una volta tutti gli avvisi dell’anno; il blocco generato li mostra e li nasconde sul tuo sito al momento giusto."
+  },
+  "audience": {
+   "de": "Läden, Restaurants, Praxen, Handwerksbetriebe und Vereine mit eigener Website.",
+   "it": "Negozi, ristoranti, studi, artigiani e associazioni con un proprio sito."
+  },
+  "job": {
+   "de": "Zeitlich begrenzte Hinweise rechtzeitig zeigen und danach nicht vergessen zu entfernen.",
+   "it": "Mostrare in tempo gli avvisi temporanei e non dimenticare di toglierli dopo."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo. Der Baustein lädt nichts aus dem Internet nach, setzt keine Cookies und sammelt keine Daten.",
+   "it": "Acquisto unico, senza abbonamento. Il blocco non carica nulla da internet, non usa cookie e non raccoglie dati."
+  },
+  "features": {
+   "de": [
+    "Hinweise mit Text, optionalem Link, Farbe (Info, Hinweis, Wichtig) und Zeitraum von–bis",
+    "Optional nur für eine Sprache der Website (z. B. nur deutsche oder nur italienische Seiten)",
+    "Status je Hinweis: aktiv, geplant oder abgelaufen; Vorschau der Leiste im Programm",
+    "Code-Baustein (HTML, CSS, JavaScript) zum Kopieren – zeigt automatisch nur den gültigen Hinweis",
+    "Aushang (A4) mit demselben Text für Tür oder Schaufenster; Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Avvisi con testo, link facoltativo, colore (info, avviso, importante) e periodo dal–al",
+    "Facoltativo solo per una lingua del sito (es. solo pagine italiane o solo tedesche)",
+    "Stato per avviso: attivo, programmato o scaduto; anteprima della barra nel programma",
+    "Blocco di codice (HTML, CSS, JavaScript) da copiare – mostra da solo solo l’avviso valido",
+    "Cartello (A4) con lo stesso testo per porta o vetrina; salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel, Beispiel-PDFs und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato, PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich AvvisoSito?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Funktioniert das mit meiner Website?",
+     "a": "Der Baustein wird an einer Stelle eingefügt, an der eigenes HTML erlaubt ist (z. B. ein HTML-Block oder die Fußzeile). Ob und wo das geht, hängt von Ihrem Website-System ab."
+    },
+    {
+     "q": "Muss ich den Code bei jedem Hinweis neu einfügen?",
+     "a": "Nur wenn Sie neue Hinweise ergänzen. Alle eingetragenen Hinweise stecken im Baustein und erscheinen nach Datum von selbst."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo AvvisoSito?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Funziona con il mio sito?",
+     "a": "Il blocco si inserisce dove è permesso HTML personalizzato (es. un blocco HTML o il piè di pagina). Se e dove è possibile dipende dal sistema del tuo sito."
+    },
+    {
+     "q": "Devo reinserire il codice per ogni avviso?",
+     "a": "Solo quando aggiungi nuovi avvisi. Tutti gli avvisi inseriti sono nel blocco e compaiono da soli secondo la data."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Hinweise mit Zeitraum eintragen",
+    "Code-Baustein kopieren und einmal einfügen",
+    "Aushang drucken"
+   ],
+   "it": [
+    "Inserisci gli avvisi con il periodo",
+    "Copia il blocco di codice e inseriscilo una volta",
+    "Stampa il cartello"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "bottega-esempio.it",
+   "titel": {
+    "de": "Hinweise · Bottega Esempio",
+    "it": "Avvisi · Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Betriebsferien",
+      "it": "Chiusura per ferie"
+     },
+     "neben": {
+      "de": "noch 25 Tage",
+      "it": "ancora 25 giorni"
+     },
+     "chip": {
+      "de": "aktiv",
+      "it": "attivo"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Neue Öffnungszeiten",
+      "it": "Nuovi orari"
+     },
+     "neben": {
+      "de": "ab 26.1.",
+      "it": "dal 26/1"
+     },
+     "chip": {
+      "de": "geplant",
+      "it": "programmato"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Winteraktion Esempio",
+      "it": "Promo inverno Esempio"
+     },
+     "neben": {
+      "de": "bis 19.12.",
+      "it": "fino al 19/12"
+     },
+     "chip": {
+      "de": "abgelaufen",
+      "it": "scaduto"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Auf der Website",
+     "it": "Sul sito"
+    },
+    "punkte": [
+     {
+      "de": "Leiste oben, nur im Zeitraum",
+      "it": "Barra in alto, solo nel periodo"
+     },
+     {
+      "de": "Keine Cookies, keine Fremddienste",
+      "it": "Nessun cookie, nessun servizio esterno"
+     }
+    ]
+   }
+  },
+  "number": 131,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Lieferung als Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, ohne Administratorrechte; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Der Baustein setzt keine Cookies und lädt keine externen Dateien.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Consegna come file di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, senza diritti di amministratore; per Mac in ZIP. Italiano e tedesco, con esempio inventato. Il blocco non usa cookie e non carica file esterni."
+  },
+  "erstellt": "2026-12-27T06:43:56.709Z",
+  "fertigAm": "2026-12-27"
+ },
+ {
+  "slug": "scontochiaro",
+  "brand": "ScontoChiaro",
+  "produktart": {
+   "de": "Aktions- und Rabattrechner mit Marge",
+   "it": "Calcolo sconti e promo con margine"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 25,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ScontoChiaro: Artikel mit Rabatt, Marge und benötigter Mehrmenge",
+   "it": "Anteprima di ScontoChiaro: articoli con sconto, margine e quantità necessaria"
+  },
+  "tagline": {
+   "de": "Vor der Aktion rechnen: Was bleibt pro Stück?",
+   "it": "Fai i conti prima della promo: quanto resta?"
+  },
+  "benefit": {
+   "de": "Sie tragen Einkaufspreis, Verkaufspreis, MwSt-Satz und Rabatt ein. Das Programm zeigt Aktionspreis, Rohertrag vor und nach dem Rabatt und wie viele Stück Sie verkaufen müssten, um auf denselben Rohertrag zu kommen.",
+   "it": "Inserisci prezzo d’acquisto, prezzo di vendita, aliquota IVA e sconto previsto. Il programma mostra prezzo promo, margine prima e dopo lo sconto e quanti pezzi dovresti vendere per arrivare allo stesso margine."
+  },
+  "headline": {
+   "de": "20 % Rabatt klingen gut – aber wissen Sie, was davon übrig bleibt?",
+   "it": "Uno sconto del 20 % suona bene – ma sai quanto ti resta?"
+  },
+  "intro": {
+   "de": "ScontoChiaro ist ein Programm für Ihren Computer. Es rechnet geplante Aktionen Artikel für Artikel durch und warnt, wenn die Marge unter Ihre eigene Untergrenze fällt.",
+   "it": "ScontoChiaro è un programma per il tuo computer. Calcola le promozioni previste articolo per articolo e avvisa quando il margine scende sotto la soglia che hai scelto tu."
+  },
+  "audience": {
+   "de": "Einzelhandel, Hofläden, Weinhandlungen, Bäckereien, Boutiquen und kleine Online-Shops.",
+   "it": "Negozi, spacci aziendali, enoteche, panifici, boutique e piccoli shop online."
+  },
+  "job": {
+   "de": "Rabatte so planen, dass die eigene Marge sichtbar bleibt.",
+   "it": "Pianificare gli sconti tenendo d’occhio il proprio margine."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Ihre Einkaufspreise bleiben auf Ihrem Gerät.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. I tuoi prezzi d’acquisto restano sul tuo dispositivo."
+  },
+  "features": {
+   "de": [
+    "Artikel mit Einkaufspreis (netto), Verkaufspreis (brutto), MwSt-Satz und Rabatt in % oder als fester Aktionspreis",
+    "Rohertrag je Stück und Marge in % vor und nach dem Rabatt",
+    "Benötigte Stückzahl für denselben Rohertrag wie ohne Aktion, bei geplanter Menge mit Vergleich",
+    "Ampel nach Ihrer eigenen Mindestmarge; Warnung bei Verkauf unter Einkaufspreis",
+    "Aktionsliste (A4) mit altem und neuem Preis zum Aushängen; CSV, Drucken/PDF, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Articoli con prezzo d’acquisto (netto), prezzo di vendita (lordo), aliquota IVA e sconto in % o prezzo promo fisso",
+    "Margine per pezzo e margine in % prima e dopo lo sconto",
+    "Pezzi necessari per lo stesso margine senza promo, con confronto sulla quantità prevista",
+    "Semaforo secondo la tua soglia minima di margine; avviso in caso di vendita sotto costo",
+    "Lista promo (A4) con prezzo vecchio e nuovo da esporre; CSV, stampa/PDF, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel, Beispiel-PDFs und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato, PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ScontoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Ist das eine Steuer- oder Preisberatung?",
+     "a": "Nein. Es ist eine Rechenhilfe mit Ihren eigenen Zahlen. Steuersätze und Preisangaben prüfen Sie selbst bzw. mit Ihrer Steuerberatung."
+    },
+    {
+     "q": "Werden Fixkosten berücksichtigt?",
+     "a": "Nein. Gerechnet wird mit dem Rohertrag (Verkaufspreis netto minus Einkaufspreis). Das steht auch im Programm."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ScontoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "È una consulenza fiscale o sui prezzi?",
+     "a": "No. È uno strumento di calcolo con i tuoi numeri. Aliquote e indicazioni di prezzo le verifichi tu o con il tuo commercialista."
+    },
+    {
+     "q": "Si tiene conto dei costi fissi?",
+     "a": "No. Il calcolo usa il margine lordo (prezzo netto meno prezzo d’acquisto). È indicato anche nel programma."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Artikel mit Preisen eintragen",
+    "Rabatt festlegen und Marge prüfen",
+    "Aktionsliste drucken"
+   ],
+   "it": [
+    "Inserisci articoli e prezzi",
+    "Scegli lo sconto e controlla il margine",
+    "Stampa la lista promo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "esempio.it/promo",
+   "titel": {
+    "de": "Aktion · Bottega Esempio",
+    "it": "Promo · Bottega Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Olivenöl Esempio 0,75 l",
+      "it": "Olio Esempio 0,75 l"
+     },
+     "neben": {
+      "de": "−15 % · Marge 39 %",
+      "it": "−15 % · margine 39 %"
+     },
+     "chip": {
+      "de": "ok",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Pasta Esempio 500 g",
+      "it": "Pasta Esempio 500 g"
+     },
+     "neben": {
+      "de": "−30 % · Marge 21 %",
+      "it": "−30 % · margine 21 %"
+     },
+     "chip": {
+      "de": "unter Mindestmarge",
+      "it": "sotto soglia"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Honig Esempio",
+      "it": "Miele Esempio"
+     },
+     "neben": {
+      "de": "−40 % · −0,23 €/Stk.",
+      "it": "−40 % · −0,23 €/pz"
+     },
+     "chip": {
+      "de": "unter Einkauf",
+      "it": "sotto costo"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Rechnet für Sie",
+     "it": "Calcola per te"
+    },
+    "punkte": [
+     {
+      "de": "Rohertrag vor und nach Rabatt",
+      "it": "Margine prima e dopo lo sconto"
+     },
+     {
+      "de": "Benötigte Mehrmenge",
+      "it": "Quantità extra necessaria"
+     }
+    ]
+   }
+  },
+  "number": 132,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Lieferung als Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, ohne Administratorrechte; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Rechenhilfe ohne Fixkosten, keine Steuer- oder Preisberatung.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Consegna come file di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, senza diritti di amministratore; per Mac in ZIP. Italiano e tedesco, con esempio inventato. Strumento di calcolo senza costi fissi, nessuna consulenza fiscale o sui prezzi."
+  },
+  "erstellt": "2026-12-27T06:43:56.709Z",
+  "fertigAm": "2026-12-27"
+ },
+ {
+  "slug": "buffetchiaro",
+  "brand": "BuffetChiaro",
+  "produktart": {
+   "de": "Mengenplaner für Buffets und Feiern",
+   "it": "Calcolo quantità per buffet e feste"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von BuffetChiaro: Speisen mit Menge je Gast und Einkaufsliste",
+   "it": "Anteprima di BuffetChiaro: piatti con quantità a persona e lista della spesa"
+  },
+  "tagline": {
+   "de": "Wie viel von was für 80 Gäste? Mengen und Einkauf.",
+   "it": "Quanto di cosa per 80 ospiti? Quantità e spesa."
+  },
+  "benefit": {
+   "de": "Sie geben Gäste, Kinder und Reserve ein, je Speise die Menge pro Person und den Anteil der Gäste. Das Programm rechnet Gesamtmengen, aufgerundete Packungen, Kosten je Gast und druckt die Einkaufsliste.",
+   "it": "Inserisci ospiti, bambini e scorta, per ogni piatto la quantità a persona e la quota di ospiti. Il programma calcola quantità totali, confezioni arrotondate, costo a persona e stampa la lista della spesa."
+  },
+  "headline": {
+   "de": "Zu viel übrig oder zu früh leer – beim Buffet ist beides ärgerlich.",
+   "it": "Troppi avanzi o vassoi vuoti troppo presto – al buffet sono fastidiosi entrambi."
+  },
+  "intro": {
+   "de": "BuffetChiaro ist ein Programm für Ihren Computer. Es plant die Mengen für Buffets, Aperitifs, Vereinsfeste und Familienfeiern mit Ihren eigenen Erfahrungswerten.",
+   "it": "BuffetChiaro è un programma per il tuo computer. Pianifica le quantità per buffet, aperitivi, feste di associazioni e ricorrenze di famiglia con i tuoi valori di esperienza."
+  },
+  "audience": {
+   "de": "Restaurants, Caterer, Agriturismi, B&B, Bars und Vereine, die Feiern ausrichten.",
+   "it": "Ristoranti, catering, agriturismi, B&B, bar e associazioni che organizzano feste."
+  },
+  "job": {
+   "de": "Mengen und Einkauf für eine Feier schnell und nachvollziehbar planen.",
+   "it": "Pianificare quantità e spesa per una festa in modo rapido e chiaro."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Werte je Person bestimmen Sie selbst; Vorlagen speichern Sie als Datei für die nächste Feier.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. I valori a persona li decidi tu; salvi i modelli su file per la prossima festa."
+  },
+  "features": {
+   "de": [
+    "Anlass mit Datum, Erwachsenen, Kindern (Faktor einstellbar) und Reserve in %",
+    "Speisen und Getränke mit Gang, Menge je Person (g, ml oder Stück) und Anteil der Gäste",
+    "Gesamtmenge mit Reserve, aufgerundete Packungen nach Packungsgröße, Kosten je Position und je Gast",
+    "Übersicht nach Gang mit Summen; Einkaufsliste (A4) zum Drucken oder als Text kopieren",
+    "Drucken/PDF, CSV, Speichern und Laden als Datei – z. B. als Vorlage für wiederkehrende Feiern"
+   ],
+   "it": [
+    "Evento con data, adulti, bambini (fattore regolabile) e scorta in %",
+    "Piatti e bevande con portata, quantità a persona (g, ml o pezzi) e quota di ospiti",
+    "Quantità totale con scorta, confezioni arrotondate secondo il formato, costo per voce e a persona",
+    "Riepilogo per portata con totali; lista della spesa (A4) da stampare o copiare come testo",
+    "Stampa/PDF, CSV, salvataggio e apertura da file – es. come modello per feste ricorrenti"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel, Beispiel-PDFs und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato, PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich BuffetChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Gibt das Programm Mengen je Person vor?",
+     "a": "Nein. Das Beispiel enthält erfundene Werte zur Orientierung; die Mengen je Person tragen Sie nach Ihrer eigenen Erfahrung ein."
+    },
+    {
+     "q": "Kann ich eine Feier als Vorlage wiederverwenden?",
+     "a": "Ja. Speichern Sie die Planung als Datei und öffnen Sie sie beim nächsten Mal; Gästezahl ändern genügt."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo BuffetChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma stabilisce le quantità a persona?",
+     "a": "No. L’esempio contiene valori inventati come orientamento; le quantità a persona le inserisci secondo la tua esperienza."
+    },
+    {
+     "q": "Posso riusare una festa come modello?",
+     "a": "Sì. Salva la pianificazione su file e riaprila la volta successiva; basta cambiare il numero di ospiti."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Gäste und Reserve eintragen",
+    "Speisen mit Menge je Person anlegen",
+    "Einkaufsliste drucken"
+   ],
+   "it": [
+    "Inserisci ospiti e scorta",
+    "Aggiungi i piatti con la quantità a persona",
+    "Stampa la lista della spesa"
+   ]
+  },
+  "vorschau": {
+   "art": "handy",
+   "adresse": "esempio.it/buffet",
+   "titel": {
+    "de": "Buffet · Festa Esempio",
+    "it": "Buffet · Festa Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Arancini",
+      "it": "Arancine"
+     },
+     "neben": {
+      "de": "168 Stk. · 14 Bleche",
+      "it": "168 pz · 14 teglie"
+     },
+     "chip": {
+      "de": "Vorspeise",
+      "it": "antipasto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Pasta al forno",
+      "it": "Pasta al forno"
+     },
+     "neben": {
+      "de": "12,04 kg · 4 Bleche",
+      "it": "12,04 kg · 4 teglie"
+     },
+     "chip": {
+      "de": "Hauptgang",
+      "it": "primo"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Cannoli",
+      "it": "Cannoli"
+     },
+     "neben": {
+      "de": "84 Stk. · 5 Tabletts",
+      "it": "84 pz · 5 vassoi"
+     },
+     "chip": {
+      "de": "Dessert",
+      "it": "dolce"
+     },
+     "ton": "grau"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Für 82 Gäste",
+     "it": "Per 82 ospiti"
+    },
+    "punkte": [
+     {
+      "de": "Kosten je Gast",
+      "it": "Costo a persona"
+     },
+     {
+      "de": "Einkaufsliste zum Drucken",
+      "it": "Lista della spesa da stampare"
+     }
+    ]
+   }
+  },
+  "number": 133,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Lieferung als Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – mit bebilderter Kurzanleitung, ohne Administratorrechte; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Mengen je Person bestimmen Sie selbst.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. Consegna come file di installazione per Windows: doppio clic, scegli la lingua, fatto – con guida rapida illustrata, senza diritti di amministratore; per Mac in ZIP. Italiano e tedesco, con esempio inventato. Le quantità a persona le decidi tu."
+  },
+  "erstellt": "2026-12-27T06:43:56.709Z",
+  "fertigAm": "2026-12-27"
  }
 ]
