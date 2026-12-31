@@ -24592,5 +24592,602 @@
   },
   "erstellt": "2026-12-27T06:43:56.709Z",
   "fertigAm": "2026-12-27"
+ },
+ {
+  "slug": "certificatigara",
+  "brand": "CertificatiGara",
+  "produktart": {
+   "de": "Nachweis-Register mit Gültigkeit",
+   "it": "Registro certificati con scadenze"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CertificatiGara: Bescheinigungen mit Ablaufdatum und Ampel",
+   "it": "Anteprima di CertificatiGara: certificati con scadenza e semaforo"
+  },
+  "tagline": {
+   "de": "Ist zur Abgabefrist noch jede Bescheinigung gültig?",
+   "it": "Alla scadenza della gara ogni certificato è ancora valido?"
+  },
+  "benefit": {
+   "de": "Sie führen alle Bescheinigungen, Registerauszüge, Versicherungen und Zertifikate mit Ablaufdatum an einem Ort und sehen zu einem Stichtag, was bis dahin erneuert werden muss.",
+   "it": "Tieni in un unico posto certificati, visure, polizze e attestazioni con la loro scadenza e vedi, per una data a scelta, cosa va rinnovato entro quel giorno."
+  },
+  "headline": {
+   "de": "Kurz vor der Abgabe fällt auf, dass ein Nachweis abgelaufen ist.",
+   "it": "A ridosso della consegna ti accorgi che un documento è scaduto."
+  },
+  "intro": {
+   "de": "CertificatiGara ist ein Programm für Ihren Computer. Sie tragen jeden Nachweis mit Aussteller, Ausstellungsdatum, Gültigkeit und Ablageort ein. Geben Sie die Abgabefrist einer Ausschreibung als Stichtag ein, zeigt das Programm, welche Nachweise bis dahin ablaufen.",
+   "it": "CertificatiGara è un programma per il tuo computer. Inserisci ogni documento con ente, data di rilascio, validità e dove è archiviato. Indicando come data di riferimento la scadenza di una gara, il programma mostra quali documenti scadono prima."
+  },
+  "audience": {
+   "de": "Bau-, Handwerks- und Dienstleistungsbetriebe, die an öffentlichen Ausschreibungen teilnehmen oder Nachweise für Auftraggeber bereithalten.",
+   "it": "Imprese edili, artigiane e di servizi che partecipano a gare pubbliche o devono tenere pronti documenti per i committenti."
+  },
+  "job": {
+   "de": "Ablaufdaten aller Nachweise im Blick behalten und rechtzeitig erneuern.",
+   "it": "Tenere d’occhio le scadenze di tutti i documenti e rinnovarli per tempo."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Welche Nachweise eine Ausschreibung verlangt, legen Sie anhand der Unterlagen selbst fest.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Quali documenti servono per una gara lo decidi tu in base al bando."
+  },
+  "features": {
+   "de": [
+    "Register für Bescheinigungen, Registerauszüge, Versicherungen, Zertifikate und Erklärungen mit Aussteller, Nummer und Ablageort",
+    "Gültig-bis direkt eintragen oder aus Ausstellungsdatum und Gültigkeitsdauer in Tagen berechnen lassen",
+    "Stichtag (z. B. Abgabefrist): Anteil der dann gültigen Nachweise und Liste der zu erneuernden",
+    "Erneuerungsliste mit Hinweis, wo man den Nachweis anfordert, zum Kopieren; Ablauftermine als Kalenderdatei (.ics)",
+    "Suche, Filter nach Art, Drucken/PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Registro di certificati, visure, polizze, attestazioni e dichiarazioni con ente, numero e luogo di archiviazione",
+    "Scadenza inserita a mano o calcolata da data di rilascio e durata in giorni",
+    "Data di riferimento (es. scadenza della gara): quota di documenti validi e elenco di quelli da rinnovare",
+    "Elenco rinnovi con indicazione di dove richiedere il documento, da copiare; scadenze come file calendario (.ics)",
+    "Ricerca, filtro per tipo, stampa/PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Edil Esempio S.r.l., 9 Nachweise), Beispiel-PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Edil Esempio S.r.l. inventata, 9 documenti), PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CertificatiGara?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Weiß das Programm, welche Nachweise eine Ausschreibung verlangt?",
+     "a": "Nein. Welche Nachweise nötig sind und wie lange sie gelten, steht in den Ausschreibungsunterlagen bzw. beim ausstellenden Amt. Das Programm verwaltet Ihre Angaben; es ersetzt keine Rechtsberatung."
+    },
+    {
+     "q": "Werden Nachweise automatisch angefordert?",
+     "a": "Nein. Das Programm zeigt, was abläuft, und erstellt eine Liste zum Kopieren. Anfordern tun Sie selbst."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CertificatiGara?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma sa quali documenti richiede una gara?",
+     "a": "No. Quali documenti servono e quanto durano lo indicano il bando o l’ente che li rilascia. Il programma gestisce i tuoi dati; non sostituisce una consulenza legale."
+    },
+    {
+     "q": "I documenti vengono richiesti in automatico?",
+     "a": "No. Il programma mostra cosa scade e crea un elenco da copiare. La richiesta la fai tu."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Nachweise mit Gültigkeit eintragen",
+    "Stichtag der Ausschreibung setzen",
+    "Erneuerungsliste abarbeiten"
+   ],
+   "it": [
+    "Inserisci i documenti con la scadenza",
+    "Imposta la data della gara",
+    "Lavora l’elenco dei rinnovi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CertificatiGara · esempio",
+   "titel": {
+    "de": "Edil Esempio – Stichtag 15.02.",
+    "it": "Edil Esempio – data 15/02"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Beitragsbescheinigung",
+      "it": "Certificato regolarità contributiva"
+     },
+     "neben": {
+      "de": "bis 20.01.",
+      "it": "fino al 20/01"
+     },
+     "chip": {
+      "de": "vor Stichtag ab",
+      "it": "scade prima"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Handelsregisterauszug",
+      "it": "Visura camerale"
+     },
+     "neben": {
+      "de": "bis 10.03.",
+      "it": "fino al 10/03"
+     },
+     "chip": {
+      "de": "gültig",
+      "it": "valido"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Betriebshaftpflicht",
+      "it": "Polizza RC"
+     },
+     "neben": {
+      "de": "bis 31.01.",
+      "it": "fino al 31/01"
+     },
+     "chip": {
+      "de": "noch 30 Tage",
+      "it": "ancora 30 giorni"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "ISO-9001-Zertifikat",
+      "it": "Certificato ISO 9001"
+     },
+     "neben": {
+      "de": "bis 2028",
+      "it": "fino al 2028"
+     },
+     "chip": {
+      "de": "gültig",
+      "it": "valido"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Am Stichtag gültig",
+     "it": "Validi alla data"
+    },
+    "punkte": [
+     {
+      "de": "7 von 9 Nachweisen",
+      "it": "7 documenti su 9"
+     },
+     {
+      "de": "2 erneuern",
+      "it": "2 da rinnovare"
+     }
+    ]
+   }
+  },
+  "number": 134,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF (Register und Erneuerungsliste). Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato e PDF di esempio (registro ed elenco rinnovi). File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-31T22:05:55.455Z",
+  "fertigAm": "2026-12-31"
+ },
+ {
+  "slug": "subappaltochiaro",
+  "brand": "SubappaltoChiaro",
+  "produktart": {
+   "de": "Subunternehmer-Übersicht je Auftrag",
+   "it": "Riepilogo subappalti per contratto"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von SubappaltoChiaro: Subunternehmer je Auftrag mit Betrag, Anteil und Stand",
+   "it": "Anteprima di SubappaltoChiaro: subappaltatori per contratto con importo, quota e stato"
+  },
+  "tagline": {
+   "de": "Wer arbeitet wofür mit – und wie viel ist das am Auftrag?",
+   "it": "Chi lavora su cosa – e quanto pesa sul contratto?"
+  },
+  "benefit": {
+   "de": "Sie sehen je Auftrag alle Subunternehmer mit Leistung, Betrag, Genehmigungsstand, Unterlagen und Zahlungen sowie den Anteil am Auftragswert – mit einer eigenen Hinweisgrenze.",
+   "it": "Vedi per ogni contratto tutti i subappaltatori con lavorazione, importo, stato dell’autorizzazione, documenti e pagamenti, e la quota sul valore del contratto – con una soglia di avviso a tua scelta."
+  },
+  "headline": {
+   "de": "Bei mehreren Aufträgen verliert man schnell den Überblick über die Subunternehmer.",
+   "it": "Con più contratti aperti è facile perdere il filo dei subappalti."
+  },
+  "intro": {
+   "de": "SubappaltoChiaro ist ein Programm für Ihren Computer. Je Auftrag tragen Sie Subunternehmer, Leistung, Betrag, Stand der Genehmigung, Unterlagen und Zahlungen ein. Die Übersicht rechnet Summen und Anteile je Auftrag und markiert, was noch fehlt.",
+   "it": "SubappaltoChiaro è un programma per il tuo computer. Per ogni contratto inserisci subappaltatore, lavorazione, importo, stato dell’autorizzazione, documenti e pagamenti. Il riepilogo calcola totali e quote per contratto e segnala cosa manca."
+  },
+  "audience": {
+   "de": "Bau- und Handwerksbetriebe sowie Dienstleister, die bei öffentlichen oder privaten Aufträgen mit Subunternehmern arbeiten.",
+   "it": "Imprese edili e artigiane e fornitori di servizi che lavorano con subappaltatori in contratti pubblici o privati."
+  },
+  "job": {
+   "de": "Subunternehmer, Genehmigungen, Unterlagen und Zahlungen je Auftrag nachvollziehbar führen.",
+   "it": "Gestire in modo chiaro subappaltatori, autorizzazioni, documenti e pagamenti per ogni contratto."
+  },
+  "why": {
+   "de": "Läuft ohne Internet und ohne Abo. Die Hinweisgrenze legen Sie selbst fest, z. B. nach den Vorgaben im jeweiligen Vertrag.",
+   "it": "Funziona senza internet e senza abbonamento. La soglia di avviso la scegli tu, per esempio secondo quanto previsto dal contratto."
+  },
+  "features": {
+   "de": [
+    "Register je Auftrag: Subunternehmer, Leistung, Betrag, Stand (geplant bis abgerechnet), Antrags- und Genehmigungsdatum",
+    "Unterlagen vollständig oder nicht, bezahlter Betrag und offener Rest je Subunternehmer",
+    "Übersicht je Auftrag: Auftragswert, Summe der Subunternehmer, Anteil in % mit eigener Hinweisgrenze",
+    "Markierungen: Unterlagen unvollständig, Anteil über der Grenze, Restzahlung offen",
+    "Suche, Filter nach Stand, Drucken/PDF, CSV, Liste als Text kopieren, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Registro per contratto: subappaltatore, lavorazione, importo, stato (previsto fino a contabilizzato), date di richiesta e autorizzazione",
+    "Documenti completi o no, importo pagato e residuo per ogni subappaltatore",
+    "Riepilogo per contratto: valore del contratto, totale subappalti, quota in % con soglia di avviso a tua scelta",
+    "Segnalazioni: documenti incompleti, quota oltre la soglia, saldo da pagare",
+    "Ricerca, filtro per stato, stampa/PDF, CSV, copia elenco come testo, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Edil Esempio S.r.l., 3 Aufträge), Beispiel-PDF und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Edil Esempio S.r.l. inventata, 3 contratti), PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich SubappaltoChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Kennt das Programm die gesetzlichen Grenzen für Subunternehmer?",
+     "a": "Nein. Die Hinweisgrenze tragen Sie selbst ein, zum Beispiel aus dem Vertrag oder den Ausschreibungsunterlagen. Das Programm ersetzt keine Rechtsberatung."
+    },
+    {
+     "q": "Kann ich mehrere Aufträge gleichzeitig führen?",
+     "a": "Ja. Jeder Eintrag gehört zu einem Auftrag; die Übersicht fasst Summen und Anteile je Auftrag zusammen."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo SubappaltoChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma conosce i limiti di legge per il subappalto?",
+     "a": "No. La soglia di avviso la inserisci tu, per esempio dal contratto o dai documenti di gara. Il programma non sostituisce una consulenza legale."
+    },
+    {
+     "q": "Posso gestire più contratti insieme?",
+     "a": "Sì. Ogni voce appartiene a un contratto; il riepilogo raggruppa totali e quote per contratto."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Aufträge und Subunternehmer eintragen",
+    "Genehmigung, Unterlagen und Zahlungen pflegen",
+    "Anteile und offene Punkte prüfen"
+   ],
+   "it": [
+    "Inserisci contratti e subappaltatori",
+    "Aggiorna autorizzazioni, documenti e pagamenti",
+    "Controlla quote e punti aperti"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "SubappaltoChiaro · esempio",
+   "titel": {
+    "de": "Sanierung Schule Esempio",
+    "it": "Ristrutturazione scuola Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Elettro Esempio – Elektro",
+      "it": "Elettro Esempio – impianti"
+     },
+     "neben": "38.000 €",
+     "chip": {
+      "de": "genehmigt",
+      "it": "autorizzato"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Termo Prova – Heizung",
+      "it": "Termo Prova – riscaldamento"
+     },
+     "neben": "26.500 €",
+     "chip": {
+      "de": "Unterlagen fehlen",
+      "it": "documenti incompleti"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Pittura Modello – Maler",
+      "it": "Pittura Modello – tinteggiature"
+     },
+     "neben": "9.800 €",
+     "chip": {
+      "de": "beantragt",
+      "it": "richiesto"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Anteil am Auftrag",
+     "it": "Quota sul contratto"
+    },
+    "punkte": [
+     {
+      "de": "74.300 € von 240.000 €",
+      "it": "74.300 € su 240.000 €"
+     },
+     {
+      "de": "31 % · Grenze 40 %",
+      "it": "31 % · soglia 40 %"
+     }
+    ]
+   }
+  },
+  "number": 135,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato e PDF di esempio. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-31T22:05:55.455Z",
+  "fertigAm": "2026-12-31"
+ },
+ {
+  "slug": "ruolichiari",
+  "brand": "RuoliChiari",
+  "produktart": {
+   "de": "Zuständigkeiten mit Vertretungsplan",
+   "it": "Responsabilità con piano sostituzioni"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von RuoliChiari: Aufgaben mit zuständiger Person und Vertretung",
+   "it": "Anteprima di RuoliChiari: attività con responsabile e sostituto"
+  },
+  "tagline": {
+   "de": "Wer macht was – und wer, wenn jemand fehlt?",
+   "it": "Chi fa cosa – e chi, quando qualcuno manca?"
+  },
+  "benefit": {
+   "de": "Sie halten fest, wer für welche wiederkehrende Aufgabe zuständig ist und wer vertritt. Fällt jemand aus, druckt das Programm den Vertretungsplan für diese Person.",
+   "it": "Annoti chi è responsabile di ogni attività ricorrente e chi la sostituisce. Se qualcuno manca, il programma stampa il piano di sostituzione per quella persona."
+  },
+  "headline": {
+   "de": "Urlaub oder Krankheit – und keiner weiß, wer beim Lieferanten bestellt.",
+   "it": "Ferie o malattia – e nessuno sa chi fa l’ordine."
+  },
+  "intro": {
+   "de": "RuoliChiari ist ein Programm für Ihren Computer. Sie tragen wiederkehrende Aufgaben mit Bereich, Häufigkeit, zuständiger Person, Vertretung und Hinweis zur Anleitung ein. Die Übersicht zeigt die Verteilung je Person und Aufgaben ohne Vertretung.",
+   "it": "RuoliChiari è un programma per il tuo computer. Inserisci le attività ricorrenti con area, frequenza, responsabile, sostituto e dove si trova la procedura. Il riepilogo mostra la distribuzione per persona e le attività senza sostituto."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Praxen, Büros, Gastbetriebe und Vereine mit mehreren Mitarbeitenden oder Helfern.",
+   "it": "Piccole imprese, studi, uffici, strutture ricettive e associazioni con più collaboratori o volontari."
+  },
+  "job": {
+   "de": "Zuständigkeiten und Vertretungen klar regeln und bei Abwesenheit schnell weitergeben.",
+   "it": "Definire responsabilità e sostituzioni e passarle in fretta quando qualcuno è assente."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Daten bleiben im Betrieb; Passwörter gehören nicht hinein – nur der Hinweis, wo die Anleitung liegt.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. I dati restano in azienda; le password non vanno inserite – solo dove si trova la procedura."
+  },
+  "features": {
+   "de": [
+    "Aufgaben mit Bereich, Häufigkeit, zuständiger Person, Vertretung und Hinweis zur Anleitung",
+    "Übersicht je Person: Anzahl Aufgaben als Hauptperson und als Vertretung",
+    "Markierungen: Aufgabe ohne Vertretung, Vertretung gleich zuständige Person",
+    "Vertretungsplan für eine abwesende Person zum Drucken oder als Text kopieren",
+    "Suche, Filter nach Bereich, Drucken/PDF, CSV, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Attività con area, frequenza, responsabile, sostituto e indicazione della procedura",
+    "Riepilogo per persona: numero di attività come responsabile e come sostituto",
+    "Segnalazioni: attività senza sostituto, sostituto uguale al responsabile",
+    "Piano di sostituzione per una persona assente da stampare o copiare come testo",
+    "Ricerca, filtro per area, stampa/PDF, CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei, ohne Administratorrechte) und als ZIP für Mac, Deutsch und Italienisch, mit ausgefülltem Beispiel (erfundene Trattoria Esempio, 12 Aufgaben), Beispiel-PDFs und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione, senza diritti di amministratore) e come ZIP per Mac, in italiano e tedesco, con esempio compilato (Trattoria Esempio inventata, 12 attività), PDF di esempio e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich RuoliChiari?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Kann ich dort Zugangsdaten hinterlegen?",
+     "a": "Bitte nicht. Tragen Sie nur ein, wo die Anleitung oder der Zugang zu finden ist (z. B. „Ordner Büro, Mappe Bank“). Passwörter gehören in einen Passwort-Manager."
+    },
+    {
+     "q": "Ist das ein Dienstplan?",
+     "a": "Nein. RuoliChiari regelt Zuständigkeiten für Aufgaben, nicht Arbeitszeiten oder Schichten."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo RuoliChiari?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Posso inserire le credenziali di accesso?",
+     "a": "Meglio di no. Indica solo dove si trova la procedura o l’accesso (es. „cartella ufficio, faldone banca“). Le password vanno in un gestore di password."
+    },
+    {
+     "q": "È un piano turni?",
+     "a": "No. RuoliChiari definisce chi si occupa delle attività, non orari o turni."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Aufgaben und Personen eintragen",
+    "Vertretungen ergänzen und Lücken schließen",
+    "Bei Abwesenheit Vertretungsplan drucken"
+   ],
+   "it": [
+    "Inserisci attività e persone",
+    "Aggiungi i sostituti e chiudi i buchi",
+    "In caso di assenza stampa il piano"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "RuoliChiari · esempio",
+   "titel": {
+    "de": "Trattoria Esempio – Zuständigkeiten",
+    "it": "Trattoria Esempio – responsabilità"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Fisch bestellen (Mo, Do)",
+      "it": "Ordine pesce (lun, gio)"
+     },
+     "neben": "Rosa → Marco",
+     "chip": {
+      "de": "geregelt",
+      "it": "coperto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Kühltemperaturen eintragen",
+      "it": "Registro temperature frigo"
+     },
+     "neben": "Marco → Giulia",
+     "chip": {
+      "de": "geregelt",
+      "it": "coperto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Kasse abends abschließen",
+      "it": "Chiusura cassa serale"
+     },
+     "neben": "Rosa",
+     "chip": {
+      "de": "ohne Vertretung",
+      "it": "senza sostituto"
+     },
+     "ton": "rot"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Vertretung für Rosa",
+     "it": "Sostituzione per Rosa"
+    },
+    "punkte": [
+     {
+      "de": "4 Aufgaben → Marco",
+      "it": "4 attività → Marco"
+     },
+     {
+      "de": "1 Aufgabe ohne Vertretung",
+      "it": "1 attività senza sostituto"
+     }
+    ]
+   }
+  },
+  "number": 136,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel und Beispiel-PDF (Zuständigkeiten und Vertretungsplan). Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato e PDF di esempio (responsabilità e piano sostituzioni). File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2026-12-31T22:05:55.455Z",
+  "fertigAm": "2026-12-31"
  }
 ]
