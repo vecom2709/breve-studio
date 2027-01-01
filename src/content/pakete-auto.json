@@ -25189,5 +25189,620 @@
   },
   "erstellt": "2026-12-31T22:05:55.455Z",
   "fertigAm": "2026-12-31"
+ },
+ {
+  "slug": "altchiaro",
+  "brand": "AltChiaro",
+  "produktart": {
+   "de": "Alternativtext-Planer für Website-Bilder",
+   "it": "Testi alternativi per immagini del sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von AltChiaro: Bilderliste mit Alternativtexten auf Deutsch und Italienisch und Prüfhinweisen",
+   "it": "Anteprima di AltChiaro: elenco immagini con testi alternativi in italiano e tedesco e avvisi di controllo"
+  },
+  "tagline": {
+   "de": "Jedes Bild mit passender Beschreibung – in DE und IT.",
+   "it": "Ogni immagine con la sua descrizione, in IT e DE."
+  },
+  "benefit": {
+   "de": "Sie sammeln alle Bilder Ihrer Website an einem Ort, schreiben die Alternativtexte in beiden Sprachen und sehen sofort Hinweise, wenn ein Text fehlt, zu lang ist oder nur den Dateinamen wiederholt.",
+   "it": "Raccogli tutte le immagini del sito in un unico posto, scrivi i testi alternativi in due lingue e vedi subito un avviso se un testo manca, è troppo lungo o ripete solo il nome del file."
+  },
+  "headline": {
+   "de": "Wissen Ihre Bilder, was sie zeigen?",
+   "it": "Le tue immagini sanno cosa mostrano?"
+  },
+  "intro": {
+   "de": "AltChiaro ist ein kleines Programm für Ihren Computer. Sie laden Ihre Website-Bilder hinein, legen fest, ob ein Bild informativ, ein Link oder nur Schmuck ist, und schreiben kurze Beschreibungen. Das Programm prüft die Texte und erzeugt den fertigen HTML-Code. Alles läuft offline.",
+   "it": "AltChiaro è un piccolo programma per il tuo computer. Carichi le immagini del sito, indichi se un’immagine è informativa, un link o solo decorativa e scrivi brevi descrizioni. Il programma controlla i testi e genera il codice HTML pronto. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Betriebe mit eigener Website, Unterkünfte, Restaurants, Shops, Vereine und Webdesigner.",
+   "it": "Attività con sito proprio, strutture ricettive, ristoranti, negozi, associazioni e web designer."
+  },
+  "job": {
+   "de": "Bilder der Website für Screenreader und Suchmaschinen verständlich beschreiben.",
+   "it": "Descrivere le immagini del sito in modo comprensibile per screen reader e motori di ricerca."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Prüfhinweise sind Faustregeln – kein Gutachten zur Barrierefreiheit.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Gli avvisi sono regole pratiche – non una perizia sull’accessibilità."
+  },
+  "features": {
+   "de": [
+    "Bilder vom Computer laden: Vorschaubild, Dateiname und Seite der Website",
+    "Art je Bild: informativ, Link/Knopf oder Schmuck – Schmuckbilder bekommen automatisch ein leeres alt",
+    "Alternativtext Deutsch und Italienisch mit Zeichenzähler und Prüfhinweisen (fehlt, zu lang, Dateiname, „Bild von …“)",
+    "Fertiger HTML-Code je Bild und für alle Bilder zum Kopieren",
+    "Bericht drucken oder als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Carica le immagini dal computer: miniatura, nome file e pagina del sito",
+    "Tipo per immagine: informativa, link/pulsante o decorativa – le decorative ricevono automaticamente alt vuoto",
+    "Testo alternativo in italiano e tedesco con contatore e avvisi (manca, troppo lungo, nome file, „immagine di …“)",
+    "Codice HTML pronto per ogni immagine e per tutte da copiare",
+    "Rapporto da stampare o in PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundenes Agriturismo Esempio) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio (Agriturismo Esempio inventato) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich AltChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Werden meine Bilder irgendwo hochgeladen?",
+     "a": "Nein. Die Bilder werden nur auf Ihrem Computer verkleinert als Vorschau angezeigt und gespeichert. Es gibt keine Verbindung ins Internet."
+    },
+    {
+     "q": "Ist meine Website danach barrierefrei?",
+     "a": "Nein. Gute Alternativtexte sind ein wichtiger Baustein, aber nur einer von vielen. Das Programm ersetzt keine vollständige Prüfung und keine Rechtsberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo AltChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Le mie immagini vengono caricate online?",
+     "a": "No. Le immagini vengono ridotte e mostrate come anteprima solo sul tuo computer. Non c’è alcuna connessione a internet."
+    },
+    {
+     "q": "Dopo il mio sito è accessibile?",
+     "a": "No. Buoni testi alternativi sono un elemento importante, ma solo uno dei tanti. Il programma non sostituisce una verifica completa né una consulenza legale."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Bilder laden",
+    "Art wählen und Texte schreiben",
+    "Code kopieren oder Bericht drucken"
+   ],
+   "it": [
+    "Carica le immagini",
+    "Scegli il tipo e scrivi i testi",
+    "Copia il codice o stampa il rapporto"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "AltChiaro · esempio",
+   "titel": {
+    "de": "Bilder von Agriturismo Esempio",
+    "it": "Immagini di Agriturismo Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "uliveto.jpg – Startseite",
+      "it": "uliveto.jpg – Home"
+     },
+     "neben": {
+      "de": "61 Zeichen",
+      "it": "61 caratteri"
+     },
+     "chip": {
+      "de": "in Ordnung",
+      "it": "ok"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "IMG_2041.jpg – Zimmer",
+      "it": "IMG_2041.jpg – Camere"
+     },
+     "neben": {
+      "de": "leer",
+      "it": "vuoto"
+     },
+     "chip": {
+      "de": "Text fehlt",
+      "it": "manca il testo"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "ornamento.svg – überall",
+      "it": "ornamento.svg – ovunque"
+     },
+     "neben": {
+      "de": "alt=\"\"",
+      "it": "alt=\"\""
+     },
+     "chip": {
+      "de": "Schmuck",
+      "it": "decorativa"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "piscina.jpg – Angebote",
+      "it": "piscina.jpg – Offerte"
+     },
+     "neben": {
+      "de": "148 Zeichen",
+      "it": "148 caratteri"
+     },
+     "chip": {
+      "de": "„Bild von …“ weglassen",
+      "it": "togli „immagine di …“"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Code",
+     "it": "Codice"
+    },
+    "punkte": [
+     {
+      "de": "<img src=\"uliveto.jpg\" alt=\"…\">",
+      "it": "<img src=\"uliveto.jpg\" alt=\"…\">"
+     },
+     {
+      "de": "DE und IT getrennt kopieren",
+      "it": "IT e DE da copiare separati"
+     }
+    ]
+   }
+  },
+  "number": 137,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-01T06:44:09.259Z",
+  "fertigAm": "2027-01-01"
+ },
+ {
+  "slug": "chisiamo",
+  "brand": "ChiSiamo",
+  "produktart": {
+   "de": "Team-Seite-Baukasten für die Website",
+   "it": "Costruttore pagina team per il sito"
+  },
+  "category": "website-sichtbarkeit",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ChiSiamo: Team-Karten mit Foto, Rolle und Kurztext, daneben der erzeugte HTML-Code",
+   "it": "Anteprima di ChiSiamo: schede del team con foto, ruolo e breve testo, accanto il codice HTML generato"
+  },
+  "tagline": {
+   "de": "Ihr Team auf der Website vorstellen – ohne Programmieren.",
+   "it": "Presenta il tuo team sul sito – senza saper programmare."
+  },
+  "benefit": {
+   "de": "Sie tragen Namen, Rollen und kurze Texte in Deutsch und Italienisch ein, fügen Fotos hinzu und erhalten einen fertigen, mobilen HTML-Abschnitt, den Sie in jede Website einsetzen können.",
+   "it": "Inserisci nomi, ruoli e brevi testi in italiano e tedesco, aggiungi le foto e ottieni una sezione HTML pronta e adatta al cellulare da inserire in qualsiasi sito."
+  },
+  "headline": {
+   "de": "Wer steht hinter Ihrem Betrieb?",
+   "it": "Chi c’è dietro la tua attività?"
+  },
+  "intro": {
+   "de": "ChiSiamo ist ein kleines Programm für Ihren Computer. Sie pflegen Ihr Team in einer Liste, wählen Farbe und Anordnung und sehen die Team-Seite sofort in der Vorschau. Fotos werden beim Einfügen verkleinert und neu gespeichert – Standortdaten der Kamera fallen dabei weg. Alles läuft offline.",
+   "it": "ChiSiamo è un piccolo programma per il tuo computer. Gestisci il team in un elenco, scegli colore e disposizione e vedi subito la pagina del team in anteprima. Le foto vengono ridotte e salvate di nuovo all’inserimento – i dati di posizione della fotocamera vengono eliminati. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Praxen, Kanzleien, Handwerksbetriebe, Restaurants, Unterkünfte, Vereine und Agenturen.",
+   "it": "Studi, uffici, artigiani, ristoranti, strutture ricettive, associazioni e agenzie."
+  },
+  "job": {
+   "de": "Eine zweisprachige Team-Seite oder einen „Über uns“-Abschnitt für die Website erstellen und aktuell halten.",
+   "it": "Creare e tenere aggiornata una pagina team bilingue o una sezione „Chi siamo“ per il sito."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Der Code ist schlicht und funktioniert ohne Fremddienste oder Cookies.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Il codice è semplice e funziona senza servizi esterni né cookie."
+  },
+  "features": {
+   "de": [
+    "Team-Liste mit Name, Rolle, Kurztext und Sprachen – Deutsch und Italienisch",
+    "Fotos einfügen: automatisch quadratisch zugeschnitten, verkleinert und ohne Standortdaten neu gespeichert",
+    "Anordnung (2, 3 oder 4 Spalten), Akzentfarbe und Reihenfolge wählbar, Live-Vorschau am Handy und am Computer",
+    "Fertiger HTML-Abschnitt mit eingebetteten Fotos zum Kopieren oder als HTML-Datei",
+    "Speichern und Laden als Datei, Druckansicht"
+   ],
+   "it": [
+    "Elenco del team con nome, ruolo, breve testo e lingue – in italiano e tedesco",
+    "Inserimento foto: ritaglio quadrato automatico, riduzione e nuovo salvataggio senza dati di posizione",
+    "Disposizione (2, 3 o 4 colonne), colore d’accento e ordine a scelta, anteprima dal vivo per cellulare e computer",
+    "Sezione HTML pronta con foto incorporate da copiare o come file HTML",
+    "Salvataggio e apertura da file, vista di stampa"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundenes Studio Esempio mit gezeichneten Porträts) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio (Studio Esempio inventato con ritratti disegnati) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ChiSiamo?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Funktioniert das mit meinem Website-Baukasten?",
+     "a": "Der erzeugte Abschnitt ist normales HTML mit eigenem CSS. Sie können ihn überall dort einsetzen, wo Ihr System einen HTML-Block erlaubt. Bei sehr vielen Fotos wird der Code größer; dann lieber die Fotos separat hochladen und die Bildadresse eintragen."
+    },
+    {
+     "q": "Darf ich Fotos meiner Mitarbeitenden einfach veröffentlichen?",
+     "a": "Dafür brauchen Sie in der Regel deren Einwilligung. Das Programm erinnert daran, ersetzt aber keine Rechtsberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ChiSiamo?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Funziona con il mio costruttore di siti?",
+     "a": "La sezione generata è normale HTML con CSS proprio. Puoi inserirla ovunque il tuo sistema permetta un blocco HTML. Con molte foto il codice diventa più grande; in quel caso conviene caricare le foto a parte e inserire l’indirizzo dell’immagine."
+    },
+    {
+     "q": "Posso pubblicare le foto dei collaboratori?",
+     "a": "Di norma serve il loro consenso. Il programma lo ricorda, ma non sostituisce una consulenza legale."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Team eintragen und Fotos einfügen",
+    "Anordnung und Farbe wählen",
+    "Code kopieren und einsetzen"
+   ],
+   "it": [
+    "Inserisci il team e le foto",
+    "Scegli disposizione e colore",
+    "Copia il codice e inseriscilo"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ChiSiamo · esempio",
+   "titel": {
+    "de": "Team von Studio Esempio",
+    "it": "Team di Studio Esempio"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Giulia Esempio – Inhaberin",
+      "it": "Giulia Esempio – Titolare"
+     },
+     "neben": {
+      "de": "DE · IT",
+      "it": "IT · DE"
+     },
+     "chip": {
+      "de": "mit Foto",
+      "it": "con foto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Marco Esempio – Technik",
+      "it": "Marco Esempio – Tecnico"
+     },
+     "neben": {
+      "de": "IT",
+      "it": "IT"
+     },
+     "chip": {
+      "de": "mit Foto",
+      "it": "con foto"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Anna Esempio – Empfang",
+      "it": "Anna Esempio – Accoglienza"
+     },
+     "neben": {
+      "de": "DE · IT · EN",
+      "it": "IT · DE · EN"
+     },
+     "chip": {
+      "de": "Text fehlt (IT)",
+      "it": "manca testo (DE)"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Anordnung",
+     "it": "Disposizione"
+    },
+    "punkte": [
+     {
+      "de": "3 Spalten, Akzent Petrol",
+      "it": "3 colonne, accento petrolio"
+     },
+     {
+      "de": "HTML-Abschnitt kopiert",
+      "it": "Sezione HTML copiata"
+     }
+    ]
+   }
+  },
+  "number": 138,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-01T06:44:09.259Z",
+  "fertigAm": "2027-01-01"
+ },
+ {
+  "slug": "canalichiari",
+  "brand": "CanaliChiari",
+  "produktart": {
+   "de": "Netto-Rechner für Buchungskanäle",
+   "it": "Calcolo del netto per canale di vendita"
+  },
+  "category": "immobilien-gastgewerbe",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von CanaliChiari: Vergleich einer Buchung über Direktbuchung und zwei Portale mit Provision und Netto",
+   "it": "Anteprima di CanaliChiari: confronto di una prenotazione diretta e tramite due portali con commissione e netto"
+  },
+  "tagline": {
+   "de": "Was bleibt von einer Buchung – je Kanal nachgerechnet.",
+   "it": "Cosa resta di una prenotazione – calcolato per ogni canale."
+  },
+  "benefit": {
+   "de": "Sie tragen Ihre Buchungskanäle mit Provision und Gebühren ein und sehen für jede Beispielbuchung, was der Gast zahlt, was abgezogen wird und was bei Ihnen ankommt – dazu den Preis je Nacht für gleiches Netto.",
+   "it": "Inserisci i tuoi canali di prenotazione con commissioni e costi e vedi per ogni prenotazione di esempio quanto paga l’ospite, cosa viene trattenuto e cosa ti resta – più il prezzo a notte per lo stesso netto."
+  },
+  "headline": {
+   "de": "Wie viel bleibt Ihnen wirklich von einer Portal-Buchung?",
+   "it": "Quanto ti resta davvero di una prenotazione dal portale?"
+  },
+  "intro": {
+   "de": "CanaliChiari ist ein kleines Programm für Ihren Computer. Sie legen Ihre Kanäle an – Direktbuchung, Portale, Agenturen – mit Provisionssatz, Zahlungsgebühr und fester Gebühr. Für eine Buchung mit Nächten, Preis und Endreinigung rechnet es jeden Kanal nebeneinander durch. Alles läuft offline.",
+   "it": "CanaliChiari è un piccolo programma per il tuo computer. Crei i tuoi canali – prenotazione diretta, portali, agenzie – con percentuale di commissione, costo di pagamento e costo fisso. Per una prenotazione con notti, prezzo e pulizia finale calcola ogni canale fianco a fianco. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Ferienwohnungen, B&B, kleine Hotels, Agriturismi und Verwalter von Ferienimmobilien.",
+   "it": "Case vacanza, B&B, piccoli hotel, agriturismi e gestori di immobili turistici."
+  },
+  "job": {
+   "de": "Preise je Buchungskanal so festlegen, dass Sie wissen, was nach Provision und Gebühren übrig bleibt.",
+   "it": "Fissare i prezzi per canale sapendo cosa resta dopo commissioni e costi."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Sätze tragen Sie selbst aus Ihren Verträgen ein; Steuern werden nicht berechnet.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Le percentuali le inserisci tu dai tuoi contratti; le imposte non vengono calcolate."
+  },
+  "features": {
+   "de": [
+    "Kanäle mit Provision in %, Zahlungsgebühr in %, fester Gebühr je Buchung und Wahl, ob die Endreinigung provisionspflichtig ist",
+    "Beispielbuchung mit Nächten, Preis je Nacht, Endreinigung und Aufschlag je Kanal",
+    "Vergleich nebeneinander: Gästepreis, Abzüge, Netto, Netto je Nacht und Unterschied zur Direktbuchung",
+    "Ziel-Rechner: Preis je Nacht, der auf jedem Kanal dasselbe Netto wie direkt bringt",
+    "Drucken oder als PDF, CSV-Export, Speichern und Laden als Datei"
+   ],
+   "it": [
+    "Canali con commissione in %, costo di pagamento in %, costo fisso per prenotazione e scelta se la pulizia finale è soggetta a commissione",
+    "Prenotazione di esempio con notti, prezzo a notte, pulizia finale e maggiorazione per canale",
+    "Confronto fianco a fianco: prezzo ospite, trattenute, netto, netto a notte e differenza con la diretta",
+    "Calcolo obiettivo: prezzo a notte che dà su ogni canale lo stesso netto della diretta",
+    "Stampa o PDF, esportazione CSV, salvataggio e apertura da file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit Beispiel (erfundene Casa Esempio, drei Kanäle mit Beispielsätzen) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio (Casa Esempio inventata, tre canali con percentuali di esempio) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich CanaliChiari?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Sind die Provisionssätze der Portale schon eingetragen?",
+     "a": "Nein. Die Sätze unterscheiden sich je Vertrag und ändern sich. Sie tragen Ihre eigenen Werte ein; das Beispiel nutzt erfundene Sätze."
+    },
+    {
+     "q": "Rechnet das Programm auch Steuern und Kurtaxe?",
+     "a": "Nein. Es vergleicht nur Preise, Provisionen und Gebühren. Für Steuerfragen wenden Sie sich an Ihre Steuerberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo CanaliChiari?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Le commissioni dei portali sono già inserite?",
+     "a": "No. Le percentuali variano secondo il contratto e cambiano nel tempo. Inserisci i tuoi valori; l’esempio usa percentuali inventate."
+    },
+    {
+     "q": "Il programma calcola anche imposte e tassa di soggiorno?",
+     "a": "No. Confronta solo prezzi, commissioni e costi. Per le questioni fiscali rivolgiti al tuo commercialista."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Kanäle mit Provision eintragen",
+    "Beispielbuchung eingeben",
+    "Netto vergleichen und Preise anpassen"
+   ],
+   "it": [
+    "Inserisci i canali con le commissioni",
+    "Inserisci una prenotazione di esempio",
+    "Confronta il netto e adatta i prezzi"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "CanaliChiari · esempio",
+   "titel": {
+    "de": "Casa Esempio · 4 Nächte à 95 €",
+    "it": "Casa Esempio · 4 notti a 95 €"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Direktbuchung",
+      "it": "Prenotazione diretta"
+     },
+     "neben": {
+      "de": "Netto 433,40 €",
+      "it": "Netto 433,40 €"
+     },
+     "chip": {
+      "de": "Referenz",
+      "it": "riferimento"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Portale Esempio A (15 %)",
+      "it": "Portale Esempio A (15 %)"
+     },
+     "neben": {
+      "de": "Netto 374,00 €",
+      "it": "Netto 374,00 €"
+     },
+     "chip": {
+      "de": "−59,40 €",
+      "it": "−59,40 €"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Portale Esempio B (3 % + 1,5 %)",
+      "it": "Portale Esempio B (3 % + 1,5 %)"
+     },
+     "neben": {
+      "de": "Netto 420,20 €",
+      "it": "Netto 420,20 €"
+     },
+     "chip": {
+      "de": "−13,20 €",
+      "it": "−13,20 €"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Ziel-Preis je Nacht",
+     "it": "Prezzo obiettivo a notte"
+    },
+    "punkte": [
+     {
+      "de": "Portale A: 112,47 €",
+      "it": "Portale A: 112,47 €"
+     },
+     {
+      "de": "Portale B: 98,46 €",
+      "it": "Portale B: 98,46 €"
+     }
+    ]
+   }
+  },
+  "number": 139,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-01T06:44:09.259Z",
+  "fertigAm": "2027-01-01"
  }
 ]
