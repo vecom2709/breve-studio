@@ -25804,5 +25804,635 @@
   },
   "erstellt": "2027-01-01T06:44:09.259Z",
   "fertigAm": "2027-01-01"
+ },
+ {
+  "slug": "confrontobandi",
+  "brand": "ConfrontoBandi",
+  "produktart": {
+   "de": "Vergleich von Förderaufrufen",
+   "it": "Confronto tra bandi di finanziamento"
+  },
+  "category": "ausschreibungen-foerderung",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 39,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ConfrontoBandi: drei erfundene Förderaufrufe mit Zuschuss, Eigenanteil und Frist im Vergleich",
+   "it": "Anteprima di ConfrontoBandi: tre bandi inventati a confronto con contributo, quota propria e scadenza"
+  },
+  "tagline": {
+   "de": "Mehrere Förderaufrufe für ein Vorhaben nebeneinander.",
+   "it": "Più bandi per lo stesso progetto, fianco a fianco."
+  },
+  "benefit": {
+   "de": "Sie tragen Ihr Vorhaben und die passenden Aufrufe ein und sehen je Aufruf den rechnerischen Zuschuss, Ihren Eigenanteil, die Tage bis zur Frist und offene Prüfpunkte.",
+   "it": "Inserisci il tuo progetto e i bandi possibili e vedi per ognuno il contributo calcolato, la tua quota, i giorni alla scadenza e i punti ancora da chiarire."
+  },
+  "headline": {
+   "de": "Welcher Förderaufruf passt zu Ihrem Vorhaben – und was bleibt an Eigenanteil?",
+   "it": "Quale bando fa per il tuo progetto – e quanto resta a tuo carico?"
+  },
+  "intro": {
+   "de": "ConfrontoBandi ist ein kleines Programm für Ihren Computer. Sie geben die geplanten Kosten Ihres Vorhabens ein und legen jeden Aufruf mit Förderquote, Höchstbetrag, Mindestkosten und Frist an. Eigene Prüfpunkte wie Sitz oder Unternehmensgröße haken Sie je Aufruf mit ja, nein oder unklar ab. Alles läuft offline.",
+   "it": "ConfrontoBandi è un piccolo programma per il tuo computer. Inserisci i costi previsti del progetto e crei ogni bando con intensità del contributo, massimale, costo minimo e scadenza. I tuoi punti da verificare, come sede o dimensione d’impresa, li segni per ogni bando con sì, no o da chiarire. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Kleine Betriebe, Handwerk, Gastgewerbe, Vereine und Beratende, die mehrere Förderaufrufe für ein Vorhaben abwägen.",
+   "it": "Piccole imprese, artigiani, strutture ricettive, associazioni e consulenti che valutano più bandi per lo stesso progetto."
+  },
+  "job": {
+   "de": "Förderaufrufe für ein Vorhaben übersichtlich vergleichen, bevor Zeit in einen Antrag fließt.",
+   "it": "Confrontare in modo ordinato i bandi per un progetto prima di investire tempo in una domanda."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Angaben übernehmen Sie selbst aus den Aufrufen; maßgeblich bleibt immer der Text des Aufrufs.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. I dati li riporti tu dai bandi; vale sempre il testo del bando."
+  },
+  "features": {
+   "de": [
+    "Beliebig viele Aufrufe mit Fördergeber, Frist, Förderquote, Höchstbetrag, Mindestkosten, Aufwand und Fundstelle",
+    "Rechnerischer Zuschuss und Eigenanteil je Aufruf für Ihre geplanten Kosten",
+    "Hinweise bei Frist vorbei oder knapp, nicht erreichten Mindestkosten und greifendem Höchstbetrag",
+    "Eigene Prüfpunkte mit ja, nein oder unklar je Aufruf",
+    "Sortieren nach Frist, Zuschuss oder Eigenanteil; Drucken, CSV-Export und Speichern als Datei"
+   ],
+   "it": [
+    "Bandi senza limite con ente, scadenza, intensità, massimale, costo minimo, impegno e riferimento",
+    "Contributo calcolato e quota propria per ogni bando sui tuoi costi previsti",
+    "Avvisi per scadenza superata o vicina, costo minimo non raggiunto e massimale applicato",
+    "Punti da verificare tuoi con sì, no o da chiarire per ogni bando",
+    "Ordinamento per scadenza, contributo o quota propria; stampa, esportazione CSV e salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel (drei „Esempio“-Aufrufe) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato (tre bandi „Esempio“) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ConfrontoBandi?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Findet das Programm Förderaufrufe für mich?",
+     "a": "Nein. Sie tragen die Aufrufe ein, die Sie gefunden haben oder die Ihnen genannt wurden. Das Programm ordnet und rechnet."
+    },
+    {
+     "q": "Ist der berechnete Zuschuss verbindlich?",
+     "a": "Nein. Er ist eine einfache Rechnung aus Kosten, Quote und Höchstbetrag. Maßgeblich sind der Aufruf und die Entscheidung des Fördergebers; das Programm ersetzt keine Förderberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ConfrontoBandi?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Il programma trova i bandi per me?",
+     "a": "No. Inserisci i bandi che hai trovato o che ti sono stati segnalati. Il programma li ordina e fa i calcoli."
+    },
+    {
+     "q": "Il contributo calcolato è vincolante?",
+     "a": "No. È un semplice calcolo da costi, intensità e massimale. Valgono il bando e la decisione dell’ente; il programma non sostituisce una consulenza sulle agevolazioni."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Vorhaben und Kosten eintragen",
+    "Aufrufe und Prüfpunkte anlegen",
+    "Zuschuss, Eigenanteil und Fristen vergleichen"
+   ],
+   "it": [
+    "Inserisci progetto e costi",
+    "Crea i bandi e i punti da verificare",
+    "Confronta contributo, quota propria e scadenze"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ConfrontoBandi · esempio",
+   "titel": {
+    "de": "Vorhaben Esempio · Kosten 40.000 €",
+    "it": "Progetto Esempio · costi 40.000 €"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Bando Esempio Digitale (50 %)",
+      "it": "Bando Esempio Digitale (50 %)"
+     },
+     "neben": {
+      "de": "Zuschuss 20.000 €",
+      "it": "Contributo 20.000 €"
+     },
+     "chip": {
+      "de": "alle Prüfpunkte ja",
+      "it": "tutti i punti sì"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Avviso Esempio Turismo (40 %)",
+      "it": "Avviso Esempio Turismo (40 %)"
+     },
+     "neben": {
+      "de": "Zuschuss 16.000 €",
+      "it": "Contributo 16.000 €"
+     },
+     "chip": {
+      "de": "Mindestkosten fehlen",
+      "it": "costo minimo mancante"
+     },
+     "ton": "rot"
+    },
+    {
+     "text": {
+      "de": "Voucher Esempio (70 %, max. 10.000 €)",
+      "it": "Voucher Esempio (70 %, max 10.000 €)"
+     },
+     "neben": {
+      "de": "Zuschuss 10.000 €",
+      "it": "Contributo 10.000 €"
+     },
+     "chip": {
+      "de": "1 × unklar",
+      "it": "1 × da chiarire"
+     },
+     "ton": "gold"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Eigenanteil",
+     "it": "Quota propria"
+    },
+    "punkte": [
+     {
+      "de": "Digitale: 20.000 €",
+      "it": "Digitale: 20.000 €"
+     },
+     {
+      "de": "Voucher: 30.000 €",
+      "it": "Voucher: 30.000 €"
+     }
+    ]
+   }
+  },
+  "number": 140,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-02T06:53:18.359Z",
+  "fertigAm": "2027-01-02"
+ },
+ {
+  "slug": "pareggiochiaro",
+  "brand": "PareggioChiaro",
+  "produktart": {
+   "de": "Break-even-Rechner für kleine Betriebe",
+   "it": "Calcolo del punto di pareggio"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von PareggioChiaro: Fixkosten, drei Produkte und der Break-even-Umsatz einer erfundenen Bottega",
+   "it": "Anteprima di PareggioChiaro: costi fissi, tre prodotti e fatturato di pareggio di una bottega inventata"
+  },
+  "tagline": {
+   "de": "Ab welchem Umsatz Ihre Fixkosten bezahlt sind.",
+   "it": "Da quale fatturato i costi fissi sono coperti."
+  },
+  "benefit": {
+   "de": "Sie tragen Fixkosten, Preise und Wareneinsatz ein und sehen den Break-even-Umsatz je Monat und je Öffnungstag – dazu die nötigen Stück je Produkt und ein Was-wäre-wenn für Preise und Kosten.",
+   "it": "Inserisci costi fissi, prezzi e costo della merce e vedi il fatturato di pareggio al mese e per giorno di apertura – più i pezzi necessari per prodotto e un „cosa succede se“ per prezzi e costi."
+  },
+  "headline": {
+   "de": "Wie viel müssen Sie im Monat verkaufen, damit die Kosten gedeckt sind?",
+   "it": "Quanto devi vendere al mese per coprire i costi?"
+  },
+  "intro": {
+   "de": "PareggioChiaro ist ein kleines Programm für Ihren Computer. Sie legen Fixkosten je Monat oder Jahr an und Ihre Produkte mit Preis, variablen Kosten und Anteil am Verkauf. Das Programm rechnet Deckungsbeitrag, Break-even-Umsatz, Stückzahlen und den Abstand zu Ihrem geplanten Umsatz. Alles läuft offline.",
+   "it": "PareggioChiaro è un piccolo programma per il tuo computer. Inserisci i costi fissi mensili o annuali e i tuoi prodotti con prezzo, costi variabili e quota sulle vendite. Il programma calcola margine di contribuzione, fatturato di pareggio, pezzi e distanza dal fatturato previsto. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Läden, Bars, Bäckereien, Handwerk, Gastronomie und Gründerinnen und Gründer kleiner Betriebe.",
+   "it": "Negozi, bar, panifici, artigiani, ristorazione e chi avvia una piccola attività."
+  },
+  "job": {
+   "de": "Den Umsatz kennen, ab dem die laufenden Kosten gedeckt sind, und Preisänderungen vorab durchrechnen.",
+   "it": "Conoscere il fatturato che copre i costi correnti e calcolare prima l’effetto di una variazione di prezzo."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Sie rechnen mit Ihren eigenen Zahlen; Steuern und Finanzierung bleiben außen vor.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Calcoli con i tuoi numeri; imposte e finanziamenti restano esclusi."
+  },
+  "features": {
+   "de": [
+    "Fixkosten je Monat oder je Jahr, automatisch auf den Monat umgerechnet",
+    "Produkte mit Verkaufspreis, variablen Kosten und Anteil am Verkauf",
+    "Break-even-Umsatz je Monat und je Öffnungstag, Stück gesamt und je Produkt",
+    "Sicherheitsabstand und rechnerisches Ergebnis beim geplanten Umsatz",
+    "Szenario für Preis- und Fixkostenänderungen; Drucken, CSV-Export und Speichern als Datei"
+   ],
+   "it": [
+    "Costi fissi mensili o annuali, riportati automaticamente al mese",
+    "Prodotti con prezzo di vendita, costi variabili e quota sulle vendite",
+    "Fatturato di pareggio al mese e per giorno di apertura, pezzi totali e per prodotto",
+    "Margine di sicurezza e risultato calcolato con il fatturato previsto",
+    "Scenario per variazioni di prezzi e costi fissi; stampa, esportazione CSV e salvataggio su file"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel (Bottega Esempio) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato (Bottega Esempio) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich PareggioChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Brauche ich Kenntnisse in Buchhaltung?",
+     "a": "Nein. Sie brauchen Ihre monatlichen Fixkosten, Ihre Preise ohne Mehrwertsteuer und ungefähr, was Ware oder Material je Stück kosten. Jede Kennzahl ist im Programm kurz erklärt."
+    },
+    {
+     "q": "Ersetzt das Programm meine Steuerberatung?",
+     "a": "Nein. Es ist eine Rechenhilfe mit Ihren Zahlen. Steuern, Abschreibungen und Finanzierung werden nicht berechnet."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo PareggioChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Servono conoscenze di contabilità?",
+     "a": "No. Ti servono i costi fissi mensili, i prezzi IVA esclusa e più o meno quanto costano merce o materiale al pezzo. Ogni indicatore è spiegato brevemente nel programma."
+    },
+    {
+     "q": "Il programma sostituisce il commercialista?",
+     "a": "No. È uno strumento di calcolo con i tuoi numeri. Imposte, ammortamenti e finanziamenti non vengono calcolati."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Fixkosten eintragen",
+    "Produkte mit Preis und Wareneinsatz anlegen",
+    "Break-even ablesen und Szenarien prüfen"
+   ],
+   "it": [
+    "Inserisci i costi fissi",
+    "Crea i prodotti con prezzo e costo merce",
+    "Leggi il pareggio e prova gli scenari"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "PareggioChiaro · esempio",
+   "titel": {
+    "de": "Bottega Esempio · Fixkosten 4.000 € im Monat",
+    "it": "Bottega Esempio · costi fissi 4.000 € al mese"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Break-even-Umsatz je Monat",
+      "it": "Fatturato di pareggio al mese"
+     },
+     "neben": {
+      "de": "6.522,09 €",
+      "it": "6522,09 €"
+     },
+     "chip": {
+      "de": "Ziel",
+      "it": "obiettivo"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Je Öffnungstag (26 Tage)",
+      "it": "Per giorno di apertura (26 giorni)"
+     },
+     "neben": {
+      "de": "250,85 €",
+      "it": "250,85 €"
+     },
+     "chip": {
+      "de": "≈ 62 Stück",
+      "it": "≈ 62 pezzi"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Panino Esempio · DB 3,60 €",
+      "it": "Panino Esempio · margine 3,60 €"
+     },
+     "neben": {
+      "de": "804 Stück/Monat",
+      "it": "804 pezzi/mese"
+     },
+     "chip": {
+      "de": "60 %",
+      "it": "60 %"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Geplanter Umsatz 8.000 €",
+      "it": "Fatturato previsto 8.000 €"
+     },
+     "neben": {
+      "de": "Abstand 18,5 %",
+      "it": "margine 18,5 %"
+     },
+     "chip": {
+      "de": "über Break-even",
+      "it": "sopra il pareggio"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Was wäre, wenn …",
+     "it": "Cosa succede se …"
+    },
+    "punkte": [
+     {
+      "de": "Preise +10 %: 6.168,51 €",
+      "it": "Prezzi +10 %: 6168,51 €"
+     },
+     {
+      "de": "Fixkosten −10 %: 5.869,88 €",
+      "it": "Costi fissi −10 %: 5869,88 €"
+     }
+    ]
+   }
+  },
+  "number": 141,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-02T06:53:18.361Z",
+  "fertigAm": "2027-01-02"
+ },
+ {
+  "slug": "colloquiochiaro",
+  "brand": "ColloquioChiaro",
+  "produktart": {
+   "de": "Leitfaden für Mitarbeitergespräche",
+   "it": "Traccia per colloqui con i collaboratori"
+  },
+  "category": "wissen-vorlagen",
+  "kind": "product",
+  "shopCategory": "web-business",
+  "prices": [
+   {
+    "amount": 29,
+    "interval": "once",
+    "unit": {
+     "de": "je Betrieb",
+     "it": "per attività"
+    },
+    "vat": "tbd"
+   }
+  ],
+  "imageAlt": {
+   "de": "Vorschau von ColloquioChiaro: Themen eines Mitarbeitergesprächs mit Einschätzung und vereinbarten Zielen",
+   "it": "Anteprima di ColloquioChiaro: temi di un colloquio con valutazione e obiettivi concordati"
+  },
+  "tagline": {
+   "de": "Mitarbeitergespräche vorbereiten, führen und festhalten.",
+   "it": "Preparare, condurre e annotare i colloqui con il team."
+  },
+  "benefit": {
+   "de": "Sie führen Gespräche entlang fertiger Leitfragen, notieren Einschätzungen beider Seiten und vereinbarte Ziele und sehen in einer Übersicht, welche Ziele und Folgetermine offen sind.",
+   "it": "Conduci i colloqui con domande guida pronte, annoti le valutazioni di entrambe le parti e gli obiettivi concordati e vedi in una panoramica obiettivi e appuntamenti ancora aperti."
+  },
+  "headline": {
+   "de": "Strukturierte Mitarbeitergespräche – mit Protokoll und vereinbarten Zielen.",
+   "it": "Colloqui con i collaboratori ben strutturati – con verbale e obiettivi concordati."
+  },
+  "intro": {
+   "de": "ColloquioChiaro ist ein kleines Programm für Ihren Computer. Fünf Vorlage-Themen mit Leitfragen lassen sich anpassen; je Thema notieren Sie Stichpunkte und eine Einschätzung von 1 bis 4 aus beiden Sichten. Ziele erhalten Termin und Unterstützung. Das Protokoll drucken Sie mit Unterschriftsfeldern, dazu einen leeren Vorbereitungsbogen. Alles läuft offline.",
+   "it": "ColloquioChiaro è un piccolo programma per il tuo computer. Cinque temi modello con domande guida si possono adattare; per ogni tema annoti punti chiave e una valutazione da 1 a 4 da entrambe le parti. Gli obiettivi hanno scadenza e supporto. Stampi il verbale con spazi per le firme e una scheda di preparazione vuota. Funziona tutto offline."
+  },
+  "audience": {
+   "de": "Kleine Betriebe mit Team: Gastronomie, Hotels, Handwerk, Handel, Praxen und Büros.",
+   "it": "Piccole imprese con personale: ristorazione, hotel, artigiani, negozi, studi e uffici."
+  },
+  "job": {
+   "de": "Regelmäßige Gespräche mit Mitarbeitenden einheitlich führen und Vereinbarungen nicht aus den Augen verlieren.",
+   "it": "Condurre colloqui regolari con i collaboratori in modo uniforme senza perdere di vista gli accordi."
+  },
+  "why": {
+   "de": "Einmal kaufen, ohne Abo und ohne Internet. Die Notizen bleiben auf Ihrem Gerät – wichtig, weil es um personenbezogene Daten geht.",
+   "it": "Acquisto unico, senza abbonamento e senza internet. Le note restano sul tuo dispositivo – importante, perché si tratta di dati personali."
+  },
+  "features": {
+   "de": [
+    "Fünf Vorlage-Themen mit Leitfragen, frei änderbar und erweiterbar",
+    "Notizen und Einschätzung 1–4 aus Sicht von Mitarbeitenden und Führung",
+    "Vereinbarte Ziele mit Termin, Unterstützung und Haken für erledigt",
+    "Übersicht aller Gespräche mit offenen und überfälligen Zielen und fälligen Folgeterminen",
+    "Protokoll mit Unterschriftsfeldern und leerer Vorbereitungsbogen zum Drucken; Ziele als CSV"
+   ],
+   "it": [
+    "Cinque temi modello con domande guida, modificabili e ampliabili",
+    "Note e valutazione 1–4 dal punto di vista del collaboratore e del responsabile",
+    "Obiettivi concordati con scadenza, supporto e spunta di completamento",
+    "Panoramica di tutti i colloqui con obiettivi aperti o scaduti e appuntamenti in scadenza",
+    "Verbale con spazi firma e scheda di preparazione vuota da stampare; obiettivi in CSV"
+   ]
+  },
+  "plannedOffer": {
+   "de": "Programm für Windows (Setup-Datei) und als ZIP für Mac, Deutsch und Italienisch, mit erfundenem Beispiel (Hotel Esempio, zwei erfundene Personen) und Kurzanleitung.",
+   "it": "Programma per Windows (file di installazione) e in ZIP per Mac, in italiano e tedesco, con esempio inventato (Hotel Esempio, due persone inventate) e guida rapida."
+  },
+  "faq": {
+   "de": [
+    {
+     "q": "Wie bekomme ich ColloquioChiaro?",
+     "a": "Sie erhalten eine Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung. Für Mac gibt es dieselben Dateien als ZIP. Die Daten bleiben auf Ihrem Gerät; über „Speichern (.json)“ sichern Sie den Stand als Datei."
+    },
+    {
+     "q": "Wo werden die Gesprächsnotizen gespeichert?",
+     "a": "Nur auf Ihrem Gerät im Browser-Speicher oder in einer Datei, die Sie selbst sichern. Nichts wird ins Internet gesendet. Aufbewahrung und Weitergabe regeln Sie nach Ihren betrieblichen Vorgaben."
+    },
+    {
+     "q": "Gibt das Programm arbeitsrechtliche Hinweise?",
+     "a": "Nein. Es ist ein Gesprächsleitfaden mit Protokoll und ersetzt keine Personal- oder Rechtsberatung."
+    }
+   ],
+   "it": [
+    {
+     "q": "Come ricevo ColloquioChiaro?",
+     "a": "Ricevi un file di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata. Per Mac ci sono gli stessi file in ZIP. I dati restano sul tuo dispositivo; con „Salva (.json)“ salvi lo stato su file."
+    },
+    {
+     "q": "Dove vengono salvate le note dei colloqui?",
+     "a": "Solo sul tuo dispositivo, nella memoria del browser o in un file che salvi tu. Niente viene inviato su internet. Conservazione e condivisione le gestisci secondo le regole della tua azienda."
+    },
+    {
+     "q": "Il programma dà indicazioni di diritto del lavoro?",
+     "a": "No. È una traccia per i colloqui con verbale e non sostituisce una consulenza del lavoro o legale."
+    }
+   ]
+  },
+  "market": {
+   "de": "Italien und deutschsprachiger Raum",
+   "it": "Italia e Paesi di lingua tedesca"
+  },
+  "ablauf": {
+   "de": [
+    "Vorbereitungsbogen ausgeben",
+    "Gespräch führen und Notizen festhalten",
+    "Ziele vereinbaren und Protokoll drucken"
+   ],
+   "it": [
+    "Consegna la scheda di preparazione",
+    "Conduci il colloquio e prendi appunti",
+    "Concorda gli obiettivi e stampa il verbale"
+   ]
+  },
+  "vorschau": {
+   "art": "fenster",
+   "adresse": "ColloquioChiaro · esempio",
+   "titel": {
+    "de": "Giulia Esempio · Rezeption · 10.2.2027",
+    "it": "Giulia Esempio · Reception · 10/02/2027"
+   },
+   "zeilen": [
+    {
+     "text": {
+      "de": "Zusammenarbeit",
+      "it": "Collaborazione"
+     },
+     "neben": {
+      "de": "Übergaben klappen gut",
+      "it": "Consegne ok"
+     },
+     "chip": {
+      "de": "4 · sehr gut",
+      "it": "4 · molto buono"
+     },
+     "ton": "gruen"
+    },
+    {
+     "text": {
+      "de": "Aufgaben und Arbeitsplatz",
+      "it": "Mansioni e posto di lavoro"
+     },
+     "neben": {
+      "de": "2. Bildschirm gewünscht",
+      "it": "2° monitor richiesto"
+     },
+     "chip": {
+      "de": "2 · ausbaufähig",
+      "it": "2 · da migliorare"
+     },
+     "ton": "gold"
+    },
+    {
+     "text": {
+      "de": "Ziel: Englischkurs B1",
+      "it": "Obiettivo: corso di inglese B1"
+     },
+     "neben": {
+      "de": "bis 30.6.2027",
+      "it": "entro 30/06/2027"
+     },
+     "chip": {
+      "de": "offen",
+      "it": "aperto"
+     },
+     "ton": "grau"
+    },
+    {
+     "text": {
+      "de": "Ziel: 2. Bildschirm aufstellen",
+      "it": "Obiettivo: installare 2° monitor"
+     },
+     "neben": {
+      "de": "bis 28.2.2027",
+      "it": "entro 28/02/2027"
+     },
+     "chip": {
+      "de": "erledigt",
+      "it": "fatto"
+     },
+     "ton": "gruen"
+    }
+   ],
+   "seite": {
+    "titel": {
+     "de": "Nächstes Gespräch",
+     "it": "Prossimo colloquio"
+    },
+    "punkte": [
+     {
+      "de": "10.8.2027",
+      "it": "10/08/2027"
+     },
+     {
+      "de": "2 Ziele offen",
+      "it": "2 obiettivi aperti"
+     }
+    ]
+   }
+  },
+  "number": 142,
+  "status": "available",
+  "cta": "inquiry",
+  "notes": {
+   "de": "Fertig entwickelt; verkauft wird ab dem offiziellen Start. Setup-Datei für Windows: Doppelklick, Sprache wählen, fertig – ohne Administratorrechte, mit bebilderter Kurzanleitung; für Mac als ZIP. Deutsch und Italienisch, mit erfundenem Beispiel. Setup-Datei unsigniert: Windows zeigt ggf. „Weitere Informationen → Trotzdem ausführen“.",
+   "it": "Pronto; la vendita parte con l’avvio ufficiale. File di installazione per Windows: doppio clic, scegli la lingua, fatto – senza diritti di amministratore, con guida rapida illustrata; per Mac in ZIP. In italiano e tedesco, con esempio inventato. File di installazione non firmato: Windows può mostrare „Ulteriori informazioni → Esegui comunque“."
+  },
+  "erstellt": "2027-01-02T06:53:18.361Z",
+  "fertigAm": "2027-01-02"
  }
 ]
